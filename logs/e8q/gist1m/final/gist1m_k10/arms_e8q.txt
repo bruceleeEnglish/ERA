@@ -1,0 +1,1 @@
+arms: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq82h:64x8-192x4-256x2-448x0:p1:ts64z2.5,ours_b4=seg2x:gcsrq83h:64x9-192x6-320x4-256x2-128x0:p1:ts96z2.5,ours_b5=seg2x:gcsrq83h:64x9-192x7-320x5-320x3-64x0:p1,lib_1bit=lib:1

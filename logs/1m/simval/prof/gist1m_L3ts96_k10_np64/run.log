@@ -1,0 +1,8 @@
+[interleaved] gist1m: n=1000000 d=960 nlist=4096 nq=100 (queries 0..99) repeats=3 search cpu=2
+  [a] int8 query PCA: relative error |y8 - y16| / |y16| = 8.78e-03
+  [a] segmented quantizer v2, plan 64:9 192:6 320:4 256:2 128:0 {filter P1: lead 3-bit, pooled slack, lead planes 3} {tables u16 u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 768 dims; z 2.50} [stage-major blocks 5568 B/32 vectors (stage 0: 1664 B), record 376 B; query PCA rows 0..256 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.034120], built in 11.77 s (20 threads), 554.0 bytes/vector, memory options 0x4bb
+  [a] memory of this arm: 628 MB resident, 93% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=4.216877GB N1=0.0014724731GB
+  nprobe    64 | a 0.9080 1048
+[seg2 stats] blocks 301928; abandoned after segment: 0:0.737 1:0.023 2:0.146 3:0.020; reached refinement 0.073
+[seg2 prof] kcycles/query: pca=74.7 seg-prepare=21.4 routing=1298.8 probe-setup=18.3 lead-stage=362.1 other-stages=179.4 refine=61.1

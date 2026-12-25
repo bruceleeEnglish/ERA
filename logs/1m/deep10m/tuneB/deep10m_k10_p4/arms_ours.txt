@@ -1,0 +1,1 @@
+arms: ours_b4_i5=seg2x:gcsrih:96x5:saq,ours_b4_p4=seg2x:gcsrih:96x4p128:saq

@@ -1,0 +1,22 @@
+# created by the scripts
+/build*/
+/data
+/runs/
+/spill/
+/.venv
+/theory/lean/.lake/
+# downloaded by scripts/setup
+/third_party/*
+!/third_party/README.md
+!/third_party/RaBitQ-Library.9121a79.tree.txt
+!/third_party/E8Q.489d6a8.tree.txt
+!/third_party/saq_deps/
+/third_party/saq_deps/*
+!/third_party/saq_deps/SHA256SUMS
+# editors, systems, Python
+__pycache__/
+*.pyc
+.DS_Store
+._*
+.vscode/
+.idea/

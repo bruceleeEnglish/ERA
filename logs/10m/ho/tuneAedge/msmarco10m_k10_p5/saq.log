@@ -1,0 +1,56 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261207 05:46:50.242508 338785 ivf.hpp:233] Loading IVF...
+I20261207 05:46:50.242900 338785 ivf.hpp:238] 	Loading meta data...
+I20261207 05:46:52.133293 338785 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261207 05:46:55.127331 338785 ivf.hpp:263] Index loaded
+[interleaved] base vectors on node 1, everything else on node 0
+[interleaved] msmarco10m: n=10000000 d=1024 nlist=4096 nq=500 (queries 0..499) repeats=3 search cpu=2
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_query_pca.fvecs loaded (Rows 1000 Cols 1024)
+  [saq_b5_m16] SAQ B=5 m=16 loaded from third_party/SAQ/data/msmarco10m/ivf4096_b5_caq_adj_seg_pca.index (712.4 bytes/vector incl. its layout); PCA check max|diff|=1.04e-07; query PCA timed
+  [saq_b5_m16] memory of this arm: 6806 MB resident, 100% in huge pages
+I20261207 05:46:55.704322 338785 ivf.hpp:233] Loading IVF...
+I20261207 05:46:55.704381 338785 ivf.hpp:238] 	Loading meta data...
+I20261207 05:46:57.594314 338785 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261207 05:47:00.363443 338785 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_query_pca.fvecs loaded (Rows 1000 Cols 1024)
+  [saq_b5_m24] SAQ B=5 m=24 loaded from third_party/SAQ/data/msmarco10m/ivf4096_b5_caq_adj_seg_pca.index (712.4 bytes/vector incl. its layout); PCA check max|diff|=1.04e-07; query PCA timed
+  [saq_b5_m24] memory of this arm: 6804 MB resident, 100% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=13.355095GB N1=35.262756GB
+[interleaved] k = 10 -> results_10m/ho/tuneAedge/msmarco10m_k10_p5
+  nprobe     1 | saq_b5_m16 0.6138 1052 | saq_b5_m24 0.6138 1068
+  nprobe     2 | saq_b5_m16 0.7634 997 | saq_b5_m24 0.7634 1014
+  nprobe     4 | saq_b5_m16 0.8646 915 | saq_b5_m24 0.8646 928
+  nprobe     8 | saq_b5_m16 0.9312 793 | saq_b5_m24 0.9312 803
+  nprobe    12 | saq_b5_m16 0.9504 705 | saq_b5_m24 0.9504 711
+  nprobe    16 | saq_b5_m16 0.9604 634 | saq_b5_m24 0.9604 639
+  nprobe    24 | saq_b5_m16 0.9704 531 | saq_b5_m24 0.9704 534
+  nprobe    32 | saq_b5_m16 0.9744 458 | saq_b5_m24 0.9744 458
+  nprobe    48 | saq_b5_m16 0.9788 360 | saq_b5_m24 0.9788 361
+  nprobe    64 | saq_b5_m16 0.9842 298 | saq_b5_m24 0.9842 296
+  nprobe    96 | saq_b5_m16 0.9890 220 | saq_b5_m24 0.9890 219
+  nprobe   128 | saq_b5_m16 0.9912 170 | saq_b5_m24 0.9912 172
+  nprobe   192 | saq_b5_m16 0.9924 123 | saq_b5_m24 0.9924 120
+  nprobe   256 | saq_b5_m16 0.9944 98 | saq_b5_m24 0.9944 95
+  nprobe   384 | saq_b5_m16 0.9954 70 | saq_b5_m24 0.9954 68
+  nprobe   512 | saq_b5_m16 0.9962 55 | saq_b5_m24 0.9962 54
+[interleaved] k = 100 -> results_10m/ho/tuneAedge/msmarco10m_k100_p5
+  nprobe     1 | saq_b5_m16 0.5115 931 | saq_b5_m24 0.5115 947
+  nprobe     2 | saq_b5_m16 0.6530 862 | saq_b5_m24 0.6530 875
+  nprobe     4 | saq_b5_m16 0.7608 772 | saq_b5_m24 0.7608 782
+  nprobe     8 | saq_b5_m16 0.8455 657 | saq_b5_m24 0.8455 664
+  nprobe    12 | saq_b5_m16 0.8823 580 | saq_b5_m24 0.8823 585
+  nprobe    16 | saq_b5_m16 0.9036 521 | saq_b5_m24 0.9036 525
+  nprobe    24 | saq_b5_m16 0.9271 437 | saq_b5_m24 0.9271 439
+  nprobe    32 | saq_b5_m16 0.9397 377 | saq_b5_m24 0.9397 378
+  nprobe    48 | saq_b5_m16 0.9561 297 | saq_b5_m24 0.9561 298
+  nprobe    64 | saq_b5_m16 0.9641 244 | saq_b5_m24 0.9641 243
+  nprobe    96 | saq_b5_m16 0.9725 173 | saq_b5_m24 0.9725 176
+  nprobe   128 | saq_b5_m16 0.9780 136 | saq_b5_m24 0.9780 139
+  nprobe   192 | saq_b5_m16 0.9834 102 | saq_b5_m24 0.9834 101
+  nprobe   256 | saq_b5_m16 0.9867 82 | saq_b5_m24 0.9867 81
+  nprobe   384 | saq_b5_m16 0.9893 58 | saq_b5_m24 0.9893 58
+  nprobe   512 | saq_b5_m16 0.9910 45 | saq_b5_m24 0.9910 45

@@ -1,0 +1,80 @@
+=== msmarco 2026-12-22 17:14:05
+== msmarco: the arm against E8Q's own index on this data set 17:14:06
+msmarco1m: n=1000000 d=1024 nlist=4096
+  [ ok ] T1 msmarco1m: the arm's index file equals that of E8Q's own index without its raw vectors (160794228 bytes compared, 0 differ)
+  [ ok ] T1 msmarco1m: 144 bytes per vector, as in the file
+  [ ok ] T2 msmarco1m: ids and distances of E8Q's own index in 450 of 450 searches
+ALL TESTS PASSED (0 failures)
+== msmarco: E8Q's lookup tables on the tuning queries 17:14:20
+  17:14:20 results_e8q/msmarco1m/tune/msmarco1m_k{k}, queries 0 to 499, 3 placement trials: e8q_b1_e16=e8q:8:e16,e8q_b1_e32=e8q:8:e32,e8q_b1_e64=e8q:8:e64 
+choose e16   e16=953  e32=870  e64=804   (geometric mean of the QPS over 32 points; largest difference in recall 0.0004)
+== msmarco: report queries, one query thread 17:19:00
+  17:19:00 results_e8q/msmarco1m/final/msmarco1m_k{k}, queries 500 to 999, 3 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq8h:128x5-448x3-448x0:pool1,ours_b3=seg2x:gcsrq8h:192x6-384x4-128x2-320x0:pool1,ours_b4=seg2x:gcsrq8h:192x8-384x5-256x2-192x0:pool1:ts128z2.5,ours_b5=seg2x:gcsrq8h:128x9-256x7-320x5-192x2-128x0:pool1,lib_1bit=lib:1 
+=== 10m_rq 2026-12-22 17:28:56
+== 10m_rq: report queries, one query thread 17:28:57
+  17:28:57 results_e8q/msmarco10m_rq/final/msmarco10m_rq_k{k}, queries 500 to 1676, 2 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq8h:128x5-448x3-448x0:pool1:ts64z2.5 
+== 10m_rq: report queries, 16 query threads 18:13:58
+  18:13:58 results_e8q/msmarco10m_rq/final/msmarco10m_rq_mt16_k{k}, queries 500 to 1676, 2 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gq8h:128x5-448x3-448x0:pool1:ts64z2.5 --search-cpus 4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34 --batch 32
+=== 10m_ho 2026-12-22 18:27:31
+== 10m_ho: report queries, one query thread 18:27:33
+  18:27:33 results_e8q/msmarco10m/final/msmarco10m_k{k}, queries 500 to 999, 2 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq8h:128x5-448x3-448x0:pool1:ts64z2.5 
+== 10m_ho: report queries, 16 query threads 18:42:39
+  18:42:39 results_e8q/msmarco10m/final/msmarco10m_mt16_k{k}, queries 500 to 999, 2 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gq8h:128x5-448x3-448x0:pool1:ts64z2.5 --search-cpus 4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34 --batch 32
+=== gist 2026-12-22 18:50:35
+== gist: the arm against E8Q's own index on this data set 18:50:36
+gist1m: n=1000000 d=960 nlist=4096
+  [ ok ] T1 gist1m: the arm's index file equals that of E8Q's own index without its raw vectors (151745620 bytes compared, 0 differ)
+  [ ok ] T1 gist1m: 136 bytes per vector, as in the file
+  [ ok ] T2 gist1m: ids and distances of E8Q's own index in 450 of 450 searches
+ALL TESTS PASSED (0 failures)
+== gist: E8Q's lookup tables on the tuning queries 18:50:48
+  18:50:48 results_e8q/gist1m/tune/gist1m_k{k}, queries 0 to 499, 3 placement trials: e8q_b1_e16=e8q:8:e16,e8q_b1_e32=e8q:8:e32,e8q_b1_e64=e8q:8:e64 
+choose e16   e16=940  e32=924  e64=794   (geometric mean of the QPS over 32 points; largest difference in recall 0.0012)
+== gist: report queries, one query thread 18:55:34
+  18:55:34 results_e8q/gist1m/final/gist1m_k{k}, queries 500 to 999, 3 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq82h:64x8-192x4-256x2-448x0:p1:ts64z2.5,ours_b4=seg2x:gcsrq83h:64x9-192x6-320x4-256x2-128x0:p1:ts96z2.5,ours_b5=seg2x:gcsrq83h:64x9-192x7-320x5-320x3-64x0:p1,lib_1bit=lib:1 
+=== openai 2026-12-22 19:04:04
+== openai: the arm against E8Q's own index on this data set 19:04:06
+openai1536: n=999000 d=1536 nlist=4096
+  [ ok ] T1 openai1536: the arm's index file equals that of E8Q's own index without its raw vectors (232975092 bytes compared, 0 differ)
+  [ ok ] T1 openai1536: 208 bytes per vector, as in the file
+  [ ok ] T2 openai1536: ids and distances of E8Q's own index in 450 of 450 searches
+ALL TESTS PASSED (0 failures)
+== openai: E8Q's lookup tables on the tuning queries 19:04:26
+  19:04:26 results_e8q/openai1536/tune/openai1536_k{k}, queries 0 to 499, 5 placement trials: e8q_b1_e16=e8q:8:e16,e8q_b1_e32=e8q:8:e32,e8q_b1_e64=e8q:8:e64 
+choose e16   e16=575  e32=537  e64=503   (geometric mean of the QPS over 32 points; largest difference in recall 0.0008)
+== openai: report queries, one query thread 19:12:12
+  19:12:12 results_e8q/openai1536/final/openai1536_k{k}, queries 500 to 999, 5 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq8h:128x6-256x4-576x2-576x0:pool1:ts128z2.5,ours_b3=seg2x:gcsrq8h:128x7-256x5-448x3-448x2-256x0:pool1:ts96z2.5,ours_b4=seg2x:gcsrq8h:192x8-448x5-384x3-512x2:pool1,ours_b5=seg2x:gcsrq8h:192x9-448x6-384x4-512x3:pool1,lib_1bit=lib:1 
+=== deep256 2026-12-22 19:30:55
+== deep256: the arm against E8Q's own index on this data set 19:30:57
+deep256: n=1000000 d=256 nlist=4096
+  [ ok ] T1 deep256: the arm's index file equals that of E8Q's own index without its raw vectors (52210932 bytes compared, 0 differ)
+  [ ok ] T1 deep256: 48 bytes per vector, as in the file
+  [ ok ] T2 deep256: ids and distances of E8Q's own index in 450 of 450 searches
+ALL TESTS PASSED (0 failures)
+== deep256: E8Q's lookup tables on the tuning queries 19:31:00
+  19:31:00 results_e8q/deep256/tune/deep256_k{k}, queries 0 to 499, 3 placement trials: e8q_b1_e16=e8q:8:e16,e8q_b1_e32=e8q:8:e32,e8q_b1_e64=e8q:8:e64 
+choose e16   e16=3318  e32=3233  e64=2870   (geometric mean of the QPS over 32 points; largest difference in recall 0.0016)
+== deep256: report queries, one query thread 19:32:19
+  19:32:19 results_e8q/deep256/final/deep256_k{k}, queries 500 to 999, 3 placement trials: e8q_b1=e8q:8:e16,ours_b4=seg2x:gcsrq8h:64x6-192x3:pool1,ours_b5=seg2x:gcsrq8h:64x7-192x4:pool1,lib_1bit=lib:1 
+=== deep96 2026-12-22 19:34:22
+== deep96: the arm against E8Q's own index on this data set 19:34:23
+deep10m: n=9990000 d=96 nlist=4096
+  [ ok ] T1 deep10m: the arm's index file equals that of E8Q's own index without its raw vectors (321793716 bytes compared, 0 differ)
+  [ ok ] T1 deep10m: 32 bytes per vector, as in the file
+  [ ok ] T2 deep10m: ids and distances of E8Q's own index in 450 of 450 searches
+ALL TESTS PASSED (0 failures)
+== deep96: E8Q's lookup tables on the tuning queries 19:34:38
+  19:34:38 results_e8q/deep10m/tune/deep10m_k{k}, queries 0 to 499, 3 placement trials: e8q_b1_e16=e8q:8:e16,e8q_b1_e32=e8q:8:e32,e8q_b1_e64=e8q:8:e64 
+choose e16   e16=1922  e32=1900  e64=1587   (geometric mean of the QPS over 28 points; largest difference in recall 0.0014)
+== deep96: report queries, one query thread 19:37:39
+  19:37:39 results_e8q/deep10m/final/deep10m_k{k}, queries 1000 to 1499, 3 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrih:96x2p128:saq,ours_b3=seg2x:gcsrih:96x4:saq,ours_b4=seg2x:gcsrih:96x5:saq,ours_b5=seg2x:gcsrih:96x6:saq,lib_1bit=lib:1 
+=== 1250k 2026-12-22 19:43:27
+== 1250k: report queries, one query thread 19:43:29
+  19:43:29 results_e8q/msmarco1250k_rq/final/msmarco1250k_rq_k{k}, queries 500 to 1676, 3 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq8h:128x5-448x3-448x0:pool1:ts64z2.5 
+=== 2500k 2026-12-22 19:53:29
+== 2500k: report queries, one query thread 19:53:31
+  19:53:31 results_e8q/msmarco2500k_rq/final/msmarco2500k_rq_k{k}, queries 500 to 1676, 3 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq8h:128x5-448x3-448x0:pool1:ts64z2.5 
+=== 5m 2026-12-22 20:08:32
+== 5m: report queries, one query thread 20:08:33
+  20:08:33 results_e8q/msmarco5m_rq/final/msmarco5m_rq_k{k}, queries 500 to 1676, 3 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gcsrq8h:128x5-448x3-448x0:pool1:ts64z2.5 
+=== E8Q_ALL_DONE 2026-12-22 20:33:42

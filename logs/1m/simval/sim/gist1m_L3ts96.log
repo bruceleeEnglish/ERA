@@ -1,0 +1,12 @@
+[sim] index ready in 41 s: n=1000000 D=960 segments 64x9(E=0.5973) 192x6(E=0.3106) 320x4(E=0.1042) 256x2(E=0.02008) dropped 128 dims
+[sim] 10 queries, 14 s
+[sim] 20 queries, 28 s
+[sim] 30 queries, 41 s
+[sim] 40 queries, 56 s
+[sim] 50 queries, 71 s
+[sim] 60 queries, 83 s
+[sim] 70 queries, 95 s
+[sim] 80 queries, 108 s
+[sim] 90 queries, 120 s
+[sim] 100 queries, 133 s
+[sim] written results_1m/simval/sim/gist1m_L3ts96.json

@@ -1,0 +1,56 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261207 05:33:34.813867 338104 ivf.hpp:233] Loading IVF...
+I20261207 05:33:34.813989 338104 ivf.hpp:238] 	Loading meta data...
+I20261207 05:33:36.365031 338104 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261207 05:33:43.705202 338104 ivf.hpp:263] Index loaded
+[interleaved] base vectors on node 1, everything else on node 0
+[interleaved] msmarco10m: n=10000000 d=1024 nlist=4096 nq=500 (queries 0..499) repeats=3 search cpu=2
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_query_pca.fvecs loaded (Rows 1000 Cols 1024)
+  [saq_b4_m16] SAQ B=4 m=16 loaded from third_party/SAQ/data/msmarco10m/ivf4096_b4_caq_adj_seg_pca.index (576.3 bytes/vector incl. its layout); PCA check max|diff|=1.04e-07; query PCA timed
+  [saq_b4_m16] memory of this arm: 5507 MB resident, 100% in huge pages
+I20261207 05:33:44.260474 338104 ivf.hpp:233] Loading IVF...
+I20261207 05:33:44.260530 338104 ivf.hpp:238] 	Loading meta data...
+I20261207 05:33:45.830476 338104 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261207 05:33:48.511713 338104 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m/msmarco10m_query_pca.fvecs loaded (Rows 1000 Cols 1024)
+  [saq_b4_m24] SAQ B=4 m=24 loaded from third_party/SAQ/data/msmarco10m/ivf4096_b4_caq_adj_seg_pca.index (576.3 bytes/vector incl. its layout); PCA check max|diff|=1.04e-07; query PCA timed
+  [saq_b4_m24] memory of this arm: 5508 MB resident, 100% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=10.821003GB N1=36.071808GB
+[interleaved] k = 10 -> results_10m/ho/tuneAedge/msmarco10m_k10_p4
+  nprobe     1 | saq_b4_m16 0.6120 1061 | saq_b4_m24 0.6120 933
+  nprobe     2 | saq_b4_m16 0.7616 1002 | saq_b4_m24 0.7616 886
+  nprobe     4 | saq_b4_m16 0.8614 926 | saq_b4_m24 0.8614 826
+  nprobe     8 | saq_b4_m16 0.9260 812 | saq_b4_m24 0.9260 731
+  nprobe    12 | saq_b4_m16 0.9448 728 | saq_b4_m24 0.9448 660
+  nprobe    16 | saq_b4_m16 0.9546 659 | saq_b4_m24 0.9546 602
+  nprobe    24 | saq_b4_m16 0.9644 556 | saq_b4_m24 0.9644 514
+  nprobe    32 | saq_b4_m16 0.9678 483 | saq_b4_m24 0.9678 449
+  nprobe    48 | saq_b4_m16 0.9724 383 | saq_b4_m24 0.9724 361
+  nprobe    64 | saq_b4_m16 0.9776 319 | saq_b4_m24 0.9776 301
+  nprobe    96 | saq_b4_m16 0.9822 238 | saq_b4_m24 0.9822 226
+  nprobe   128 | saq_b4_m16 0.9844 188 | saq_b4_m24 0.9844 180
+  nprobe   192 | saq_b4_m16 0.9856 128 | saq_b4_m24 0.9856 128
+  nprobe   256 | saq_b4_m16 0.9876 102 | saq_b4_m24 0.9876 100
+  nprobe   384 | saq_b4_m16 0.9886 73 | saq_b4_m24 0.9886 72
+  nprobe   512 | saq_b4_m16 0.9894 57 | saq_b4_m24 0.9894 56
+[interleaved] k = 100 -> results_10m/ho/tuneAedge/msmarco10m_k100_p4
+  nprobe     1 | saq_b4_m16 0.5113 937 | saq_b4_m24 0.5113 837
+  nprobe     2 | saq_b4_m16 0.6527 867 | saq_b4_m24 0.6527 781
+  nprobe     4 | saq_b4_m16 0.7602 783 | saq_b4_m24 0.7602 711
+  nprobe     8 | saq_b4_m16 0.8444 672 | saq_b4_m24 0.8444 619
+  nprobe    12 | saq_b4_m16 0.8808 597 | saq_b4_m24 0.8808 555
+  nprobe    16 | saq_b4_m16 0.9018 540 | saq_b4_m24 0.9018 504
+  nprobe    24 | saq_b4_m16 0.9250 455 | saq_b4_m24 0.9250 429
+  nprobe    32 | saq_b4_m16 0.9373 393 | saq_b4_m24 0.9373 375
+  nprobe    48 | saq_b4_m16 0.9532 314 | saq_b4_m24 0.9532 300
+  nprobe    64 | saq_b4_m16 0.9610 261 | saq_b4_m24 0.9610 250
+  nprobe    96 | saq_b4_m16 0.9689 193 | saq_b4_m24 0.9689 186
+  nprobe   128 | saq_b4_m16 0.9741 149 | saq_b4_m24 0.9741 149
+  nprobe   192 | saq_b4_m16 0.9792 108 | saq_b4_m24 0.9792 107
+  nprobe   256 | saq_b4_m16 0.9823 87 | saq_b4_m24 0.9823 85
+  nprobe   384 | saq_b4_m16 0.9847 63 | saq_b4_m24 0.9847 61
+  nprobe   512 | saq_b4_m16 0.9863 49 | saq_b4_m24 0.9863 48

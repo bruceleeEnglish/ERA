@@ -1,0 +1,51 @@
+[interleaved] base vectors on node 1, everything else on node 0
+[interleaved] msmarco10m: n=10000000 d=1024 nlist=4096 nq=500 (queries 500..999) repeats=3 search cpu=2
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 10.98 s (20 threads), 128 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 1: 0.7051 ms/query at nprobe=1
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 10.40 s (20 threads), 128 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 2: 0.6922 ms/query at nprobe=1
+  [e8q_b1] kept the instance at 0.6922 ms/query
+  [e8q_b1] memory of this arm: 3459 MB resident, 41% in huge pages
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b2] segmented quantizer v2, plan 128:5 448:3 448:0 {filter lead 1-bit, pooled slack} {tables u16 u8} {fp16 first-pass factors} {tail sketch simplex 64 bits over 256 of 448 dims; z 2.50} [stage-major blocks 3264 B/32 vectors (stage 0: 1280 B), record 192 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 124.81 s (20 threads), 298.0 bytes/vector, memory options 0x4bb
+  [ours_b2] placement trial 1: 0.7302 ms/query at nprobe=1
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b2] segmented quantizer v2, plan 128:5 448:3 448:0 {filter lead 1-bit, pooled slack} {tables u16 u8} {fp16 first-pass factors} {tail sketch simplex 64 bits over 256 of 448 dims; z 2.50} [stage-major blocks 3264 B/32 vectors (stage 0: 1280 B), record 192 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 126.03 s (20 threads), 298.0 bytes/vector, memory options 0x4bb
+  [ours_b2] placement trial 2: 0.7162 ms/query at nprobe=1
+  [ours_b2] kept the instance at 0.7162 ms/query
+  [ours_b2] memory of this arm: 2949 MB resident, 98% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=5.3342781GB N1=37.136005GB
+[interleaved] k = 10 -> results_e8q/msmarco10m/final/msmarco10m_k10
+  nprobe     1 | e8q_b1 0.6214 1421 | ours_b2 0.6512 1381
+  nprobe     2 | e8q_b1 0.7432 1336 | ours_b2 0.7818 1336
+  nprobe     4 | e8q_b1 0.8162 1193 | ours_b2 0.8664 1265
+  nprobe     8 | e8q_b1 0.8598 995 | ours_b2 0.9166 1156
+  nprobe    12 | e8q_b1 0.8670 855 | ours_b2 0.9274 1072
+  nprobe    16 | e8q_b1 0.8722 749 | ours_b2 0.9346 1002
+  nprobe    24 | e8q_b1 0.8784 599 | ours_b2 0.9418 885
+  nprobe    32 | e8q_b1 0.8810 501 | ours_b2 0.9454 796
+  nprobe    48 | e8q_b1 0.8846 377 | ours_b2 0.9498 663
+  nprobe    64 | e8q_b1 0.8860 302 | ours_b2 0.9524 568
+  nprobe    96 | e8q_b1 0.8870 212 | ours_b2 0.9544 442
+  nprobe   128 | e8q_b1 0.8876 159 | ours_b2 0.9558 362
+  nprobe   192 | e8q_b1 0.8894 112 | ours_b2 0.9572 265
+  nprobe   256 | e8q_b1 0.8894 87 | ours_b2 0.9570 209
+  nprobe   384 | e8q_b1 0.8896 61 | ours_b2 0.9578 144
+  nprobe   512 | e8q_b1 0.8900 47 | ours_b2 0.9582 111
+[interleaved] k = 100 -> results_e8q/msmarco10m/final/msmarco10m_k100
+  nprobe     1 | e8q_b1 0.5643 1392 | ours_b2 0.5841 1252
+  nprobe     2 | e8q_b1 0.6791 1305 | ours_b2 0.7116 1186
+  nprobe     4 | e8q_b1 0.7523 1171 | ours_b2 0.7989 1098
+  nprobe     8 | e8q_b1 0.8055 978 | ours_b2 0.8663 978
+  nprobe    12 | e8q_b1 0.8252 842 | ours_b2 0.8921 893
+  nprobe    16 | e8q_b1 0.8349 739 | ours_b2 0.9061 826
+  nprobe    24 | e8q_b1 0.8451 592 | ours_b2 0.9211 721
+  nprobe    32 | e8q_b1 0.8518 496 | ours_b2 0.9299 645
+  nprobe    48 | e8q_b1 0.8582 374 | ours_b2 0.9397 536
+  nprobe    64 | e8q_b1 0.8617 300 | ours_b2 0.9448 461
+  nprobe    96 | e8q_b1 0.8644 211 | ours_b2 0.9492 363
+  nprobe   128 | e8q_b1 0.8663 158 | ours_b2 0.9518 301
+  nprobe   192 | e8q_b1 0.8686 111 | ours_b2 0.9550 225
+  nprobe   256 | e8q_b1 0.8700 87 | ours_b2 0.9566 180
+  nprobe   384 | e8q_b1 0.8706 61 | ours_b2 0.9581 128
+  nprobe   512 | e8q_b1 0.8712 47 | ours_b2 0.9592 100

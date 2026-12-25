@@ -1,0 +1,13 @@
+ours B2: choose l1s128z2.5   l1=706  l1s128z2.5=720  l1s64z2.5=710
+saq B2: recall ceiling more than 0.005 below the best (0.9486, 0.9491), dropped: m2 (0.7552/0.8952), m3 (0.8774/0.9421), m4 (0.9276/0.9484)
+saq B2: choose m12   m12=393  m16=384  m24=388  m6=385  m8=388
+ours B3: choose l1s96z2.5   l1=573  l1s96z2.5=621
+saq B3: recall ceiling more than 0.005 below the best (0.9716, 0.9665), dropped: m2 (0.7588/0.9058), m3 (0.8902/0.9587), m4 (0.9474/0.9656)
+saq B3: choose m12   m12=349  m16=341  m24=344  m6=343  m8=347
+saq B4: recall ceiling more than 0.005 below the best (0.9790, 0.9725), dropped: m2 (0.7326/0.8896), m3 (0.8744/0.9597), m4 (0.9470/0.9712)
+saq B4: choose m8   m12=354  m6=357  m8=362
+ours B4: l1 is the only configuration within SAQ's memory
+saq B5: recall ceiling more than 0.005 below the best (0.9864, 0.9754), dropped: m2 (0.7346/0.8901), m3 (0.8774/0.9619), m4 (0.9536/0.9738)
+saq B5: choose m12   m12=361  m16=345  m24=354  m6=348  m8=349
+ours B5: l1 is the only configuration within SAQ's memory
+SAQM="2:12 3:12 4:8 5:12" OURSC="2:l1s128z2.5 3:l1s96z2.5 4:l1 5:l1" BUDGET="2:444 3:644 4:820 5:1012"

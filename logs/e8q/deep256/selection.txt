@@ -1,0 +1,1 @@
+choose e16   e16=3318  e32=3233  e64=2870   (geometric mean of the QPS over 32 points; largest difference in recall 0.0016)

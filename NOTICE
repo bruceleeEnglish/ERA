@@ -1,0 +1,20 @@
+ERA: Energy-Aware Read Allocation for Quantized Vector Search
+Copyright 2026 the authors of ERA
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product contains code derived from RaBitQ-Library
+(https://github.com/VectorDB-NTU/RaBitQ-Library, commit 9121a79, Apache License, Version 2.0):
+  methods/era/fastscan_inline.hpp   the one-plane FastScan kernels follow accumulate_chunk_avx512 and
+                                    accumulate_hacc_chunk_avx512 of src/fastscan/fastscan_avx512.cpp, changed to
+                                    keep the sums in registers.  The kernel for several planes is new.
+
+methods/saq/pca_stream.py performs the computation of python/pca.py of SAQ
+(https://github.com/howarlii/SAQ, commit 2163ebc, Apache License, Version 2.0) in chunks of rows.
+
+methods/e8q/e8q_arm.cpp writes the index file format of E8Q
+(https://github.com/LuShuhang/E8Q, commit 489d6a8, Apache License, Version 2.0); its file header repeats the definition in
+src/internal.hpp of E8Q.
+
+No other third-party source code is part of this repository.  The libraries that the setup scripts download, with their
+versions and licenses, are listed in third_party/README.md.

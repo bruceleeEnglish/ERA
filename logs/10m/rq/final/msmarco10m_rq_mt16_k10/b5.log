@@ -1,0 +1,98 @@
+[interleaved] base vectors on node 1, everything else on node 0
+[interleaved] msmarco10m_rq: n=10000000 d=1024 nlist=4096 nq=1177 (queries 500..1676) repeats=3 search cpu=2
+  [ours_b5] int8 query PCA: relative error |y8 - y16| / |y16| = 5.61e-03
+  [ours_b5] segmented quantizer v2, plan 128:9 256:7 320:5 192:2 128:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 768 dims; z 2.50} [stage-major blocks 5312 B/32 vectors (stage 0: 1408 B), record 536 B; query PCA rows 0..704 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 195.23 s (20 threads), 706.0 bytes/vector, memory options 0x4a1
+  [ours_b5] placement trial 1: 0.0549 ms/query at nprobe=1
+  [ours_b5] int8 query PCA: relative error |y8 - y16| / |y16| = 5.61e-03
+  [ours_b5] segmented quantizer v2, plan 128:9 256:7 320:5 192:2 128:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 768 dims; z 2.50} [stage-major blocks 5312 B/32 vectors (stage 0: 1408 B), record 536 B; query PCA rows 0..704 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 168.36 s (20 threads), 706.0 bytes/vector, memory options 0x4a1
+  [ours_b5] placement trial 2: 0.0542 ms/query at nprobe=1
+  [ours_b5] kept the instance at 0.0542 ms/query
+  [ours_b5] memory of this arm: 9982 MB resident, 68% in huge pages
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261206 21:58:27.692615 299355 ivf.hpp:233] Loading IVF...
+I20261206 21:58:27.693676 299355 ivf.hpp:238] 	Loading meta data...
+I20261206 21:58:29.634776 299355 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261206 21:58:38.725349 299355 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_query_pca.fvecs loaded (Rows 1677 Cols 1024)
+  [saq_b5] SAQ B=5 m=8 loaded from third_party/SAQ/data/msmarco10m_rq/ivf4096_b5_caq_adj_seg_pca.index (712.4 bytes/vector incl. its layout); PCA check max|diff|=2.98e-08; query PCA timed
+I20261206 21:58:39.139879 299355 ivf.hpp:233] Loading IVF...
+I20261206 21:58:39.139972 299355 ivf.hpp:238] 	Loading meta data...
+I20261206 21:58:41.056797 299355 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261206 21:58:44.269902 299355 ivf.hpp:263] Index loaded
+  [saq_b5] placement trial 1: 0.0818 ms/query at nprobe=1
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_query_pca.fvecs loaded (Rows 1677 Cols 1024)
+  [saq_b5] SAQ B=5 m=8 loaded from third_party/SAQ/data/msmarco10m_rq/ivf4096_b5_caq_adj_seg_pca.index (712.4 bytes/vector incl. its layout); PCA check max|diff|=2.98e-08; query PCA timed
+  [saq_b5] placement trial 2: 0.1004 ms/query at nprobe=1
+  [saq_b5] kept the instance at 0.0818 ms/query
+  [saq_b5] memory of this arm: 6833 MB resident, 98% in huge pages
+I20261206 21:58:45.380666 299355 ivf.hpp:233] Loading IVF...
+I20261206 21:58:45.380753 299355 ivf.hpp:238] 	Loading meta data...
+I20261206 21:58:47.209641 299355 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261206 21:58:55.071959 299355 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_query_pca.fvecs loaded (Rows 1677 Cols 1024)
+  [caq_b5] CAQ (SAQ code, no segmentation) B=5 m=4 loaded from third_party/SAQ/data/msmarco10m_rq/ivf4096_b5_caq_adj_pca.index (664.6 bytes/vector incl. its layout); PCA check max|diff|=2.98e-08; query PCA timed
+I20261206 21:58:55.620419 299355 ivf.hpp:233] Loading IVF...
+I20261206 21:58:55.620508 299355 ivf.hpp:238] 	Loading meta data...
+I20261206 21:58:57.436146 299355 ivf.hpp:194] Initializing done... num_points: 10000000
+I20261206 21:58:59.768208 299355 ivf.hpp:263] Index loaded
+  [caq_b5] placement trial 1: 0.1133 ms/query at nprobe=1
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_matrix.fvecs loaded (Rows 1024 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_pca_mean.fvecs loaded (Rows 1 Cols 1024)
+File third_party/SAQ/data/msmarco10m_rq/msmarco10m_rq_query_pca.fvecs loaded (Rows 1677 Cols 1024)
+  [caq_b5] CAQ (SAQ code, no segmentation) B=5 m=4 loaded from third_party/SAQ/data/msmarco10m_rq/ivf4096_b5_caq_adj_pca.index (664.6 bytes/vector incl. its layout); PCA check max|diff|=2.98e-08; query PCA timed
+  [caq_b5] placement trial 2: 0.1014 ms/query at nprobe=1
+  [caq_b5] kept the instance at 0.1014 ms/query
+  [caq_b5] memory of this arm: 6348 MB resident, 100% in huge pages
+  [lib_5bit] RaBitQ-Library bits=5 built in 40.81 s (20 threads)
+  [lib_5bit] placement trial 1: 0.0494 ms/query at nprobe=1
+  [lib_5bit] RaBitQ-Library bits=5 built in 40.85 s (20 threads)
+  [lib_5bit] placement trial 2: 0.0498 ms/query at nprobe=1
+  [lib_5bit] kept the instance at 0.0494 ms/query
+  [lib_5bit] memory of this arm: 6758 MB resident, 100% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=27.920616GB N1=36.532444GB
+[interleaved] k = 10 -> results_10m/rq/final/msmarco10m_rq_mt16_k10
+  throughput mode: 16 query threads, batch 32
+  nprobe     1 | ours_b5 0.4619 18123 | saq_b5 0.4630 11538 | caq_b5 0.4596 9670 | lib_5bit 0.4599 19854
+  nprobe     2 | ours_b5 0.5835 16649 | saq_b5 0.5847 10669 | caq_b5 0.5800 8846 | lib_5bit 0.5806 18205
+  nprobe     4 | ours_b5 0.6806 14706 | saq_b5 0.6821 9491 | caq_b5 0.6756 7694 | lib_5bit 0.6769 15254
+  nprobe     8 | ours_b5 0.7563 11956 | saq_b5 0.7577 7584 | caq_b5 0.7498 5999 | lib_5bit 0.7521 10610
+  nprobe    12 | ours_b5 0.7935 10026 | saq_b5 0.7944 6221 | caq_b5 0.7860 4873 | lib_5bit 0.7884 7756
+  nprobe    16 | ours_b5 0.8156 8577 | saq_b5 0.8165 5324 | caq_b5 0.8077 4173 | lib_5bit 0.8101 5996
+  nprobe    24 | ours_b5 0.8426 6862 | saq_b5 0.8437 4140 | caq_b5 0.8338 3206 | lib_5bit 0.8366 4150
+  nprobe    32 | ours_b5 0.8624 5693 | saq_b5 0.8636 3412 | caq_b5 0.8528 2602 | lib_5bit 0.8558 3124
+  nprobe    48 | ours_b5 0.8850 4303 | saq_b5 0.8857 2544 | caq_b5 0.8745 1888 | lib_5bit 0.8777 2125
+  nprobe    64 | ours_b5 0.8997 3488 | saq_b5 0.9008 2036 | caq_b5 0.8893 1486 | lib_5bit 0.8923 1615
+  nprobe    96 | ours_b5 0.9167 2528 | saq_b5 0.9175 1462 | caq_b5 0.9054 1046 | lib_5bit 0.9083 1096
+  nprobe   128 | ours_b5 0.9299 1994 | saq_b5 0.9308 1149 | caq_b5 0.9184 809 | lib_5bit 0.9214 833
+  nprobe   192 | ours_b5 0.9436 1411 | saq_b5 0.9444 801 | caq_b5 0.9314 560 | lib_5bit 0.9350 564
+  nprobe   256 | ours_b5 0.9516 1090 | saq_b5 0.9524 615 | caq_b5 0.9390 428 | lib_5bit 0.9429 429
+  nprobe   384 | ours_b5 0.9609 752 | saq_b5 0.9619 422 | caq_b5 0.9479 289 | lib_5bit 0.9521 288
+  nprobe   512 | ours_b5 0.9662 577 | saq_b5 0.9672 323 | caq_b5 0.9532 218 | lib_5bit 0.9569 217
+  nprobe   768 | ours_b5 0.9737 396 | saq_b5 0.9752 222 | caq_b5 0.9605 146 | lib_5bit 0.9643 144
+  nprobe  1024 | ours_b5 0.9777 303 | saq_b5 0.9791 170 | caq_b5 0.9643 109 | lib_5bit 0.9678 108
+[interleaved] k = 100 -> results_10m/rq/final/msmarco10m_rq_mt16_k100
+  throughput mode: 16 query threads, batch 32
+  nprobe     1 | ours_b5 0.4124 15301 | saq_b5 0.4125 10214 | caq_b5 0.4119 9015 | lib_5bit 0.4123 16767
+  nprobe     2 | ours_b5 0.5312 13210 | saq_b5 0.5314 8935 | caq_b5 0.5305 8233 | lib_5bit 0.5309 14725
+  nprobe     4 | ours_b5 0.6341 10720 | saq_b5 0.6344 7413 | caq_b5 0.6332 7036 | lib_5bit 0.6334 11964
+  nprobe     8 | ours_b5 0.7154 7960 | saq_b5 0.7159 5574 | caq_b5 0.7141 5512 | lib_5bit 0.7145 8544
+  nprobe    12 | ours_b5 0.7570 6462 | saq_b5 0.7575 4542 | caq_b5 0.7554 4577 | lib_5bit 0.7559 6548
+  nprobe    16 | ours_b5 0.7813 5513 | saq_b5 0.7819 3890 | caq_b5 0.7794 3880 | lib_5bit 0.7799 5233
+  nprobe    24 | ours_b5 0.8161 4311 | saq_b5 0.8167 3031 | caq_b5 0.8138 3018 | lib_5bit 0.8144 3802
+  nprobe    32 | ours_b5 0.8393 3590 | saq_b5 0.8399 2493 | caq_b5 0.8368 2472 | lib_5bit 0.8374 2941
+  nprobe    48 | ours_b5 0.8681 2717 | saq_b5 0.8689 1860 | caq_b5 0.8650 1808 | lib_5bit 0.8658 2042
+  nprobe    64 | ours_b5 0.8855 2228 | saq_b5 0.8862 1507 | caq_b5 0.8821 1436 | lib_5bit 0.8828 1569
+  nprobe    96 | ours_b5 0.9075 1662 | saq_b5 0.9081 1094 | caq_b5 0.9031 1018 | lib_5bit 0.9041 1063
+  nprobe   128 | ours_b5 0.9217 1340 | saq_b5 0.9224 868 | caq_b5 0.9169 793 | lib_5bit 0.9178 810
+  nprobe   192 | ours_b5 0.9380 975 | saq_b5 0.9388 616 | caq_b5 0.9326 548 | lib_5bit 0.9336 554
+  nprobe   256 | ours_b5 0.9477 776 | saq_b5 0.9483 481 | caq_b5 0.9416 420 | lib_5bit 0.9428 422
+  nprobe   384 | ours_b5 0.9598 557 | saq_b5 0.9604 337 | caq_b5 0.9531 286 | lib_5bit 0.9543 284
+  nprobe   512 | ours_b5 0.9671 437 | saq_b5 0.9679 262 | caq_b5 0.9601 217 | lib_5bit 0.9611 215
+  nprobe   768 | ours_b5 0.9759 312 | saq_b5 0.9766 183 | caq_b5 0.9684 145 | lib_5bit 0.9694 144
+  nprobe  1024 | ours_b5 0.9805 246 | saq_b5 0.9812 143 | caq_b5 0.9727 109 | lib_5bit 0.9737 108

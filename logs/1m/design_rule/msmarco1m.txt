@@ -1,0 +1,21 @@
+data/msmarco1m: 204605 (query, vector) pairs; mean |u|^2 = 0.5751, mean |v|^2 = 0.7497
+plan 128x5-448x3-448x0: lead 128 d, coded tail 448 d; W_T/w_0 = 0.948 (data energy ratio E_T/E_0 = 1.043); global rotation penalty (W_T / sum w_t)^2 = 1.000
+   segment w_s / w_0: 128x5: 1.000  448x3: 0.948  448x0: 0.076
+   population: rms W_T / rms w_0 = 0.946 (mean ratio 0.948); global tail sketch vs best fixed per-segment allocation E[W_T^2] / (sum rms w_t)^2 = 1.000; proportionality of the profiles over all coded segments, mean (sum w_s / w_g)^2 = 0.990
+   rule M (simplex code): L1: 145  L2: 294  L3: 599   (sign code: L1: 166  L2: 336  L3: 684)
+   interval of M (simplex code): L1: 106-201  L2: 201-431  L3: 431-833
+plan 192x6-384x4-128x2-320x0: lead 192 d, coded tail 512 d; W_T/w_0 = 0.591 (data energy ratio E_T/E_0 = 0.650); global rotation penalty (W_T / sum w_t)^2 = 1.001
+   segment w_s / w_0: 192x6: 1.000  384x4: 0.552  128x2: 0.039  320x0: 0.021
+   population: rms W_T / rms w_0 = 0.593 (mean ratio 0.591); global tail sketch vs best fixed per-segment allocation E[W_T^2] / (sum rms w_t)^2 = 1.000; proportionality of the profiles over all coded segments, mean (sum w_s / w_g)^2 = 0.990
+   rule M (simplex code): L1: 136  L2: 275  L3: 560   (sign code: L1: 155  L2: 314  L3: 640)
+   interval of M (simplex code): L1: 99-188  L2: 188-403  L3: 403-780
+plan 192x8-384x5-256x2-192x0: lead 192 d, coded tail 640 d; W_T/w_0 = 0.605 (data energy ratio E_T/E_0 = 0.665); global rotation penalty (W_T / sum w_t)^2 = 1.001
+   segment w_s / w_0: 192x8: 1.000  384x5: 0.552  256x2: 0.052  192x0: 0.008
+   population: rms W_T / rms w_0 = 0.607 (mean ratio 0.605); global tail sketch vs best fixed per-segment allocation E[W_T^2] / (sum rms w_t)^2 = 1.000; proportionality of the profiles over all coded segments, mean (sum w_s / w_g)^2 = 0.990
+   rule M (simplex code): L1: 139  L2: 281  L3: 573   (sign code: L1: 159  L2: 322  L3: 655)
+   interval of M (simplex code): L1: 102-192  L2: 192-413  L3: 413-798
+plan 128x9-256x7-320x5-192x2-128x0: lead 128 d, coded tail 768 d; W_T/w_0 = 1.019 (data energy ratio E_T/E_0 = 1.122); global rotation penalty (W_T / sum w_t)^2 = 1.003
+   segment w_s / w_0: 128x9: 1.000  256x7: 0.722  320x5: 0.273  192x2: 0.022  128x0: 0.005
+   population: rms W_T / rms w_0 = 1.017 (mean ratio 1.019); global tail sketch vs best fixed per-segment allocation E[W_T^2] / (sum rms w_t)^2 = 0.999; proportionality of the profiles over all coded segments, mean (sum w_s / w_g)^2 = 0.988
+   rule M (simplex code): L1: 156  L2: 316  L3: 644   (sign code: L1: 179  L2: 361  L3: 735)
+   interval of M (simplex code): L1: 114-216  L2: 216-463  L3: 463-896

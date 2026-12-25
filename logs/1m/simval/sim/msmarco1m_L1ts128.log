@@ -1,0 +1,12 @@
+[sim] index ready in 32 s: n=1000000 D=1024 segments 192x8(E=0.3136) 384x5(E=0.1908) 256x2(E=0.01821) dropped 192 dims
+[sim] 10 queries, 10 s
+[sim] 20 queries, 20 s
+[sim] 30 queries, 29 s
+[sim] 40 queries, 39 s
+[sim] 50 queries, 49 s
+[sim] 60 queries, 58 s
+[sim] 70 queries, 67 s
+[sim] 80 queries, 76 s
+[sim] 90 queries, 85 s
+[sim] 100 queries, 94 s
+[sim] written results_1m/simval/sim/msmarco1m_L1ts128.json

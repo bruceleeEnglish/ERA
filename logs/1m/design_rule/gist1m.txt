@@ -1,0 +1,16 @@
+data/gist1m: 204761 (query, vector) pairs; mean |u|^2 = 0.9176, mean |v|^2 = 1.1304
+plan 64x8-192x4-256x2-448x0: lead 64 d, coded tail 448 d; W_T/w_0 = 0.574 (data energy ratio E_T/E_0 = 0.648); global rotation penalty (W_T / sum w_t)^2 = 1.007
+   segment w_s / w_0: 64x8: 1.000  192x4: 0.447  256x2: 0.125  448x0: 0.039
+   population: rms W_T / rms w_0 = 0.602 (mean ratio 0.574); global tail sketch vs best fixed per-segment allocation E[W_T^2] / (sum rms w_t)^2 = 0.993; proportionality of the profiles over all coded segments, mean (sum w_s / w_g)^2 = 0.984
+   rule M (simplex code): L1: 44  L2: 89  L3: 181   (sign code: L1: 50  L2: 102  L3: 207)
+   interval of M (simplex code): L1: 32-61  L2: 61-130  L3: 130-252
+plan 64x9-192x6-320x4-256x2-128x0: lead 64 d, coded tail 768 d; W_T/w_0 = 0.612 (data energy ratio E_T/E_0 = 0.691); global rotation penalty (W_T / sum w_t)^2 = 1.013
+   segment w_s / w_0: 64x9: 1.000  192x6: 0.447  320x4: 0.138  256x2: 0.023  128x0: 0.003
+   population: rms W_T / rms w_0 = 0.647 (mean ratio 0.612); global tail sketch vs best fixed per-segment allocation E[W_T^2] / (sum rms w_t)^2 = 0.985; proportionality of the profiles over all coded segments, mean (sum w_s / w_g)^2 = 0.981
+   rule M (simplex code): L1: 47  L2: 95  L3: 193   (sign code: L1: 54  L2: 108  L3: 221)
+   interval of M (simplex code): L1: 34-65  L2: 65-139  L3: 139-269
+plan 64x9-192x7-320x5-320x3-64x0: lead 64 d, coded tail 832 d; W_T/w_0 = 0.614 (data energy ratio E_T/E_0 = 0.694); global rotation penalty (W_T / sum w_t)^2 = 1.013
+   segment w_s / w_0: 64x9: 1.000  192x7: 0.447  320x5: 0.138  320x3: 0.025  64x0: 0.001
+   population: rms W_T / rms w_0 = 0.650 (mean ratio 0.614); global tail sketch vs best fixed per-segment allocation E[W_T^2] / (sum rms w_t)^2 = 0.984; proportionality of the profiles over all coded segments, mean (sum w_s / w_g)^2 = 0.981
+   rule M (simplex code): L1: 47  L2: 95  L3: 194   (sign code: L1: 54  L2: 109  L3: 222)
+   interval of M (simplex code): L1: 34-65  L2: 65-140  L3: 140-270

@@ -1,0 +1,72 @@
+[interleaved] openai1536: n=999000 d=1536 nlist=4096 nq=500 (queries 0..499) repeats=3 search cpu=2
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.50 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 1: 1.1053 ms/query at nprobe=1
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.50 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 2: 1.5092 ms/query at nprobe=1
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 3: 1.3619 ms/query at nprobe=1
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 4: 1.4915 ms/query at nprobe=1
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 5: 1.3619 ms/query at nprobe=1
+  [e8q_b1_e16] kept the instance at 1.1053 ms/query
+  [e8q_b1_e16] memory of this arm: 252 MB resident, 97% in huge pages
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.50 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 1: 1.5313 ms/query at nprobe=1
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 2: 1.2344 ms/query at nprobe=1
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 3: 1.4014 ms/query at nprobe=1
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 4: 1.4906 ms/query at nprobe=1
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 5: 1.3798 ms/query at nprobe=1
+  [e8q_b1_e32] kept the instance at 1.2344 ms/query
+  [e8q_b1_e32] memory of this arm: 247 MB resident, 98% in huge pages
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 1: 1.5689 ms/query at nprobe=1
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 2: 1.1094 ms/query at nprobe=1
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 3: 1.4480 ms/query at nprobe=1
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 4: 1.4965 ms/query at nprobe=1
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 5: 1.4331 ms/query at nprobe=1
+  [e8q_b1_e64] kept the instance at 1.1094 ms/query
+  [e8q_b1_e64] memory of this arm: 247 MB resident, 99% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=6.4839668GB N1=0.0018615723GB
+[interleaved] k = 10 -> results_e8q/openai1536/tune/openai1536_k10
+  nprobe     1 | e8q_b1_e16 0.4784 889 | e8q_b1_e32 0.4784 796 | e8q_b1_e64 0.4784 892
+  nprobe     2 | e8q_b1_e16 0.5768 883 | e8q_b1_e32 0.5768 795 | e8q_b1_e64 0.5770 845
+  nprobe     4 | e8q_b1_e16 0.6536 866 | e8q_b1_e32 0.6536 789 | e8q_b1_e64 0.6534 836
+  nprobe     8 | e8q_b1_e16 0.7156 846 | e8q_b1_e32 0.7156 769 | e8q_b1_e64 0.7152 804
+  nprobe    12 | e8q_b1_e16 0.7474 821 | e8q_b1_e32 0.7474 752 | e8q_b1_e64 0.7474 777
+  nprobe    16 | e8q_b1_e16 0.7662 797 | e8q_b1_e32 0.7662 732 | e8q_b1_e64 0.7658 749
+  nprobe    24 | e8q_b1_e16 0.7822 757 | e8q_b1_e32 0.7822 700 | e8q_b1_e64 0.7816 699
+  nprobe    32 | e8q_b1_e16 0.7962 735 | e8q_b1_e32 0.7962 676 | e8q_b1_e64 0.7956 664
+  nprobe    48 | e8q_b1_e16 0.8136 677 | e8q_b1_e32 0.8136 627 | e8q_b1_e64 0.8128 593
+  nprobe    64 | e8q_b1_e16 0.8242 626 | e8q_b1_e32 0.8242 585 | e8q_b1_e64 0.8234 542
+  nprobe    96 | e8q_b1_e16 0.8406 546 | e8q_b1_e32 0.8406 514 | e8q_b1_e64 0.8398 458
+  nprobe   128 | e8q_b1_e16 0.8494 485 | e8q_b1_e32 0.8494 460 | e8q_b1_e64 0.8488 398
+  nprobe   192 | e8q_b1_e16 0.8578 397 | e8q_b1_e32 0.8578 378 | e8q_b1_e64 0.8570 315
+  nprobe   256 | e8q_b1_e16 0.8632 335 | e8q_b1_e32 0.8632 321 | e8q_b1_e64 0.8624 259
+  nprobe   384 | e8q_b1_e16 0.8686 248 | e8q_b1_e32 0.8686 243 | e8q_b1_e64 0.8682 189
+  nprobe   512 | e8q_b1_e16 0.8702 195 | e8q_b1_e32 0.8702 197 | e8q_b1_e64 0.8698 147
+[interleaved] k = 100 -> results_e8q/openai1536/tune/openai1536_k100
+  nprobe     1 | e8q_b1_e16 0.4071 893 | e8q_b1_e32 0.4071 795 | e8q_b1_e64 0.4072 850
+  nprobe     2 | e8q_b1_e16 0.5186 878 | e8q_b1_e32 0.5186 787 | e8q_b1_e64 0.5186 847
+  nprobe     4 | e8q_b1_e16 0.6130 861 | e8q_b1_e32 0.6130 776 | e8q_b1_e64 0.6131 829
+  nprobe     8 | e8q_b1_e16 0.6865 836 | e8q_b1_e32 0.6865 764 | e8q_b1_e64 0.6866 793
+  nprobe    12 | e8q_b1_e16 0.7222 815 | e8q_b1_e32 0.7222 742 | e8q_b1_e64 0.7221 768
+  nprobe    16 | e8q_b1_e16 0.7428 790 | e8q_b1_e32 0.7428 730 | e8q_b1_e64 0.7428 743
+  nprobe    24 | e8q_b1_e16 0.7692 759 | e8q_b1_e32 0.7692 697 | e8q_b1_e64 0.7689 696
+  nprobe    32 | e8q_b1_e16 0.7832 725 | e8q_b1_e32 0.7832 668 | e8q_b1_e64 0.7830 657
+  nprobe    48 | e8q_b1_e16 0.8026 669 | e8q_b1_e32 0.8026 622 | e8q_b1_e64 0.8028 591
+  nprobe    64 | e8q_b1_e16 0.8139 621 | e8q_b1_e32 0.8139 580 | e8q_b1_e64 0.8140 534
+  nprobe    96 | e8q_b1_e16 0.8282 544 | e8q_b1_e32 0.8282 512 | e8q_b1_e64 0.8282 456
+  nprobe   128 | e8q_b1_e16 0.8366 484 | e8q_b1_e32 0.8366 458 | e8q_b1_e64 0.8367 396
+  nprobe   192 | e8q_b1_e16 0.8465 396 | e8q_b1_e32 0.8465 379 | e8q_b1_e64 0.8466 313
+  nprobe   256 | e8q_b1_e16 0.8530 334 | e8q_b1_e32 0.8530 320 | e8q_b1_e64 0.8531 259
+  nprobe   384 | e8q_b1_e16 0.8596 247 | e8q_b1_e32 0.8596 242 | e8q_b1_e64 0.8594 188
+  nprobe   512 | e8q_b1_e16 0.8635 194 | e8q_b1_e32 0.8635 196 | e8q_b1_e64 0.8635 145

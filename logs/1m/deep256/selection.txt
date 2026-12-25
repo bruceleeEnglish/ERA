@@ -1,0 +1,7 @@
+ours B4: choose l1   l1=2825  l1s32z2.5=2774
+saq B4: recall ceiling more than 0.005 below the best (0.9546, 0.9704), dropped: m2 (0.9492/0.9696)
+saq B4: choose m3   m12=2053  m3=2068  m4=2059  m6=2054  m8=2052
+ours B5: choose l1   l1=2944  l1s32z2.5=2916
+saq B5: recall ceiling more than 0.005 below the best (0.9730, 0.9806), dropped: m2 (0.9674/0.9800)
+saq B5: choose m3   m12=2293  m3=2297  m4=2296  m6=2294  m8=2296
+SAQM="4:3 5:3" OURSC="4:l1 5:l1" BUDGET="4:164 5:196"

@@ -1,0 +1,1 @@
+arms: ours_b4=seg2x:gcsrq8h:192x8-384x5-256x2-192x0:pool1:ts128z2.5,oursn_b4=seg2x:gcsrq8hn:192x8-384x5-256x2-192x0:pool1:ts128z2.5,saq_b4=saq:4:m12,saqn_b4=saq:4:nopca:m12,caq_b4=saq:4:caq,lib_4bit=lib:4

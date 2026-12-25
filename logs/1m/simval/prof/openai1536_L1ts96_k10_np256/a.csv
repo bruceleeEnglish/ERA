@@ -1,0 +1,2 @@
+dataset,method,code,mode,bits_per_dim,bytes_per_vector,build_s,build_threads,kappa,lut,nprobe,k,recall,qps,latency_ms,time_min_s,time_max_s,scanned_per_query,exact_per_query,repeats,protocol,memory_numa
+openai1536,Ours: segmented v2,seg2,128x7-256x5-448x3-448x2-256x0/pool1,NA,642,17.221277,20,NA,per-segment,256,10,0.956,503.82681,1.984809,0.19822267,0.19885768,66466.2,134.17,3,interleaved,N0=6.5346146GB N1=0.0013046265GB

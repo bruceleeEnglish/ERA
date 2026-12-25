@@ -1,0 +1,8 @@
+[interleaved] deep256: n=1000000 d=256 nlist=4096 nq=100 (queries 0..99) repeats=3 search cpu=2
+  [a] int8 query PCA: relative error |y8 - y16| / |y16| = 7.93e-03
+  [a] segmented quantizer v2, plan 64:7 192:4 {filter lead 1-bit, pooled slack} {tables u16 u16} {fp16 first-pass factors} [stage-major blocks 1536 B/32 vectors (stage 0: 576 B), record 136 B; query PCA rows 0..64 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 2.50 s (20 threads), 188.0 bytes/vector, memory options 0x4bb
+  [a] memory of this arm: 218 MB resident, 90% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=1.1824989GB N1=0.0012168884GB
+  nprobe    64 | a 0.8957 2285
+[seg2 stats] blocks 212888; abandoned after segment: 0:0.038 1:0.255; reached refinement 0.707
+[seg2 prof] kcycles/query: pca=8.2 seg-prepare=7.5 routing=364.5 probe-setup=8.2 lead-stage=108.6 other-stages=100.1 refine=336.2

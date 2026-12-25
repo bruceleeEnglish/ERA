@@ -1,0 +1,983 @@
+{
+ "plan": "64x9-192x6-320x4-256x2-128x0",
+ "data": "data/gist1m",
+ "nq": 100,
+ "nprobe": [
+  16,
+  64,
+  256
+ ],
+ "designs": [
+  {
+   "name": "exact",
+   "bits": [
+    0
+   ],
+   "bytes": [
+    0
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 5690.3,
+     "refined2": 5690.3,
+     "scanned": 5690.3,
+     "loss": 0.0,
+     "recall_gt": 0.717
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 23153.8,
+     "refined2": 23153.8,
+     "scanned": 23153.8,
+     "loss": 0.0,
+     "recall_gt": 0.912
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 91333.4,
+     "refined2": 91333.4,
+     "scanned": 91333.4,
+     "loss": 0.0,
+     "recall_gt": 0.977
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 5690.3,
+     "refined2": 5690.3,
+     "scanned": 5690.3,
+     "loss": 0.0,
+     "recall_gt": 0.6113
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 23153.8,
+     "refined2": 23153.8,
+     "scanned": 23153.8,
+     "loss": 0.0,
+     "recall_gt": 0.8623
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 91333.4,
+     "refined2": 91333.4,
+     "scanned": 91333.4,
+     "loss": 0.0,
+     "recall_gt": 0.9806
+    }
+   }
+  },
+  {
+   "name": "oracle (perfect first pass)",
+   "bits": [
+    0
+   ],
+   "bytes": [
+    0
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 60.2,
+     "refined2": 60.2,
+     "scanned": 5690.3,
+     "loss": 0.0,
+     "recall_gt": 0.717
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 63.0,
+     "refined2": 63.0,
+     "scanned": 23153.8,
+     "loss": 0.0,
+     "recall_gt": 0.912
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 63.8,
+     "refined2": 63.8,
+     "scanned": 91333.4,
+     "loss": 0.0,
+     "recall_gt": 0.977
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 412.0,
+     "refined2": 412.0,
+     "scanned": 5690.3,
+     "loss": 0.0,
+     "recall_gt": 0.6113
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 455.7,
+     "refined2": 455.7,
+     "scanned": 23153.8,
+     "loss": 0.0,
+     "recall_gt": 0.8623
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1
+     ],
+     "bytes_per_block": 0.0,
+     "refined": 470.1,
+     "refined2": 470.1,
+     "scanned": 91333.4,
+     "loss": 0.0,
+     "recall_gt": 0.9806
+    }
+   }
+  },
+  {
+   "name": "saq1: lead 1 bit, summed slack",
+   "bits": [
+    64,
+    192,
+    320,
+    256
+   ],
+   "bytes": [
+    960,
+    960,
+    1472,
+    1216
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5,
+      184.6,
+      168.5,
+      142.8
+     ],
+     "bytes_per_block": 4188.2,
+     "refined": 507.9,
+     "refined2": 507.9,
+     "scanned": 5690.3,
+     "loss": 0.0,
+     "recall_gt": 0.717
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8,
+      722.7,
+      565.5,
+      394.6
+     ],
+     "bytes_per_block": 3617.5,
+     "refined": 910.0,
+     "refined2": 910.0,
+     "scanned": 23153.8,
+     "loss": 0.001,
+     "recall_gt": 0.911
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1,
+      2591.8,
+      1509.0,
+      816.0
+     ],
+     "bytes_per_block": 2873.9,
+     "refined": 1393.5,
+     "refined2": 1393.5,
+     "scanned": 91333.4,
+     "loss": 0.001,
+     "recall_gt": 0.976
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5,
+      185.3,
+      182.4,
+      177.2
+     ],
+     "bytes_per_block": 4528.2,
+     "refined": 1474.5,
+     "refined2": 1474.5,
+     "scanned": 5690.3,
+     "loss": 0.0005,
+     "recall_gt": 0.6112
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8,
+      742.2,
+      686.2,
+      606.0
+     ],
+     "bytes_per_block": 4218.5,
+     "refined": 2782.3,
+     "refined2": 2782.3,
+     "scanned": 23153.8,
+     "loss": 0.0003,
+     "recall_gt": 0.8621
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1,
+      2783.3,
+      2134.6,
+      1542.5
+     ],
+     "bytes_per_block": 3541.2,
+     "refined": 4414.7,
+     "refined2": 4414.7,
+     "scanned": 91333.4,
+     "loss": 0.0004,
+     "recall_gt": 0.9802
+    }
+   }
+  },
+  {
+   "name": "pool1: lead 1 bit",
+   "bits": [
+    64,
+    192,
+    320,
+    256
+   ],
+   "bytes": [
+    960,
+    960,
+    1472,
+    1216
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5,
+      184.6,
+      162.4,
+      123.1
+     ],
+     "bytes_per_block": 4011.1,
+     "refined": 343.4,
+     "refined2": 343.4,
+     "scanned": 5690.3,
+     "loss": 0.002,
+     "recall_gt": 0.716
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8,
+      722.7,
+      519.8,
+      303.7
+     ],
+     "bytes_per_block": 3382.1,
+     "refined": 562.4,
+     "refined2": 562.4,
+     "scanned": 23153.8,
+     "loss": 0.002,
+     "recall_gt": 0.91
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1,
+      2591.8,
+      1295.0,
+      554.9
+     ],
+     "bytes_per_block": 2661.6,
+     "refined": 800.9,
+     "refined2": 800.9,
+     "scanned": 91333.4,
+     "loss": 0.003,
+     "recall_gt": 0.974
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5,
+      185.3,
+      181.4,
+      171.9
+     ],
+     "bytes_per_block": 4485.3,
+     "refined": 1165.9,
+     "refined2": 1165.9,
+     "scanned": 5690.3,
+     "loss": 0.0021,
+     "recall_gt": 0.6108
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8,
+      742.2,
+      668.4,
+      546.1
+     ],
+     "bytes_per_block": 4087.2,
+     "refined": 2007.7,
+     "refined2": 2007.7,
+     "scanned": 23153.8,
+     "loss": 0.0017,
+     "recall_gt": 0.8614
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1,
+      2783.3,
+      1967.7,
+      1238.7
+     ],
+     "bytes_per_block": 3334.8,
+     "refined": 2941.0,
+     "refined2": 2941.0,
+     "scanned": 91333.4,
+     "loss": 0.0017,
+     "recall_gt": 0.9791
+    }
+   }
+  },
+  {
+   "name": "pool1 +W",
+   "bits": [
+    64,
+    192,
+    320,
+    256
+   ],
+   "bytes": [
+    960,
+    960,
+    1472,
+    1216
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5,
+      184.5,
+      161.8,
+      121.9
+     ],
+     "bytes_per_block": 3998.2,
+     "refined": 339.8,
+     "refined2": 339.8,
+     "scanned": 5690.3,
+     "loss": 0.002,
+     "recall_gt": 0.716
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8,
+      721.7,
+      515.3,
+      296.6
+     ],
+     "bytes_per_block": 3360.5,
+     "refined": 550.5,
+     "refined2": 550.5,
+     "scanned": 23153.8,
+     "loss": 0.003,
+     "recall_gt": 0.909
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1,
+      2584.9,
+      1271.4,
+      531.6
+     ],
+     "bytes_per_block": 2638.2,
+     "refined": 770.9,
+     "refined2": 770.9,
+     "scanned": 91333.4,
+     "loss": 0.004,
+     "recall_gt": 0.973
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5,
+      185.3,
+      181.3,
+      171.6
+     ],
+     "bytes_per_block": 4482.5,
+     "refined": 1163.5,
+     "refined2": 1163.5,
+     "scanned": 5690.3,
+     "loss": 0.0021,
+     "recall_gt": 0.6108
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8,
+      741.8,
+      666.3,
+      541.6
+     ],
+     "bytes_per_block": 4075.3,
+     "refined": 1993.7,
+     "refined2": 1993.7,
+     "scanned": 23153.8,
+     "loss": 0.0018,
+     "recall_gt": 0.8613
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1,
+      2779.8,
+      1949.5,
+      1212.5
+     ],
+     "bytes_per_block": 3314.0,
+     "refined": 2894.4,
+     "refined2": 2894.4,
+     "scanned": 91333.4,
+     "loss": 0.0019,
+     "recall_gt": 0.9789
+    }
+   }
+  },
+  {
+   "name": "P1 lead L3",
+   "bits": [
+    192,
+    192,
+    320,
+    256
+   ],
+   "bytes": [
+    1472,
+    960,
+    1472,
+    1216
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5,
+      178.0,
+      110.2,
+      49.6
+     ],
+     "bytes_per_block": 3592.9,
+     "refined": 107.7,
+     "refined2": 107.7,
+     "scanned": 5690.3,
+     "loss": 0.001,
+     "recall_gt": 0.716
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8,
+      652.3,
+      252.9,
+      71.9
+     ],
+     "bytes_per_block": 2910.7,
+     "refined": 123.9,
+     "refined2": 123.9,
+     "scanned": 23153.8,
+     "loss": 0.001,
+     "recall_gt": 0.911
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1,
+      2079.6,
+      418.1,
+      83.7
+     ],
+     "bytes_per_block": 2382.9,
+     "refined": 131.4,
+     "refined2": 131.4,
+     "scanned": 91333.4,
+     "loss": 0.001,
+     "recall_gt": 0.976
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5,
+      184.2,
+      163.7,
+      127.3
+     ],
+     "bytes_per_block": 4558.9,
+     "refined": 591.5,
+     "refined2": 591.5,
+     "scanned": 5690.3,
+     "loss": 0.0006,
+     "recall_gt": 0.6113
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8,
+      713.7,
+      474.7,
+      252.0
+     ],
+     "bytes_per_block": 3711.4,
+     "refined": 729.3,
+     "refined2": 729.3,
+     "scanned": 23153.8,
+     "loss": 0.0006,
+     "recall_gt": 0.8618
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1,
+      2473.6,
+      945.6,
+      338.7
+     ],
+     "bytes_per_block": 2874.6,
+     "refined": 797.3,
+     "refined2": 797.3,
+     "scanned": 91333.4,
+     "loss": 0.0007,
+     "recall_gt": 0.9801
+    }
+   }
+  },
+  {
+   "name": "P1 lead L3 +W",
+   "bits": [
+    192,
+    192,
+    320,
+    256
+   ],
+   "bytes": [
+    1472,
+    960,
+    1472,
+    1216
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5,
+      177.8,
+      109.6,
+      49.1
+     ],
+     "bytes_per_block": 3584.2,
+     "refined": 106.9,
+     "refined2": 106.9,
+     "scanned": 5690.3,
+     "loss": 0.001,
+     "recall_gt": 0.716
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8,
+      651.1,
+      250.9,
+      70.6
+     ],
+     "bytes_per_block": 2903.2,
+     "refined": 122.5,
+     "refined2": 122.5,
+     "scanned": 23153.8,
+     "loss": 0.001,
+     "recall_gt": 0.911
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1,
+      2072.5,
+      412.8,
+      81.7
+     ],
+     "bytes_per_block": 2377.2,
+     "refined": 129.6,
+     "refined2": 129.6,
+     "scanned": 91333.4,
+     "loss": 0.001,
+     "recall_gt": 0.976
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5,
+      184.2,
+      163.3,
+      127.0
+     ],
+     "bytes_per_block": 4553.5,
+     "refined": 589.8,
+     "refined2": 589.8,
+     "scanned": 5690.3,
+     "loss": 0.0006,
+     "recall_gt": 0.6113
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8,
+      713.2,
+      472.5,
+      249.6
+     ],
+     "bytes_per_block": 3702.7,
+     "refined": 725.3,
+     "refined2": 725.3,
+     "scanned": 23153.8,
+     "loss": 0.0006,
+     "recall_gt": 0.8618
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1,
+      2468.7,
+      937.6,
+      333.8
+     ],
+     "bytes_per_block": 2867.1,
+     "refined": 791.0,
+     "refined2": 791.0,
+     "scanned": 91333.4,
+     "loss": 0.0009,
+     "recall_gt": 0.9799
+    }
+   }
+  },
+  {
+   "name": "TGs96 lead L3, then tail 1 bit zT=2.5",
+   "bits": [
+    288,
+    192,
+    320,
+    256
+   ],
+   "bytes": [
+    1664,
+    960,
+    1472,
+    1216
+   ],
+   "res": {
+    "k10_np16": {
+     "blocks": [
+      185.5,
+      94.6,
+      86.4,
+      47.8
+     ],
+     "bytes_per_block": 3152.9,
+     "refined": 105.7,
+     "refined2": 105.7,
+     "scanned": 5690.3,
+     "loss": 0.001,
+     "recall_gt": 0.716
+    },
+    "k10_np64": {
+     "blocks": [
+      754.8,
+      199.7,
+      170.0,
+      68.7
+     ],
+     "bytes_per_block": 2360.1,
+     "refined": 121.3,
+     "refined2": 121.3,
+     "scanned": 23153.8,
+     "loss": 0.001,
+     "recall_gt": 0.911
+    },
+    "k10_np256": {
+     "blocks": [
+      2979.1,
+      312.3,
+      246.7,
+      79.5
+     ],
+     "bytes_per_block": 1918.9,
+     "refined": 128.3,
+     "refined2": 128.3,
+     "scanned": 91333.4,
+     "loss": 0.001,
+     "recall_gt": 0.976
+    },
+    "k100_np16": {
+     "blocks": [
+      185.5,
+      155.8,
+      152.2,
+      125.6
+     ],
+     "bytes_per_block": 4501.2,
+     "refined": 584.7,
+     "refined2": 584.7,
+     "scanned": 5690.3,
+     "loss": 0.0008,
+     "recall_gt": 0.6113
+    },
+    "k100_np64": {
+     "blocks": [
+      754.8,
+      416.0,
+      388.9,
+      245.6
+     ],
+     "bytes_per_block": 3347.1,
+     "refined": 718.9,
+     "refined2": 718.9,
+     "scanned": 23153.8,
+     "loss": 0.001,
+     "recall_gt": 0.8617
+    },
+    "k100_np256": {
+     "blocks": [
+      2979.1,
+      765.4,
+      670.9,
+      327.5
+     ],
+     "bytes_per_block": 2375.8,
+     "refined": 784.8,
+     "refined2": 784.8,
+     "scanned": 91333.4,
+     "loss": 0.0011,
+     "recall_gt": 0.9799
+    }
+   }
+  }
+ ],
+ "estimators": {
+  "seg0 1bit prefix 16/64": {
+   "std_classic": 0.9832,
+   "std_eta_aware": 0.9971,
+   "viol_classic": 0.02613,
+   "viol_eta_aware": 0.02788,
+   "mean_eta2": 0.0277
+  },
+  "seg0 1bit prefix 32/64": {
+   "std_classic": 0.9721,
+   "std_eta_aware": 0.9859,
+   "viol_classic": 0.02488,
+   "viol_eta_aware": 0.02649,
+   "mean_eta2": 0.0277
+  },
+  "seg0 1bit prefix 64/64": {
+   "std_classic": 0.9848,
+   "std_eta_aware": 0.9987,
+   "viol_classic": 0.02666,
+   "viol_eta_aware": 0.02842,
+   "mean_eta2": 0.0277
+  },
+  "seg0 lead n3": {
+   "std_classic": 0.9847,
+   "std_eta_aware": 0.9987,
+   "viol_classic": 0.02644,
+   "viol_eta_aware": 0.02817,
+   "mean_eta2": 0.0277
+  },
+  "seg1 1bit prefix 16/192": {
+   "std_classic": 1.0089,
+   "std_eta_aware": 1.013,
+   "viol_classic": 0.02987,
+   "viol_eta_aware": 0.03037,
+   "mean_eta2": 0.0083
+  },
+  "seg1 1bit prefix 32/192": {
+   "std_classic": 1.0091,
+   "std_eta_aware": 1.0133,
+   "viol_classic": 0.02971,
+   "viol_eta_aware": 0.03023,
+   "mean_eta2": 0.0083
+  },
+  "seg1 1bit prefix 64/192": {
+   "std_classic": 0.9966,
+   "std_eta_aware": 1.0007,
+   "viol_classic": 0.02826,
+   "viol_eta_aware": 0.0288,
+   "mean_eta2": 0.0083
+  },
+  "seg1 1bit prefix 96/192": {
+   "std_classic": 0.9933,
+   "std_eta_aware": 0.9974,
+   "viol_classic": 0.02809,
+   "viol_eta_aware": 0.0286,
+   "mean_eta2": 0.0083
+  },
+  "seg1 1bit prefix 128/192": {
+   "std_classic": 0.9996,
+   "std_eta_aware": 1.0038,
+   "viol_classic": 0.02863,
+   "viol_eta_aware": 0.02914,
+   "mean_eta2": 0.0083
+  },
+  "seg1 1bit prefix 160/192": {
+   "std_classic": 0.9976,
+   "std_eta_aware": 1.0017,
+   "viol_classic": 0.02844,
+   "viol_eta_aware": 0.02894,
+   "mean_eta2": 0.0083
+  },
+  "seg1 1bit prefix 192/192": {
+   "std_classic": 0.9963,
+   "std_eta_aware": 1.0005,
+   "viol_classic": 0.02811,
+   "viol_eta_aware": 0.02865,
+   "mean_eta2": 0.0083
+  },
+  "seg2 1bit prefix 16/320": {
+   "std_classic": 1.0171,
+   "std_eta_aware": 1.0194,
+   "viol_classic": 0.03061,
+   "viol_eta_aware": 0.0309,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 32/320": {
+   "std_classic": 1.0276,
+   "std_eta_aware": 1.03,
+   "viol_classic": 0.03192,
+   "viol_eta_aware": 0.03223,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 64/320": {
+   "std_classic": 1.011,
+   "std_eta_aware": 1.0134,
+   "viol_classic": 0.02991,
+   "viol_eta_aware": 0.03022,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 96/320": {
+   "std_classic": 1.0092,
+   "std_eta_aware": 1.0116,
+   "viol_classic": 0.02972,
+   "viol_eta_aware": 0.03001,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 128/320": {
+   "std_classic": 1.0026,
+   "std_eta_aware": 1.005,
+   "viol_classic": 0.02891,
+   "viol_eta_aware": 0.02923,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 160/320": {
+   "std_classic": 1.0009,
+   "std_eta_aware": 1.0033,
+   "viol_classic": 0.0287,
+   "viol_eta_aware": 0.02898,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 192/320": {
+   "std_classic": 0.9976,
+   "std_eta_aware": 0.9999,
+   "viol_classic": 0.02854,
+   "viol_eta_aware": 0.02884,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 256/320": {
+   "std_classic": 0.9961,
+   "std_eta_aware": 0.9985,
+   "viol_classic": 0.02819,
+   "viol_eta_aware": 0.02849,
+   "mean_eta2": 0.0047
+  },
+  "seg2 1bit prefix 320/320": {
+   "std_classic": 0.997,
+   "std_eta_aware": 0.9994,
+   "viol_classic": 0.02831,
+   "viol_eta_aware": 0.02855,
+   "mean_eta2": 0.0047
+  },
+  "seg3 1bit prefix 16/256": {
+   "std_classic": 0.9838,
+   "std_eta_aware": 0.9865,
+   "viol_classic": 0.02703,
+   "viol_eta_aware": 0.02733,
+   "mean_eta2": 0.0055
+  },
+  "seg3 1bit prefix 32/256": {
+   "std_classic": 0.9907,
+   "std_eta_aware": 0.9934,
+   "viol_classic": 0.02723,
+   "viol_eta_aware": 0.02758,
+   "mean_eta2": 0.0055
+  },
+  "seg3 1bit prefix 64/256": {
+   "std_classic": 0.9904,
+   "std_eta_aware": 0.9931,
+   "viol_classic": 0.0273,
+   "viol_eta_aware": 0.02764,
+   "mean_eta2": 0.0055
+  },
+  "seg3 1bit prefix 96/256": {
+   "std_classic": 1.0022,
+   "std_eta_aware": 1.0049,
+   "viol_classic": 0.02883,
+   "viol_eta_aware": 0.02917,
+   "mean_eta2": 0.0055
+  },
+  "seg3 1bit prefix 128/256": {
+   "std_classic": 1.0002,
+   "std_eta_aware": 1.003,
+   "viol_classic": 0.02854,
+   "viol_eta_aware": 0.02891,
+   "mean_eta2": 0.0055
+  },
+  "seg3 1bit prefix 160/256": {
+   "std_classic": 0.9983,
+   "std_eta_aware": 1.001,
+   "viol_classic": 0.02833,
+   "viol_eta_aware": 0.02867,
+   "mean_eta2": 0.0055
+  },
+  "seg3 1bit prefix 192/256": {
+   "std_classic": 0.9985,
+   "std_eta_aware": 1.0012,
+   "viol_classic": 0.02841,
+   "viol_eta_aware": 0.02873,
+   "mean_eta2": 0.0055
+  },
+  "seg3 1bit prefix 256/256": {
+   "std_classic": 0.9974,
+   "std_eta_aware": 1.0002,
+   "viol_classic": 0.02838,
+   "viol_eta_aware": 0.02871,
+   "mean_eta2": 0.0055
+  },
+  "tail-global simplex 96/768": {
+   "std_classic": 0.9919,
+   "std_eta_aware": 0.9944,
+   "viol_classic": 0.02827,
+   "viol_eta_aware": 0.02858,
+   "mean_eta2": 0.005
+  }
+ },
+ "energy": {
+  "64x9": 0.5973449450389641,
+  "192x6": 0.3105794091696514,
+  "320x4": 0.10417006321090477,
+  "256x2": 0.02007769474620113
+ }
+}

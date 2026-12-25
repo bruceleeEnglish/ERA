@@ -1,0 +1,4 @@
+=== 10m_rq 2026-12-22 20:34:09
+== 10m_rq: report queries, 16 query threads 20:34:10
+  20:34:10 results_e8q_repeat/msmarco10m_rq/final/msmarco10m_rq_mt16_k{k}, queries 500 to 1676, 2 placement trials: e8q_b1=e8q:8:e16,ours_b2=seg2x:gq8h:128x5-448x3-448x0:pool1:ts64z2.5 --search-cpus 4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34 --batch 32
+=== E8Q_ALL_DONE 2026-12-22 20:47:57

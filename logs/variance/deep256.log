@@ -1,0 +1,6 @@
+[var] data/deep256: 102400 pairs of queries 500..699 (1 s)
+[var] 64x6-192x3 seed 11: uniform/global at one bit measured 2.590, predicted 2.609; measured/lemma uniform 1.001 global 0.991; first optimal point at or below the uniform variance: measured 159 bits [grid:2/64 sign:31/192], model 159, of 256 bits (19 s)
+[var] 64x6-192x3 seed 12: uniform/global at one bit measured 2.555, predicted 2.609; measured/lemma uniform 0.997 global 1.002; first optimal point at or below the uniform variance: measured 159 bits [grid:2/64 sign:31/192], model 159, of 256 bits (37 s)
+[var] 64x7-192x4 seed 11: uniform/global at one bit measured 2.590, predicted 2.609; measured/lemma uniform 1.001 global 0.991; first optimal point at or below the uniform variance: measured 159 bits [grid:2/64 sign:31/192], model 159, of 256 bits (58 s)
+[var] 64x7-192x4 seed 12: uniform/global at one bit measured 2.555, predicted 2.609; measured/lemma uniform 0.997 global 1.002; first optimal point at or below the uniform variance: measured 159 bits [grid:2/64 sign:31/192], model 159, of 256 bits (79 s)
+[var] written results_variance/deep256.json

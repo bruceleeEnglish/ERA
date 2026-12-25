@@ -1,0 +1,12 @@
+[sim] index ready in 7 s: n=1000000 D=256 segments 64x7(E=0.27) 192x4(E=0.0762) dropped 0 dims
+[sim] 10 queries, 4 s
+[sim] 20 queries, 8 s
+[sim] 30 queries, 12 s
+[sim] 40 queries, 15 s
+[sim] 50 queries, 19 s
+[sim] 60 queries, 23 s
+[sim] 70 queries, 27 s
+[sim] 80 queries, 30 s
+[sim] 90 queries, 34 s
+[sim] 100 queries, 37 s
+[sim] written results_1m/simval/sim/deep256_L1.json

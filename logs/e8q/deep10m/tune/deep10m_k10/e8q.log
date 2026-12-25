@@ -1,0 +1,56 @@
+[interleaved] deep10m: n=9990000 d=96 nlist=4096 nq=500 (queries 0..499) repeats=3 search cpu=2
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.63 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 1: 0.0985 ms/query at nprobe=1
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.64 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 2: 0.0986 ms/query at nprobe=1
+  [e8q_b1_e16] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.63 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e16] placement trial 3: 0.1011 ms/query at nprobe=1
+  [e8q_b1_e16] kept the instance at 0.0985 ms/query
+  [e8q_b1_e16] memory of this arm: 316 MB resident, 96% in huge pages
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.63 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 1: 0.1013 ms/query at nprobe=1
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.65 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 2: 0.0997 ms/query at nprobe=1
+  [e8q_b1_e32] E8Q 8 bits per 8 dims, kernel "AVX2", tables e32, built in 1.63 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e32] placement trial 3: 0.1007 ms/query at nprobe=1
+  [e8q_b1_e32] kept the instance at 0.0997 ms/query
+  [e8q_b1_e32] memory of this arm: 310 MB resident, 99% in huge pages
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.63 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 1: 0.1080 ms/query at nprobe=1
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.63 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 2: 0.1091 ms/query at nprobe=1
+  [e8q_b1_e64] E8Q 8 bits per 8 dims, kernel "AVX2", tables e64, built in 1.63 s (20 threads), 16 + 12 + 4 bytes/vector
+  [e8q_b1_e64] placement trial 3: 0.1085 ms/query at nprobe=1
+  [e8q_b1_e64] kept the instance at 0.1080 ms/query
+  [e8q_b1_e64] memory of this arm: 310 MB resident, 99% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=4.5349121GB N1=0.0018119812GB
+[interleaved] k = 10 -> results_e8q/deep10m/tune/deep10m_k10
+  nprobe     1 | e8q_b1_e16 0.3126 9667 | e8q_b1_e32 0.3126 9518 | e8q_b1_e64 0.3112 8860
+  nprobe     2 | e8q_b1_e16 0.4026 8359 | e8q_b1_e32 0.4026 8204 | e8q_b1_e64 0.4022 7351
+  nprobe     4 | e8q_b1_e16 0.4528 6793 | e8q_b1_e32 0.4528 6640 | e8q_b1_e64 0.4522 5752
+  nprobe     8 | e8q_b1_e16 0.4784 4931 | e8q_b1_e32 0.4784 4876 | e8q_b1_e64 0.4794 4139
+  nprobe    12 | e8q_b1_e16 0.4850 3923 | e8q_b1_e32 0.4850 3850 | e8q_b1_e64 0.4850 3232
+  nprobe    16 | e8q_b1_e16 0.4918 3259 | e8q_b1_e32 0.4918 3211 | e8q_b1_e64 0.4914 2659
+  nprobe    24 | e8q_b1_e16 0.4954 2423 | e8q_b1_e32 0.4954 2404 | e8q_b1_e64 0.4958 1967
+  nprobe    32 | e8q_b1_e16 0.4960 1961 | e8q_b1_e32 0.4960 1922 | e8q_b1_e64 0.4962 1567
+  nprobe    48 | e8q_b1_e16 0.4970 1411 | e8q_b1_e32 0.4970 1391 | e8q_b1_e64 0.4970 1113
+  nprobe    64 | e8q_b1_e16 0.4964 1103 | e8q_b1_e32 0.4964 1091 | e8q_b1_e64 0.4970 874
+  nprobe    96 | e8q_b1_e16 0.4960 774 | e8q_b1_e32 0.4960 764 | e8q_b1_e64 0.4964 611
+  nprobe   128 | e8q_b1_e16 0.4964 600 | e8q_b1_e32 0.4964 590 | e8q_b1_e64 0.4966 470
+  nprobe   192 | e8q_b1_e16 0.4962 415 | e8q_b1_e32 0.4962 410 | e8q_b1_e64 0.4966 326
+  nprobe   256 | e8q_b1_e16 0.4956 321 | e8q_b1_e32 0.4956 317 | e8q_b1_e64 0.4958 251
+[interleaved] k = 100 -> results_e8q/deep10m/tune/deep10m_k100
+  nprobe     1 | e8q_b1_e16 0.3136 8273 | e8q_b1_e32 0.3136 8143 | e8q_b1_e64 0.3135 7696
+  nprobe     2 | e8q_b1_e16 0.4228 7110 | e8q_b1_e32 0.4228 7005 | e8q_b1_e64 0.4227 6493
+  nprobe     4 | e8q_b1_e16 0.5023 5870 | e8q_b1_e32 0.5023 5843 | e8q_b1_e64 0.5022 5177
+  nprobe     8 | e8q_b1_e16 0.5529 4408 | e8q_b1_e32 0.5529 4329 | e8q_b1_e64 0.5527 3776
+  nprobe    12 | e8q_b1_e16 0.5703 3514 | e8q_b1_e32 0.5703 3517 | e8q_b1_e64 0.5705 3012
+  nprobe    16 | e8q_b1_e16 0.5786 2983 | e8q_b1_e32 0.5786 2980 | e8q_b1_e64 0.5789 2500
+  nprobe    24 | e8q_b1_e16 0.5858 2279 | e8q_b1_e32 0.5858 2277 | e8q_b1_e64 0.5856 1875
+  nprobe    32 | e8q_b1_e16 0.5887 1857 | e8q_b1_e32 0.5887 1839 | e8q_b1_e64 0.5885 1513
+  nprobe    48 | e8q_b1_e16 0.5903 1351 | e8q_b1_e32 0.5903 1333 | e8q_b1_e64 0.5903 1089
+  nprobe    64 | e8q_b1_e16 0.5912 1067 | e8q_b1_e32 0.5912 1054 | e8q_b1_e64 0.5912 854
+  nprobe    96 | e8q_b1_e16 0.5907 755 | e8q_b1_e32 0.5907 750 | e8q_b1_e64 0.5906 600
+  nprobe   128 | e8q_b1_e16 0.5905 589 | e8q_b1_e32 0.5905 581 | e8q_b1_e64 0.5902 464
+  nprobe   192 | e8q_b1_e16 0.5898 410 | e8q_b1_e32 0.5898 407 | e8q_b1_e64 0.5896 324
+  nprobe   256 | e8q_b1_e16 0.5895 317 | e8q_b1_e32 0.5895 314 | e8q_b1_e64 0.5892 250

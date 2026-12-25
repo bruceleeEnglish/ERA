@@ -1,0 +1,211 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261208 01:58:18.274849 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:18.274938 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:18.378432 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:19.476152 431088 ivf.hpp:263] Index loaded
+[interleaved] gist1m: n=1000000 d=960 nlist=4096 nq=500 (queries 0..499) repeats=3 search cpu=2
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m2] SAQ B=2 m=2 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:20.489171 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:20.489233 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:20.592640 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:21.688141 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m2] placement trial 1: 0.8306 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m2] SAQ B=2 m=2 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:22.679788 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:22.679913 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:22.791795 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:23.896152 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m2] placement trial 2: 0.8120 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m2] SAQ B=2 m=2 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+  [saq_b2_m2] placement trial 3: 0.9103 ms/query at nprobe=1
+  [saq_b2_m2] kept the instance at 0.8120 ms/query
+  [saq_b2_m2] memory of this arm: 343 MB resident, 99% in huge pages
+I20261208 01:58:25.014492 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:25.014542 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:25.125996 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:26.248860 431088 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m3] SAQ B=2 m=3 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:27.270377 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:27.270438 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:27.373881 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:28.467159 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m3] placement trial 1: 0.8395 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m3] SAQ B=2 m=3 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:29.456534 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:29.456645 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:29.569140 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:30.683241 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m3] placement trial 2: 0.8069 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m3] SAQ B=2 m=3 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+  [saq_b2_m3] placement trial 3: 0.8774 ms/query at nprobe=1
+  [saq_b2_m3] kept the instance at 0.8069 ms/query
+  [saq_b2_m3] memory of this arm: 341 MB resident, 99% in huge pages
+I20261208 01:58:31.757992 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:31.758036 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:31.869230 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:32.977805 431088 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m4] SAQ B=2 m=4 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:34.017577 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:34.017635 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:34.121403 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:35.208801 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m4] placement trial 1: 0.8533 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m4] SAQ B=2 m=4 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:36.230008 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:36.230098 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:36.342839 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:37.452603 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m4] placement trial 2: 0.8313 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m4] SAQ B=2 m=4 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+  [saq_b2_m4] placement trial 3: 0.8790 ms/query at nprobe=1
+  [saq_b2_m4] kept the instance at 0.8313 ms/query
+  [saq_b2_m4] memory of this arm: 342 MB resident, 98% in huge pages
+I20261208 01:58:38.530575 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:38.530634 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:38.642210 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:39.749297 431088 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m6] SAQ B=2 m=6 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:40.769196 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:40.769251 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:40.872977 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:41.961388 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m6] placement trial 1: 0.8407 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m6] SAQ B=2 m=6 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:42.957261 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:42.957356 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:43.069571 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:44.181057 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m6] placement trial 2: 0.8142 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m6] SAQ B=2 m=6 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+  [saq_b2_m6] placement trial 3: 0.9009 ms/query at nprobe=1
+  [saq_b2_m6] kept the instance at 0.8142 ms/query
+  [saq_b2_m6] memory of this arm: 340 MB resident, 99% in huge pages
+I20261208 01:58:45.283636 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:45.283702 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:45.395404 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:46.521552 431088 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m8] SAQ B=2 m=8 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:47.592965 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:47.593020 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:47.696406 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:48.782621 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m8] placement trial 1: 0.8828 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m8] SAQ B=2 m=8 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:49.773986 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:49.774087 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:49.887578 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:51.001286 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m8] placement trial 2: 0.8102 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m8] SAQ B=2 m=8 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+  [saq_b2_m8] placement trial 3: 0.8476 ms/query at nprobe=1
+  [saq_b2_m8] kept the instance at 0.8102 ms/query
+  [saq_b2_m8] memory of this arm: 342 MB resident, 98% in huge pages
+I20261208 01:58:52.040227 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:52.040299 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:52.152120 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:53.266733 431088 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m12] SAQ B=2 m=12 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:54.268922 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:54.268980 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:54.372684 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:55.460880 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m12] placement trial 1: 0.8256 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m12] SAQ B=2 m=12 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+I20261208 01:58:56.546002 431088 ivf.hpp:233] Loading IVF...
+I20261208 01:58:56.546066 431088 ivf.hpp:238] 	Loading meta data...
+I20261208 01:58:56.650238 431088 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261208 01:58:57.740702 431088 ivf.hpp:263] Index loaded
+  [saq_b2_m12] placement trial 2: 0.8879 ms/query at nprobe=1
+File third_party/SAQ/data/gist/gist_pca_matrix.fvecs loaded (Rows 960 Cols 960)
+File third_party/SAQ/data/gist/gist_pca_mean.fvecs loaded (Rows 1 Cols 960)
+File third_party/SAQ/data/gist/gist_query_pca.fvecs loaded (Rows 1000 Cols 960)
+  [saq_b2_m12] SAQ B=2 m=12 loaded from third_party/SAQ/data/gist/ivf4096_b2_caq_adj_seg_pca.index (347.1 bytes/vector incl. its layout); PCA check max|diff|=1.34e-06; query PCA timed
+  [saq_b2_m12] placement trial 3: 0.8452 ms/query at nprobe=1
+  [saq_b2_m12] kept the instance at 0.8256 ms/query
+  [saq_b2_m12] memory of this arm: 341 MB resident, 82% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=5.6066475GB N1=0.0011825562GB
+[interleaved] k = 10 -> results_1m/gist1m/tuneA/gist1m_k10_p2
+  nprobe     1 | saq_b2_m2 0.1642 1218 | saq_b2_m3 0.1642 1227 | saq_b2_m4 0.1642 1185 | saq_b2_m6 0.1642 1210 | saq_b2_m8 0.1642 1220 | saq_b2_m12 0.1642 1199
+  nprobe     2 | saq_b2_m2 0.2616 1197 | saq_b2_m3 0.2616 1206 | saq_b2_m4 0.2616 1166 | saq_b2_m6 0.2616 1190 | saq_b2_m8 0.2616 1199 | saq_b2_m12 0.2616 1177
+  nprobe     4 | saq_b2_m2 0.3820 1160 | saq_b2_m3 0.3820 1170 | saq_b2_m4 0.3820 1130 | saq_b2_m6 0.3820 1153 | saq_b2_m8 0.3820 1158 | saq_b2_m12 0.3820 1138
+  nprobe     8 | saq_b2_m2 0.5134 1098 | saq_b2_m3 0.5134 1108 | saq_b2_m4 0.5134 1072 | saq_b2_m6 0.5134 1093 | saq_b2_m8 0.5134 1095 | saq_b2_m12 0.5134 1073
+  nprobe    12 | saq_b2_m2 0.5912 1048 | saq_b2_m3 0.5912 1056 | saq_b2_m4 0.5912 1022 | saq_b2_m6 0.5912 1040 | saq_b2_m8 0.5912 1043 | saq_b2_m12 0.5912 1020
+  nprobe    16 | saq_b2_m2 0.6472 1003 | saq_b2_m3 0.6472 1010 | saq_b2_m4 0.6472 976 | saq_b2_m6 0.6472 994 | saq_b2_m8 0.6472 996 | saq_b2_m12 0.6472 973
+  nprobe    24 | saq_b2_m2 0.7208 930 | saq_b2_m3 0.7208 934 | saq_b2_m4 0.7208 904 | saq_b2_m6 0.7208 919 | saq_b2_m8 0.7208 917 | saq_b2_m12 0.7208 896
+  nprobe    32 | saq_b2_m2 0.7660 869 | saq_b2_m3 0.7660 871 | saq_b2_m4 0.7660 845 | saq_b2_m6 0.7660 855 | saq_b2_m8 0.7660 854 | saq_b2_m12 0.7660 833
+  nprobe    48 | saq_b2_m2 0.8234 771 | saq_b2_m3 0.8236 774 | saq_b2_m4 0.8236 751 | saq_b2_m6 0.8236 756 | saq_b2_m8 0.8236 751 | saq_b2_m12 0.8236 733
+  nprobe    64 | saq_b2_m2 0.8566 703 | saq_b2_m3 0.8570 699 | saq_b2_m4 0.8570 671 | saq_b2_m6 0.8570 679 | saq_b2_m8 0.8570 680 | saq_b2_m12 0.8570 660
+  nprobe    96 | saq_b2_m2 0.8944 599 | saq_b2_m3 0.8946 591 | saq_b2_m4 0.8946 575 | saq_b2_m6 0.8946 575 | saq_b2_m8 0.8946 571 | saq_b2_m12 0.8946 554
+  nprobe   128 | saq_b2_m2 0.9112 527 | saq_b2_m3 0.9116 518 | saq_b2_m4 0.9116 504 | saq_b2_m6 0.9116 498 | saq_b2_m8 0.9116 496 | saq_b2_m12 0.9116 481
+  nprobe   192 | saq_b2_m2 0.9290 423 | saq_b2_m3 0.9296 419 | saq_b2_m4 0.9296 408 | saq_b2_m6 0.9296 401 | saq_b2_m8 0.9296 396 | saq_b2_m12 0.9296 382
+  nprobe   256 | saq_b2_m2 0.9348 361 | saq_b2_m3 0.9358 354 | saq_b2_m4 0.9358 345 | saq_b2_m6 0.9358 337 | saq_b2_m8 0.9358 332 | saq_b2_m12 0.9358 322
+  nprobe   384 | saq_b2_m2 0.9420 282 | saq_b2_m3 0.9430 274 | saq_b2_m4 0.9430 266 | saq_b2_m6 0.9430 259 | saq_b2_m8 0.9430 253 | saq_b2_m12 0.9430 246
+  nprobe   512 | saq_b2_m2 0.9428 234 | saq_b2_m3 0.9438 225 | saq_b2_m4 0.9438 219 | saq_b2_m6 0.9438 212 | saq_b2_m8 0.9438 207 | saq_b2_m12 0.9438 201
+[interleaved] k = 100 -> results_1m/gist1m/tuneA/gist1m_k100_p2
+  nprobe     1 | saq_b2_m2 0.1087 1176 | saq_b2_m3 0.1087 1200 | saq_b2_m4 0.1087 1174 | saq_b2_m6 0.1087 1194 | saq_b2_m8 0.1087 1195 | saq_b2_m12 0.1087 1171
+  nprobe     2 | saq_b2_m2 0.1779 1138 | saq_b2_m3 0.1779 1162 | saq_b2_m4 0.1779 1135 | saq_b2_m6 0.1779 1155 | saq_b2_m8 0.1779 1155 | saq_b2_m12 0.1779 1133
+  nprobe     4 | saq_b2_m2 0.2773 1083 | saq_b2_m3 0.2773 1106 | saq_b2_m4 0.2773 1082 | saq_b2_m6 0.2773 1099 | saq_b2_m8 0.2773 1098 | saq_b2_m12 0.2773 1078
+  nprobe     8 | saq_b2_m2 0.4058 999 | saq_b2_m3 0.4058 1022 | saq_b2_m4 0.4058 1003 | saq_b2_m6 0.4058 1014 | saq_b2_m8 0.4058 1013 | saq_b2_m12 0.4058 998
+  nprobe    12 | saq_b2_m2 0.4860 934 | saq_b2_m3 0.4860 956 | saq_b2_m4 0.4860 938 | saq_b2_m6 0.4860 948 | saq_b2_m8 0.4860 947 | saq_b2_m12 0.4860 931
+  nprobe    16 | saq_b2_m2 0.5453 885 | saq_b2_m3 0.5453 904 | saq_b2_m4 0.5453 887 | saq_b2_m6 0.5453 895 | saq_b2_m8 0.5453 894 | saq_b2_m12 0.5453 880
+  nprobe    24 | saq_b2_m2 0.6279 805 | saq_b2_m3 0.6279 820 | saq_b2_m4 0.6279 806 | saq_b2_m6 0.6279 811 | saq_b2_m8 0.6280 810 | saq_b2_m12 0.6280 793
+  nprobe    32 | saq_b2_m2 0.6862 742 | saq_b2_m3 0.6862 755 | saq_b2_m4 0.6862 742 | saq_b2_m6 0.6862 745 | saq_b2_m8 0.6863 742 | saq_b2_m12 0.6863 729
+  nprobe    48 | saq_b2_m2 0.7625 649 | saq_b2_m3 0.7625 659 | saq_b2_m4 0.7625 648 | saq_b2_m6 0.7625 648 | saq_b2_m8 0.7626 646 | saq_b2_m12 0.7626 633
+  nprobe    64 | saq_b2_m2 0.8105 582 | saq_b2_m3 0.8105 589 | saq_b2_m4 0.8105 579 | saq_b2_m6 0.8105 580 | saq_b2_m8 0.8106 576 | saq_b2_m12 0.8106 564
+  nprobe    96 | saq_b2_m2 0.8690 490 | saq_b2_m3 0.8690 493 | saq_b2_m4 0.8690 485 | saq_b2_m6 0.8690 483 | saq_b2_m8 0.8691 480 | saq_b2_m12 0.8691 469
+  nprobe   128 | saq_b2_m2 0.9018 427 | saq_b2_m3 0.9018 428 | saq_b2_m4 0.9018 421 | saq_b2_m6 0.9018 418 | saq_b2_m8 0.9018 415 | saq_b2_m12 0.9019 405
+  nprobe   192 | saq_b2_m2 0.9325 345 | saq_b2_m3 0.9325 344 | saq_b2_m4 0.9325 339 | saq_b2_m6 0.9325 335 | saq_b2_m8 0.9325 331 | saq_b2_m12 0.9326 323
+  nprobe   256 | saq_b2_m2 0.9457 294 | saq_b2_m3 0.9457 291 | saq_b2_m4 0.9457 286 | saq_b2_m6 0.9458 282 | saq_b2_m8 0.9458 279 | saq_b2_m12 0.9458 272
+  nprobe   384 | saq_b2_m2 0.9571 230 | saq_b2_m3 0.9571 226 | saq_b2_m4 0.9571 222 | saq_b2_m6 0.9572 218 | saq_b2_m8 0.9572 215 | saq_b2_m12 0.9572 209
+  nprobe   512 | saq_b2_m2 0.9605 193 | saq_b2_m3 0.9606 188 | saq_b2_m4 0.9606 185 | saq_b2_m6 0.9606 180 | saq_b2_m8 0.9606 177 | saq_b2_m12 0.9606 172

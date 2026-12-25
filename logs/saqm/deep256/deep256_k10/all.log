@@ -1,0 +1,222 @@
+[interleaved] deep256: n=1000000 d=256 nlist=4096 nq=500 (queries 500..999) repeats=3 search cpu=2
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 7.89e-03
+  [ours_b4] segmented quantizer v2, plan 64:6 192:3 {filter lead 1-bit, pooled slack} {tables u16 u8} {fp16 first-pass factors} [stage-major blocks 1536 B/32 vectors (stage 0: 576 B), record 104 B; query PCA rows 0..64 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 2.39 s (20 threads), 156.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 1: 0.1789 ms/query at nprobe=1
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 7.89e-03
+  [ours_b4] segmented quantizer v2, plan 64:6 192:3 {filter lead 1-bit, pooled slack} {tables u16 u8} {fp16 first-pass factors} [stage-major blocks 1536 B/32 vectors (stage 0: 576 B), record 104 B; query PCA rows 0..64 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 2.45 s (20 threads), 156.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 2: 0.1793 ms/query at nprobe=1
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 7.89e-03
+  [ours_b4] segmented quantizer v2, plan 64:6 192:3 {filter lead 1-bit, pooled slack} {tables u16 u8} {fp16 first-pass factors} [stage-major blocks 1536 B/32 vectors (stage 0: 576 B), record 104 B; query PCA rows 0..64 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 2.41 s (20 threads), 156.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 3: 0.1790 ms/query at nprobe=1
+  [ours_b4] kept the instance at 0.1789 ms/query
+  [ours_b4] memory of this arm: 190 MB resident, 85% in huge pages
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261209 10:13:26.586331 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:26.586424 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:26.644855 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:27.631139 855142 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:27.865649 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:27.865692 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:27.918120 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:28.773751 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m2] placement trial 1: 0.1913 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:29.013230 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:29.013299 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:29.069983 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:29.922827 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m2] placement trial 2: 0.1913 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+  [saq_b4_m2] placement trial 3: 0.1915 ms/query at nprobe=1
+  [saq_b4_m2] kept the instance at 0.1913 ms/query
+  [saq_b4_m2] memory of this arm: 173 MB resident, 97% in huge pages
+I20261209 10:13:30.164058 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:30.164115 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:30.219283 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:31.066591 855142 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:31.299764 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:31.299798 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:31.352157 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:32.199684 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m3] placement trial 1: 0.1915 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:32.439055 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:32.439121 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:32.495349 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:33.340027 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m3] placement trial 2: 0.1914 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+  [saq_b4_m3] placement trial 3: 0.1920 ms/query at nprobe=1
+  [saq_b4_m3] kept the instance at 0.1914 ms/query
+  [saq_b4_m3] memory of this arm: 172 MB resident, 100% in huge pages
+I20261209 10:13:33.581797 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:33.581849 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:33.637288 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:34.479559 855142 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:34.713073 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:34.713109 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:34.765537 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:35.616137 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m4] placement trial 1: 0.1918 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:35.855772 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:35.855844 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:35.912137 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:36.767028 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m4] placement trial 2: 0.1915 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+  [saq_b4_m4] placement trial 3: 0.1915 ms/query at nprobe=1
+  [saq_b4_m4] kept the instance at 0.1915 ms/query
+  [saq_b4_m4] memory of this arm: 172 MB resident, 98% in huge pages
+I20261209 10:13:37.008420 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:37.008477 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:37.064222 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:37.917107 855142 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:38.150722 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:38.150759 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:38.203033 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:39.060675 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m6] placement trial 1: 0.1918 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:39.300602 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:39.300661 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:39.357235 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:40.207355 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m6] placement trial 2: 0.1915 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+  [saq_b4_m6] placement trial 3: 0.1914 ms/query at nprobe=1
+  [saq_b4_m6] kept the instance at 0.1914 ms/query
+  [saq_b4_m6] memory of this arm: 171 MB resident, 85% in huge pages
+I20261209 10:13:40.448307 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:40.448348 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:40.502120 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:41.344813 855142 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:41.579416 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:41.579455 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:41.631870 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:42.481437 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m8] placement trial 1: 0.1918 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:42.719749 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:42.719800 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:42.773540 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:43.605748 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m8] placement trial 2: 0.1915 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+  [saq_b4_m8] placement trial 3: 0.1919 ms/query at nprobe=1
+  [saq_b4_m8] kept the instance at 0.1915 ms/query
+  [saq_b4_m8] memory of this arm: 172 MB resident, 100% in huge pages
+I20261209 10:13:43.846865 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:43.846905 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:43.899931 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:44.730713 855142 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:44.964263 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:44.964303 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:45.016268 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:45.864569 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m12] placement trial 1: 0.1916 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+I20261209 10:13:46.103052 855142 ivf.hpp:233] Loading IVF...
+I20261209 10:13:46.103103 855142 ivf.hpp:238] 	Loading meta data...
+I20261209 10:13:46.156976 855142 ivf.hpp:194] Initializing done... num_points: 1000000
+I20261209 10:13:47.005218 855142 ivf.hpp:263] Index loaded
+  [saq_b4_m12] placement trial 2: 0.1913 ms/query at nprobe=1
+File third_party/SAQ/data/deep256/deep256_pca_matrix.fvecs loaded (Rows 256 Cols 256)
+File third_party/SAQ/data/deep256/deep256_pca_mean.fvecs loaded (Rows 1 Cols 256)
+File third_party/SAQ/data/deep256/deep256_query_pca.fvecs loaded (Rows 1000 Cols 256)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/deep256/ivf4096_b4_caq_adj_seg_pca.index (175.6 bytes/vector incl. its layout); PCA check max|diff|=1.79e-07; query PCA timed
+  [saq_b4_m12] placement trial 3: 0.1914 ms/query at nprobe=1
+  [saq_b4_m12] kept the instance at 0.1913 ms/query
+  [saq_b4_m12] memory of this arm: 174 MB resident, 97% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=2.1666679GB N1=0.0010871887GB
+[interleaved] k = 10 -> results_saqm/deep256/deep256_k10
+  nprobe     1 | ours_b4 0.2820 5532 | saq_b4_m2 0.2812 5164 | saq_b4_m3 0.2812 5161 | saq_b4_m4 0.2812 5170 | saq_b4_m6 0.2812 5160 | saq_b4_m8 0.2812 5171 | saq_b4_m12 0.2812 5160
+  nprobe     2 | ours_b4 0.4226 5376 | saq_b4_m2 0.4216 4977 | saq_b4_m3 0.4216 4985 | saq_b4_m4 0.4216 4986 | saq_b4_m6 0.4216 4971 | saq_b4_m8 0.4216 4987 | saq_b4_m12 0.4216 4975
+  nprobe     4 | ours_b4 0.5720 5177 | saq_b4_m2 0.5716 4682 | saq_b4_m3 0.5716 4699 | saq_b4_m4 0.5716 4695 | saq_b4_m6 0.5716 4671 | saq_b4_m8 0.5716 4701 | saq_b4_m12 0.5716 4696
+  nprobe     8 | ours_b4 0.7130 4887 | saq_b4_m2 0.7146 4276 | saq_b4_m3 0.7146 4267 | saq_b4_m4 0.7146 4274 | saq_b4_m6 0.7146 4259 | saq_b4_m8 0.7146 4285 | saq_b4_m12 0.7146 4278
+  nprobe    12 | ours_b4 0.7758 4657 | saq_b4_m2 0.7784 3941 | saq_b4_m3 0.7784 3926 | saq_b4_m4 0.7784 3946 | saq_b4_m6 0.7784 3914 | saq_b4_m8 0.7784 3944 | saq_b4_m12 0.7784 3946
+  nprobe    16 | ours_b4 0.8162 4443 | saq_b4_m2 0.8182 3687 | saq_b4_m3 0.8182 3654 | saq_b4_m4 0.8182 3676 | saq_b4_m6 0.8182 3643 | saq_b4_m8 0.8182 3680 | saq_b4_m12 0.8182 3678
+  nprobe    24 | ours_b4 0.8598 4107 | saq_b4_m2 0.8636 3287 | saq_b4_m3 0.8638 3240 | saq_b4_m4 0.8638 3279 | saq_b4_m6 0.8638 3248 | saq_b4_m8 0.8638 3252 | saq_b4_m12 0.8638 3252
+  nprobe    32 | ours_b4 0.8866 3838 | saq_b4_m2 0.8906 2976 | saq_b4_m3 0.8908 2944 | saq_b4_m4 0.8908 2953 | saq_b4_m6 0.8908 2926 | saq_b4_m8 0.8908 2946 | saq_b4_m12 0.8908 2942
+  nprobe    48 | ours_b4 0.9132 3417 | saq_b4_m2 0.9170 2542 | saq_b4_m3 0.9178 2506 | saq_b4_m4 0.9178 2523 | saq_b4_m6 0.9178 2494 | saq_b4_m8 0.9178 2501 | saq_b4_m12 0.9178 2513
+  nprobe    64 | ours_b4 0.9274 3092 | saq_b4_m2 0.9310 2262 | saq_b4_m3 0.9322 2221 | saq_b4_m4 0.9322 2222 | saq_b4_m6 0.9322 2197 | saq_b4_m8 0.9322 2206 | saq_b4_m12 0.9322 2207
+  nprobe    96 | ours_b4 0.9388 2660 | saq_b4_m2 0.9434 1893 | saq_b4_m3 0.9452 1828 | saq_b4_m4 0.9452 1823 | saq_b4_m6 0.9452 1795 | saq_b4_m8 0.9452 1800 | saq_b4_m12 0.9452 1801
+  nprobe   128 | ours_b4 0.9448 2336 | saq_b4_m2 0.9490 1637 | saq_b4_m3 0.9510 1564 | saq_b4_m4 0.9510 1546 | saq_b4_m6 0.9510 1518 | saq_b4_m8 0.9510 1521 | saq_b4_m12 0.9510 1518
+  nprobe   192 | ours_b4 0.9496 1901 | saq_b4_m2 0.9538 1324 | saq_b4_m3 0.9564 1243 | saq_b4_m4 0.9564 1217 | saq_b4_m6 0.9564 1193 | saq_b4_m8 0.9564 1190 | saq_b4_m12 0.9564 1186
+  nprobe   256 | ours_b4 0.9526 1623 | saq_b4_m2 0.9560 1122 | saq_b4_m3 0.9588 1032 | saq_b4_m4 0.9588 1008 | saq_b4_m6 0.9588 985 | saq_b4_m8 0.9588 981 | saq_b4_m12 0.9588 976
+  nprobe   384 | ours_b4 0.9552 1264 | saq_b4_m2 0.9576 886 | saq_b4_m3 0.9614 788 | saq_b4_m4 0.9614 767 | saq_b4_m6 0.9614 749 | saq_b4_m8 0.9614 742 | saq_b4_m12 0.9614 736
+  nprobe   512 | ours_b4 0.9552 1047 | saq_b4_m2 0.9578 743 | saq_b4_m3 0.9616 645 | saq_b4_m4 0.9616 621 | saq_b4_m6 0.9616 605 | saq_b4_m8 0.9616 599 | saq_b4_m12 0.9616 593
+[interleaved] k = 100 -> results_saqm/deep256/deep256_k100
+  nprobe     1 | ours_b4 0.1934 5151 | saq_b4_m2 0.1929 4830 | saq_b4_m3 0.1929 4836 | saq_b4_m4 0.1929 4832 | saq_b4_m6 0.1929 4832 | saq_b4_m8 0.1929 4837 | saq_b4_m12 0.1929 4829
+  nprobe     2 | ours_b4 0.3053 4793 | saq_b4_m2 0.3046 4467 | saq_b4_m3 0.3046 4472 | saq_b4_m4 0.3046 4482 | saq_b4_m6 0.3046 4462 | saq_b4_m8 0.3046 4481 | saq_b4_m12 0.3046 4475
+  nprobe     4 | ours_b4 0.4504 4433 | saq_b4_m2 0.4493 4071 | saq_b4_m3 0.4493 4077 | saq_b4_m4 0.4493 4075 | saq_b4_m6 0.4493 4049 | saq_b4_m8 0.4493 4079 | saq_b4_m12 0.4493 4076
+  nprobe     8 | ours_b4 0.6012 4032 | saq_b4_m2 0.6001 3577 | saq_b4_m3 0.6001 3574 | saq_b4_m4 0.6001 3576 | saq_b4_m6 0.6001 3559 | saq_b4_m8 0.6001 3589 | saq_b4_m12 0.6001 3588
+  nprobe    12 | ours_b4 0.6861 3760 | saq_b4_m2 0.6852 3229 | saq_b4_m3 0.6852 3224 | saq_b4_m4 0.6852 3238 | saq_b4_m6 0.6852 3224 | saq_b4_m8 0.6852 3247 | saq_b4_m12 0.6852 3238
+  nprobe    16 | ours_b4 0.7396 3549 | saq_b4_m2 0.7385 2980 | saq_b4_m3 0.7385 2961 | saq_b4_m4 0.7385 2984 | saq_b4_m6 0.7385 2961 | saq_b4_m8 0.7385 2989 | saq_b4_m12 0.7385 2987
+  nprobe    24 | ours_b4 0.8029 3215 | saq_b4_m2 0.8018 2602 | saq_b4_m3 0.8018 2574 | saq_b4_m4 0.8018 2592 | saq_b4_m6 0.8018 2587 | saq_b4_m8 0.8018 2601 | saq_b4_m12 0.8018 2605
+  nprobe    32 | ours_b4 0.8443 2964 | saq_b4_m2 0.8433 2330 | saq_b4_m3 0.8433 2307 | saq_b4_m4 0.8433 2342 | saq_b4_m6 0.8433 2320 | saq_b4_m8 0.8433 2339 | saq_b4_m12 0.8433 2342
+  nprobe    48 | ours_b4 0.8893 2621 | saq_b4_m2 0.8887 1983 | saq_b4_m3 0.8887 1951 | saq_b4_m4 0.8887 1978 | saq_b4_m6 0.8887 1959 | saq_b4_m8 0.8887 1970 | saq_b4_m12 0.8887 1969
+  nprobe    64 | ours_b4 0.9142 2376 | saq_b4_m2 0.9132 1741 | saq_b4_m3 0.9133 1732 | saq_b4_m4 0.9133 1730 | saq_b4_m6 0.9133 1714 | saq_b4_m8 0.9133 1725 | saq_b4_m12 0.9133 1727
+  nprobe    96 | ours_b4 0.9388 2026 | saq_b4_m2 0.9374 1431 | saq_b4_m3 0.9375 1415 | saq_b4_m4 0.9375 1412 | saq_b4_m6 0.9375 1398 | saq_b4_m8 0.9375 1404 | saq_b4_m12 0.9375 1405
+  nprobe   128 | ours_b4 0.9516 1784 | saq_b4_m2 0.9502 1224 | saq_b4_m3 0.9505 1206 | saq_b4_m4 0.9505 1201 | saq_b4_m6 0.9505 1189 | saq_b4_m8 0.9505 1196 | saq_b4_m12 0.9505 1194
+  nprobe   192 | ours_b4 0.9627 1470 | saq_b4_m2 0.9612 983 | saq_b4_m3 0.9616 959 | saq_b4_m4 0.9616 951 | saq_b4_m6 0.9616 939 | saq_b4_m8 0.9616 942 | saq_b4_m12 0.9616 940
+  nprobe   256 | ours_b4 0.9668 1267 | saq_b4_m2 0.9655 840 | saq_b4_m3 0.9661 809 | saq_b4_m4 0.9661 798 | saq_b4_m6 0.9661 787 | saq_b4_m8 0.9661 788 | saq_b4_m12 0.9661 787
+  nprobe   384 | ours_b4 0.9702 1010 | saq_b4_m2 0.9690 666 | saq_b4_m3 0.9697 627 | saq_b4_m4 0.9697 617 | saq_b4_m6 0.9697 606 | saq_b4_m8 0.9697 606 | saq_b4_m12 0.9697 604
+  nprobe   512 | ours_b4 0.9715 851 | saq_b4_m2 0.9698 564 | saq_b4_m3 0.9707 519 | saq_b4_m4 0.9707 508 | saq_b4_m6 0.9707 498 | saq_b4_m8 0.9707 497 | saq_b4_m12 0.9707 494

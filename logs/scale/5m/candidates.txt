@@ -1,0 +1,4 @@
+2 l1,l1s64z2.5 300.00   # rule M (simplex/sign) 143/163 -> M* 160; tail 448 d; largest sketch within SAQ's 300.0 B: 64 bits (l1 288 B + M/8 + 2)
+3 l1,l1s64z2.5,l1s128z2.5 444.00   # rule M (simplex/sign) 136/156 -> M* 128; tail 512 d; largest sketch within SAQ's 444.0 B: 128 bits (l1 426 B + M/8 + 2)
+4 l1,l1s64z2.5,l1s128z2.5 572.00   # rule M (simplex/sign) 140/160 -> M* 128; tail 640 d; largest sketch within SAQ's 572.0 B: 128 bits (l1 554 B + M/8 + 2)
+5 l1,l1s96z2.5 708.00   # rule M (simplex/sign) 156/179 -> M* 160; tail 768 d; largest sketch within SAQ's 708.0 B: 96 bits (l1 692 B + M/8 + 2)

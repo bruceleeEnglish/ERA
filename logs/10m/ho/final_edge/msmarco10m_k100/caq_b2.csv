@@ -1,0 +1,17 @@
+dataset,method,code,mode,bits_per_dim,bytes_per_vector,build_s,build_threads,kappa,lut,nprobe,k,recall,qps,latency_ms,time_min_s,time_max_s,scanned_per_query,exact_per_query,repeats,protocol,memory_numa
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,1,100,0.57794,825.24207,1.2117657,0.60566142,0.60639518,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,2,100,0.70264,780.44774,1.2813158,0.64020776,0.64078841,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,4,100,0.78584,725.61782,1.3781359,0.68827724,0.6900239,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,8,100,0.8483,641.87754,1.5579296,0.77775654,0.78062089,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,12,100,0.87188,580.44916,1.7228038,0.86021527,0.86177621,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,16,100,0.88432,530.99544,1.8832554,0.94120413,0.94227483,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,24,100,0.89726,451.97,2.2125362,1.1028126,1.1072351,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,32,100,0.90436,394.15705,2.5370598,1.2685228,1.270566,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,48,100,0.91256,311.42864,3.2110085,1.6028915,1.6057681,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,64,100,0.9165,256.46648,3.899145,1.9442897,1.9497472,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,96,100,0.91976,182.97595,5.465199,2.7302106,2.7372807,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,128,100,0.92208,144.92324,6.9002043,3.4494029,3.4526377,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,192,100,0.92482,106.2616,9.4107372,4.69574,4.7088746,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,256,100,0.9262,84.183216,11.878852,5.9208733,5.9419053,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,384,100,0.9273,59.350368,16.849095,8.4154058,8.4250219,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB
+msmarco10m,CAQ (SAQ official code 2163ebc; no segmentation),caq,2bit-m4,2,280.64462,NA,NA,NA,uint16,512,100,0.9283,45.950527,21.762536,10.878857,10.889392,NA,NA,3,interleaved,N0=27.449532GB N1=38.10442GB

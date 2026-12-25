@@ -1,0 +1,2 @@
+dataset,method,code,mode,bits_per_dim,bytes_per_vector,build_s,build_threads,kappa,lut,nprobe,k,recall,qps,latency_ms,time_min_s,time_max_s,scanned_per_query,exact_per_query,repeats,protocol,memory_numa
+deep256,Ours: segmented v2,seg2,64x7-192x4/pool1,NA,188,2.5181803,20,NA,per-segment,256,100,0.9724,1170.5262,0.85431665,0.085337346,0.085470573,61776.47,2463.21,3,interleaved,N0=1.1820412GB N1=0.0013046265GB

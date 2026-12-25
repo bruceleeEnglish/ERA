@@ -1,0 +1,1 @@
+arms: ours_b4=seg2x:gcsrq83h:64x9-192x6-320x4-256x2-128x0:p1:ts96z2.5,saq_b4_m2=saq:4:m2,saq_b4_m3=saq:4:m3,saq_b4_m4=saq:4:m4,saq_b4_m6=saq:4:m6,saq_b4_m8=saq:4:m8,saq_b4_m12=saq:4:m12

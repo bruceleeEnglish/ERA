@@ -1,0 +1,7 @@
+ours B2: choose l2s64z2.5   l1=834  l1s32z2.5=818  l1s96z2.5=818  l2=882  l2s32z2.5=874  l2s64z2.5=887  l3=877
+saq B2: choose m3   m12=502  m2=531  m3=531  m4=518  m6=518  m8=515
+ours B4: choose l3s96z2.5   l1=732  l1s32z2.5=731  l1s96z2.5=741  l2=796  l2s160z2.5=816  l2s32z2.5=800  l2s96z2.5=825  l3=803  l3s96z2.5=831
+saq B4: choose m3   m12=492  m2=509  m3=510  m4=501  m6=495  m8=496
+ours B5: choose l3   l1=709  l1s32z2.5=708  l1s96z2.5=719  l2=783  l2s32z2.5=782  l3=787
+saq B5: choose m2   m12=500  m2=512  m3=511  m4=508  m6=505  m8=501
+SAQM="2:3 4:3 5:2" OURSC="2:l2s64z2.5 4:l3s96z2.5 5:l3" BUDGET="2:308 4:556 5:660"

@@ -1,0 +1,12 @@
+[sim] index ready in 47 s: n=999000 D=1536 segments 128x7(E=0.3051) 256x5(E=0.1686) 448x3(E=0.1011) 448x2(E=0.03732) dropped 256 dims
+[sim] 10 queries, 13 s
+[sim] 20 queries, 26 s
+[sim] 30 queries, 39 s
+[sim] 40 queries, 51 s
+[sim] 50 queries, 64 s
+[sim] 60 queries, 76 s
+[sim] 70 queries, 88 s
+[sim] 80 queries, 100 s
+[sim] 90 queries, 112 s
+[sim] 100 queries, 124 s
+[sim] written results_1m/simval/sim/openai1536_L1ts96.json

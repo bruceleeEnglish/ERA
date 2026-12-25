@@ -1,0 +1,9 @@
+[interleaved] base vectors on node 1, everything else on node 0
+[interleaved] msmarco10m_rq: n=10000000 d=1024 nlist=4096 nq=1177 (queries 500..1676) repeats=3 search cpu=2
+  [a] int8 query PCA: relative error |y8 - y16| / |y16| = 7.17e-03
+  [a] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 64 bits over 256 of 640 dims; z 2.50} [stage-major blocks 4608 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 168.03 s (20 threads), 564.0 bytes/vector, memory options 0x4bb
+  [a] memory of this arm: 8448 MB resident, 64% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=8.0797424GB N1=35.504032GB
+  nprobe    64 | a 0.8914 425
+[seg2 stats] blocks 24658744; abandoned after segment: 0:0.869 1:0.089 2:0.020; reached refinement 0.023
+[seg2 prof] kcycles/query: pca=146.3 seg-prepare=21.4 routing=1551.5 probe-setup=16.9 lead-stage=2571.5 other-stages=490.3 refine=131.9

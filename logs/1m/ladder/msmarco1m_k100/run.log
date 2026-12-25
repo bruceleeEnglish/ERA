@@ -1,0 +1,73 @@
+[interleaved] msmarco1m: n=1000000 d=1024 nlist=4096 nq=500 (queries 500..999) repeats=3 search cpu=2
+  [lad_b4_a0_saq] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a0_saq] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter SAQ-style: lead 1-bit, summed slack} {tables u16 u16 u8} [stage-major blocks 4864 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 10.93 s (20 threads), 572.0 bytes/vector, memory options 0xbb
+  [lad_b4_a0_saq] placement trial 1: 0.7473 ms/query at nprobe=1
+  [lad_b4_a0_saq] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a0_saq] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter SAQ-style: lead 1-bit, summed slack} {tables u16 u16 u8} [stage-major blocks 4864 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.00 s (20 threads), 572.0 bytes/vector, memory options 0xbb
+  [lad_b4_a0_saq] placement trial 2: 0.7978 ms/query at nprobe=1
+  [lad_b4_a0_saq] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a0_saq] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter SAQ-style: lead 1-bit, summed slack} {tables u16 u16 u8} [stage-major blocks 4864 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.00 s (20 threads), 572.0 bytes/vector, memory options 0xbb
+  [lad_b4_a0_saq] placement trial 3: 0.7519 ms/query at nprobe=1
+  [lad_b4_a0_saq] kept the instance at 0.7473 ms/query
+  [lad_b4_a0_saq] memory of this arm: 650 MB resident, 93% in huge pages
+  [lad_b4_a1_pool] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a1_pool] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} [stage-major blocks 4864 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.00 s (20 threads), 572.0 bytes/vector, memory options 0xbb
+  [lad_b4_a1_pool] placement trial 1: 0.7454 ms/query at nprobe=1
+  [lad_b4_a1_pool] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a1_pool] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} [stage-major blocks 4864 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.02 s (20 threads), 572.0 bytes/vector, memory options 0xbb
+  [lad_b4_a1_pool] placement trial 2: 0.7497 ms/query at nprobe=1
+  [lad_b4_a1_pool] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a1_pool] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} [stage-major blocks 4864 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 10.99 s (20 threads), 572.0 bytes/vector, memory options 0xbb
+  [lad_b4_a1_pool] placement trial 3: 0.7504 ms/query at nprobe=1
+  [lad_b4_a1_pool] kept the instance at 0.7454 ms/query
+  [lad_b4_a1_pool] memory of this arm: 617 MB resident, 97% in huge pages
+  [lad_b4_a3_sketch] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a3_sketch] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {tail sketch 128 of 640 bits, z 2.50} [stage-major blocks 5632 B/32 vectors (stage 0: 2176 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.05 s (20 threads), 596.0 bytes/vector, memory options 0xbb
+  [lad_b4_a3_sketch] placement trial 1: 0.8809 ms/query at nprobe=1
+  [lad_b4_a3_sketch] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a3_sketch] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {tail sketch 128 of 640 bits, z 2.50} [stage-major blocks 5632 B/32 vectors (stage 0: 2176 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.05 s (20 threads), 596.0 bytes/vector, memory options 0xbb
+  [lad_b4_a3_sketch] placement trial 2: 0.7706 ms/query at nprobe=1
+  [lad_b4_a3_sketch] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a3_sketch] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {tail sketch 128 of 640 bits, z 2.50} [stage-major blocks 5632 B/32 vectors (stage 0: 2176 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.05 s (20 threads), 596.0 bytes/vector, memory options 0xbb
+  [lad_b4_a3_sketch] placement trial 3: 0.7462 ms/query at nprobe=1
+  [lad_b4_a3_sketch] kept the instance at 0.7462 ms/query
+  [lad_b4_a3_sketch] memory of this arm: 640 MB resident, 97% in huge pages
+  [lad_b4_a4_code] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a4_code] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {tail sketch simplex 128 bits over 512 of 640 dims; z 2.50} [stage-major blocks 5632 B/32 vectors (stage 0: 2176 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.07 s (20 threads), 596.0 bytes/vector, memory options 0xbb
+  [lad_b4_a4_code] placement trial 1: 0.7466 ms/query at nprobe=1
+  [lad_b4_a4_code] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a4_code] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {tail sketch simplex 128 bits over 512 of 640 dims; z 2.50} [stage-major blocks 5632 B/32 vectors (stage 0: 2176 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.05 s (20 threads), 596.0 bytes/vector, memory options 0xbb
+  [lad_b4_a4_code] placement trial 2: 0.7504 ms/query at nprobe=1
+  [lad_b4_a4_code] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a4_code] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {tail sketch simplex 128 bits over 512 of 640 dims; z 2.50} [stage-major blocks 5632 B/32 vectors (stage 0: 2176 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.07 s (20 threads), 596.0 bytes/vector, memory options 0xbb
+  [lad_b4_a4_code] placement trial 3: 0.7517 ms/query at nprobe=1
+  [lad_b4_a4_code] kept the instance at 0.7466 ms/query
+  [lad_b4_a4_code] memory of this arm: 640 MB resident, 97% in huge pages
+  [lad_b4_a5_fp16] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a5_fp16] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 640 dims; z 2.50} [stage-major blocks 4864 B/32 vectors (stage 0: 1792 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.06 s (20 threads), 572.0 bytes/vector, memory options 0x4bb
+  [lad_b4_a5_fp16] placement trial 1: 0.8131 ms/query at nprobe=1
+  [lad_b4_a5_fp16] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a5_fp16] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 640 dims; z 2.50} [stage-major blocks 4864 B/32 vectors (stage 0: 1792 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.06 s (20 threads), 572.0 bytes/vector, memory options 0x4bb
+  [lad_b4_a5_fp16] placement trial 2: 0.7529 ms/query at nprobe=1
+  [lad_b4_a5_fp16] int8 query PCA: relative error |y8 - y16| / |y16| = 7.27e-03
+  [lad_b4_a5_fp16] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 640 dims; z 2.50} [stage-major blocks 4864 B/32 vectors (stage 0: 1792 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 11.06 s (20 threads), 572.0 bytes/vector, memory options 0x4bb
+  [lad_b4_a5_fp16] placement trial 3: 0.7530 ms/query at nprobe=1
+  [lad_b4_a5_fp16] kept the instance at 0.7529 ms/query
+  [lad_b4_a5_fp16] memory of this arm: 616 MB resident, 97% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=6.9352913GB N1=0.0012283325GB
+  nprobe     1 | lad_b4_a0_saq 0.4797 1324 | lad_b4_a1_pool 0.4797 1327 | lad_b4_a3_sketch 0.4797 1323 | lad_b4_a4_code 0.4797 1323 | lad_b4_a5_fp16 0.4797 1315
+  nprobe     2 | lad_b4_a0_saq 0.6275 1289 | lad_b4_a1_pool 0.6275 1293 | lad_b4_a3_sketch 0.6275 1288 | lad_b4_a4_code 0.6275 1290 | lad_b4_a5_fp16 0.6275 1282
+  nprobe     4 | lad_b4_a0_saq 0.7477 1251 | lad_b4_a1_pool 0.7476 1259 | lad_b4_a3_sketch 0.7475 1252 | lad_b4_a4_code 0.7476 1253 | lad_b4_a5_fp16 0.7476 1246
+  nprobe     8 | lad_b4_a0_saq 0.8287 1200 | lad_b4_a1_pool 0.8286 1211 | lad_b4_a3_sketch 0.8285 1204 | lad_b4_a4_code 0.8285 1206 | lad_b4_a5_fp16 0.8285 1202
+  nprobe    12 | lad_b4_a0_saq 0.8642 1160 | lad_b4_a1_pool 0.8640 1174 | lad_b4_a3_sketch 0.8639 1169 | lad_b4_a4_code 0.8639 1172 | lad_b4_a5_fp16 0.8639 1168
+  nprobe    16 | lad_b4_a0_saq 0.8844 1127 | lad_b4_a1_pool 0.8843 1143 | lad_b4_a3_sketch 0.8841 1140 | lad_b4_a4_code 0.8841 1142 | lad_b4_a5_fp16 0.8841 1139
+  nprobe    24 | lad_b4_a0_saq 0.9146 1070 | lad_b4_a1_pool 0.9143 1087 | lad_b4_a3_sketch 0.9142 1091 | lad_b4_a4_code 0.9142 1095 | lad_b4_a5_fp16 0.9142 1095
+  nprobe    32 | lad_b4_a0_saq 0.9288 1021 | lad_b4_a1_pool 0.9284 1038 | lad_b4_a3_sketch 0.9283 1050 | lad_b4_a4_code 0.9282 1056 | lad_b4_a5_fp16 0.9282 1057
+  nprobe    48 | lad_b4_a0_saq 0.9453 939 | lad_b4_a1_pool 0.9450 957 | lad_b4_a3_sketch 0.9448 985 | lad_b4_a4_code 0.9447 992 | lad_b4_a5_fp16 0.9447 995
+  nprobe    64 | lad_b4_a0_saq 0.9556 872 | lad_b4_a1_pool 0.9553 890 | lad_b4_a3_sketch 0.9551 931 | lad_b4_a4_code 0.9550 940 | lad_b4_a5_fp16 0.9550 945
+  nprobe    96 | lad_b4_a0_saq 0.9660 763 | lad_b4_a1_pool 0.9657 778 | lad_b4_a3_sketch 0.9655 848 | lad_b4_a4_code 0.9654 857 | lad_b4_a5_fp16 0.9654 863
+  nprobe   128 | lad_b4_a0_saq 0.9722 679 | lad_b4_a1_pool 0.9720 693 | lad_b4_a3_sketch 0.9718 779 | lad_b4_a4_code 0.9717 791 | lad_b4_a5_fp16 0.9717 795
+  nprobe   192 | lad_b4_a0_saq 0.9792 560 | lad_b4_a1_pool 0.9789 573 | lad_b4_a3_sketch 0.9787 680 | lad_b4_a4_code 0.9787 686 | lad_b4_a5_fp16 0.9787 694
+  nprobe   256 | lad_b4_a0_saq 0.9829 478 | lad_b4_a1_pool 0.9827 488 | lad_b4_a3_sketch 0.9825 605 | lad_b4_a4_code 0.9824 609 | lad_b4_a5_fp16 0.9824 624
+  nprobe   384 | lad_b4_a0_saq 0.9860 369 | lad_b4_a1_pool 0.9857 378 | lad_b4_a3_sketch 0.9855 494 | lad_b4_a4_code 0.9855 506 | lad_b4_a5_fp16 0.9855 513
+  nprobe   512 | lad_b4_a0_saq 0.9873 300 | lad_b4_a1_pool 0.9871 306 | lad_b4_a3_sketch 0.9869 425 | lad_b4_a4_code 0.9869 431 | lad_b4_a5_fp16 0.9869 441

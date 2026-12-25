@@ -1,0 +1,2 @@
+dataset,method,code,mode,bits_per_dim,bytes_per_vector,build_s,build_threads,kappa,lut,nprobe,k,recall,qps,latency_ms,time_min_s,time_max_s,scanned_per_query,exact_per_query,repeats,protocol,memory_numa
+msmarco10m_rq,Ours: segmented v2,seg2,192x6-384x4-128x2-320x0/pool1,NA,436,148.69356,20,NA,per-segment,384,10,0.94265081,112.77451,8.8672521,10.393024,10.442426,980594.34,380.32795,3,interleaved,N0=6.8743706GB N1=35.536095GB

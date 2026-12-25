@@ -1,0 +1,19 @@
+dataset,method,code,mode,bits_per_dim,bytes_per_vector,build_s,build_threads,kappa,lut,nprobe,k,recall,qps,latency_ms,time_min_s,time_max_s,scanned_per_query,exact_per_query,repeats,protocol,memory_numa
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,1,10,0.45743415,20062.305,0.79751554,0.058646296,0.058688595,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,2,10,0.57697536,18443.267,0.86752527,0.063639078,0.064270187,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,4,10,0.67085811,15438.003,1.0364035,0.075829151,0.076279347,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,8,10,0.74409516,10659.213,1.5010489,0.10853679,0.11080616,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,12,10,0.77943925,7760.3843,2.0617536,0.14953189,0.15266895,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,16,10,0.80025489,6051.6835,2.6438924,0.19364307,0.19683296,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,24,10,0.82531861,4150.2187,3.8552185,0.28266726,0.28482917,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,32,10,0.84384027,3133.3997,5.1062748,0.37514821,0.37815367,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,48,10,0.86474087,2125.236,7.5285756,0.55308216,0.55517005,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,64,10,0.87901444,1616.3452,9.8988755,0.72738389,0.72894366,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,96,10,0.89490229,1095.2731,14.608229,1.0739501,1.0746209,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,128,10,0.90739167,832.15732,19.227134,1.4117511,1.4145442,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,192,10,0.92013594,564.45853,28.345749,2.0746726,2.0862084,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,256,10,0.92727273,429.31885,37.268338,2.7404894,2.7538693,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,384,10,0.93610875,289.93089,55.185565,4.0535749,4.0804349,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,512,10,0.9411215,217.16769,73.675785,5.4144635,5.4322172,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,768,10,0.94808836,144.99377,110.34957,8.1061593,8.1608796,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB
+msmarco10m_rq,RaBitQ-Library,ext-rabitq,4bit,4,536,33.84658,20,NA,uint16,1024,10,0.95114698,108.64877,147.26351,10.830274,10.905061,NA,NA,3,interleaved-mt16-batch32,N0=22.004238GB N1=37.122295GB

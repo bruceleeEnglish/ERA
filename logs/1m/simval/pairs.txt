@@ -1,0 +1,4 @@
+gist1m|gist|64x9-192x6-320x4-256x2-128x0|n3|L3|96|L3ts96|TGs96 lead L3, then tail 1 bit zT=2.5
+openai1536|openai1536|128x7-256x5-448x3-448x2-256x0||1|96|L1ts96|TGs96 lead 1, then tail 1 bit zT=2.5
+msmarco1m|msmarco1m|192x8-384x5-256x2-192x0||1|128|L1ts128|TGs128 lead 1, then tail 1 bit zT=2.5
+deep256|deep256|64x7-192x4||1|0|L1|pool1: lead 1 bit

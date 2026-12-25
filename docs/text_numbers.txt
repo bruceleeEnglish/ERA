@@ -1,0 +1,193 @@
+
+[Exp-1, Exp-2, Figure 1(b)] variance of the first-pass estimate relative to one rotation read at the same number of bits
+  (measured, mean of two draws of the rotations), and the bits that the optimal allocation needs
+  F 1.49  density ratio   3.7  msmarco1m_b23 128x5-448x3-448x0              one-bit rule 1.49, optimal allocation 0.932 (572 of 576 bits)
+  F 1.50  density ratio   3.7  msmarco10m    128x5-448x3-448x0              one-bit rule 1.50, optimal allocation 0.915 (576 of 576 bits)
+  F 1.66  density ratio  14.6  msmarco10m    192x6-384x4-128x2-320x0        one-bit rule 1.66, optimal allocation 0.804 (700 of 704 bits)
+  F 1.67  density ratio  17.3  msmarco1m_b23 192x6-384x4-128x2-320x0        one-bit rule 1.68, optimal allocation 0.823 (692 of 704 bits)
+  F 1.92  density ratio  21.1  msmarco10m    192x8-384x5-256x2-192x0        one-bit rule 1.92, optimal allocation 0.752 (793 of 832 bits)
+  F 1.94  density ratio  25.6  msmarco1m     192x8-384x5-256x2-192x0        one-bit rule 1.95, optimal allocation 0.771 (779 of 832 bits)
+  F 2.20  density ratio  54.5  msmarco10m    128x9-256x7-320x5-192x2-128x0  one-bit rule 2.19, optimal allocation 0.811 (804 of 896 bits)
+  F 2.22  density ratio  70.6  msmarco1m     128x9-256x7-320x5-192x2-128x0  one-bit rule 2.21, optimal allocation 0.812 (794 of 896 bits)
+  F 2.44  density ratio  12.6  openai        128x6-256x4-576x2-576x0        one-bit rule 2.46, optimal allocation 0.689 (909 of 960 bits)
+  F 2.58  density ratio  11.6  deep256       64x6-192x3                     one-bit rule 2.57, optimal allocation 0.940 (193 of 256 bits)
+  F 2.58  density ratio  11.6  deep256       64x7-192x4                     one-bit rule 2.57, optimal allocation 0.940 (193 of 256 bits)
+  F 3.04  density ratio  30.9  openai        128x7-256x5-448x3-448x2-256x0  one-bit rule 3.06, optimal allocation 0.549 (1277 of 1280 bits)
+  F 3.21  density ratio  40.8  openai        192x8-448x5-384x3-512x2        one-bit rule 3.19, optimal allocation 0.475 (1510 of 1536 bits)
+  F 3.29  density ratio  28.2  gist          64x8-192x4-256x2-448x0         one-bit rule 3.29, optimal allocation 0.639 (428 of 512 bits)
+  F 5.06  density ratio 130.1  gist          64x9-192x6-320x4-256x2-128x0   one-bit rule 5.07, optimal allocation 0.328 (782 of 832 bits)
+  F 5.43  density ratio 148.3  gist          64x9-192x7-320x5-320x3-64x0    one-bit rule 5.49, optimal allocation 0.274 (864 of 896 bits)
+  16 plans, 102387 to 102400 pairs: density ratio 3.7 to 148.3, F 1.49 to 5.43, (W/w_g)^2 1.000 to 1.009
+  one-bit rule 1.49 to 5.49, optimal allocation 0.27 to 0.94
+  loss measured / predicted 0.979 to 1.002; bits saved 1.17 to 4.15; measured / predicted bits 1.000 to 1.014
+  2942 distinct measurements against the error law: 95% within 2%, 99% within 5%, extremes -7.8% and +13.7%
+  separate plane codes of the optimal allocation: 16 to 112 bytes per vector; re-optimized for the planes of the stored codes,
+  the model predicts 0.30 to 1.01 times the variance of a single rotation
+  stage 0 of ERA relative to the uniform one-bit first pass: gist B2 192 of 512 bits, 0.88; gist B4 288 of 832 bits, 0.58; openai B2 256 of 960 bits, 2.12; openai B3 224 of 1280 bits, 2.94; msmarco1m B4 320 of 832 bits, 1.72; msmarco10m B2 192 of 576 bits, 3.45; msmarco10m B3 256 of 704 bits, 2.63; msmarco10m B4 256 of 832 bits, 2.76; msmarco10m B5 224 of 896 bits, 2.86
+  on MSMARCO-10M: 21% to 33% below a sign prefix of as many bits after a single rotation; at most 11.5% above the optimal allocation
+  one sketch of the whole vector: 0.95 to 1.60 times the variance of stage 0; one tail rotation instead of one per segment: at most +9.0%
+
+[Exp-3, Figure 4] sketch codes on real data: tan^2 measured / predicted, standard deviation and exceedance of the scaled errors
+  31 sketches: ratio 0.993 to 1.036, standard deviation 0.987 to 1.021, P(error > 1.9 sigma) 2.67 to 3.17 % (Gaussian tail 2.87 %)
+  kappa_2 and kappa_3 on the 64 leading dimensions of GIST differ from the constants by -3.8% to -2.2%
+
+[Exp-4] simulator (own rotations, margins of the error law) against the counters of the engine
+  24 settings: blocks entering each stage within 3.2 percentage points, refined vectors within 1.4%
+
+[Exp-5] interval of the sketch size M from the design rule, L lead planes: [end L, end L+1)
+  GIST         64x8-192x4-256x2-448x0         L=1: 33.7, L=2: 63.7, L=3: 136.7, end 264.6
+  GIST         64x9-192x6-320x4-256x2-128x0   L=1: 36.2, L=2: 68.5, L=3: 146.9, end 284.3
+  GIST         64x9-192x7-320x5-320x3-64x0    L=1: 36.4, L=2: 68.8, L=3: 147.6, end 285.7
+  OpenAI-1536  128x6-256x4-576x2-576x0        L=1: 100.1, L=2: 189.2, L=3: 406.0, end 785.8
+  OpenAI-1536  128x7-256x5-448x3-448x2-256x0  L=1: 107.8, L=2: 203.8, L=3: 437.4, end 846.4
+  OpenAI-1536  192x8-448x5-384x3-512x2        L=1: 109.5, L=2: 207.0, L=3: 444.2, end 859.6
+  OpenAI-1536  192x9-448x6-384x4-512x3        L=1: 109.5, L=2: 207.0, L=3: 444.2, end 859.6
+  DEEP-256     64x6-192x3                     L=1: 14.7, L=2: 27.7, L=3: 59.5, end 115.1
+  DEEP-256     64x7-192x4                     L=1: 14.7, L=2: 27.7, L=3: 59.5, end 115.1
+  DEEP-256     64x8-192x5                     L=1: 14.7, L=2: 27.7, L=3: 59.5, end 115.1
+  MSMARCO-1M   128x5-448x3-448x0              L=1: 105.9, L=2: 200.2, L=3: 429.7, end 831.5
+  MSMARCO-1M   192x6-384x4-128x2-320x0        L=1: 99.6, L=2: 188.3, L=3: 404.0, end 781.8
+  MSMARCO-1M   192x8-384x5-256x2-192x0        L=1: 102.0, L=2: 192.7, L=3: 413.5, end 800.3
+  MSMARCO-1M   128x9-256x7-320x5-192x2-128x0  L=1: 113.9, L=2: 215.2, L=3: 461.9, end 893.9
+  MSMARCO-10M  128x5-448x3-448x0              L=1: 104.8, L=2: 198.1, L=3: 425.1, end 822.7
+  MSMARCO-10M  192x6-384x4-128x2-320x0        L=1: 100.6, L=2: 190.2, L=3: 408.1, end 789.7
+  MSMARCO-10M  192x8-384x5-256x2-192x0        L=1: 103.5, L=2: 195.6, L=3: 419.7, end 812.2
+  MSMARCO-10M  128x9-256x7-320x5-192x2-128x0  L=1: 114.3, L=2: 216.1, L=3: 463.7, end 897.4
+  MSMARCO-10M at B4: the tail has 640 of 832 coded dimensions (77%) and 40% of the energy of the vectors
+
+[Exp-6, Figure 5] ablation on the 1M datasets, k = 10 and 100: gain per step over the previous one
+  gist1m      recall 0.90: a1_pool 1.045 / 1.056, a2_lead 1.072 / 1.117, a3_sketch 1.054 / 1.010, a4_code 1.012 / 1.008, a5_fp16 1.039 / 1.051, design 1.194 / 1.201, all 1.241 / 1.262
+  gist1m      recall 0.95: a1_pool 1.046 / 1.055, a2_lead 1.090 / 1.140, a3_sketch 1.113 / 1.041, a4_code 1.019 / 1.015, a5_fp16 1.051 / 1.061, design 1.293 / 1.271, all 1.359 / 1.349
+  gist1m      recall 0.97: a1_pool 1.040 / 1.052, a2_lead 1.103 / 1.152, a3_sketch 1.159 / 1.072, a4_code 1.029 / 1.021, a5_fp16 1.061 / 1.069, design 1.368 / 1.326, all 1.450 / 1.417
+  openai1536  recall 0.90: a1_pool 1.010 / 1.033, a3_sketch 1.040 / 0.990, a4_code 1.016 / 1.033, a5_fp16 1.028 / 1.013, design 1.067 / 1.056, all 1.097 / 1.070
+  openai1536  recall 0.95: a1_pool 1.005 / 1.029, a3_sketch 1.188 / 1.081, a4_code 1.029 / 1.070, a5_fp16 1.048 / 1.052, design 1.228 / 1.190, all 1.286 / 1.252
+  openai1536  recall 0.97: 
+  deep256     recall 0.90: a1_pool 1.024 / 1.029, a5_fp16 1.021 / 1.019, design 1.024 / 1.029, all 1.045 / 1.049
+  deep256     recall 0.95: a1_pool 1.014 / 1.036, a5_fp16 1.039 / 1.027, design 1.014 / 1.036, all 1.054 / 1.065
+  deep256     recall 0.97: a1_pool 0.972 / 1.033, a5_fp16 1.076 / 1.042, design 0.972 / 1.033, all 1.045 / 1.077
+  msmarco1m   recall 0.90: a1_pool 0.997 / 1.015, a3_sketch 1.010 / 1.000, a4_code 0.997 / 1.003, a5_fp16 1.003 / 0.999, design 1.004 / 1.018, all 1.007 / 1.017
+  msmarco1m   recall 0.95: a1_pool 1.000 / 1.018, a3_sketch 1.020 / 1.036, a4_code 0.996 / 1.008, a5_fp16 1.004 / 1.004, design 1.016 / 1.063, all 1.020 / 1.067
+  msmarco1m   recall 0.97: a1_pool 1.000 / 1.015, a3_sketch 1.043 / 1.110, a4_code 0.996 / 1.013, a5_fp16 1.006 / 1.006, design 1.039 / 1.142, all 1.044 / 1.148
+  over all recall levels: simplex code 0.9950 to 1.0695, fp16 factors 0.9935 to 1.0755
+
+[Exp-7, Figure 7] ablation on MSMARCO-10M, B2 to B5, k = 10 and 100: gain per step over the previous one
+  a1_pool   0.80: 1.016 to 1.074, 0.85: 1.013 to 1.073, 0.90: 1.004 to 1.065, 0.95: 0.987 to 1.039, 0.97: 0.992 to 1.018 | from 0.9 on 0.987 to 1.065
+  a3_sketch 0.80: 0.972 to 1.074, 0.85: 0.997 to 1.133, 0.90: 1.075 to 1.286, 0.95: 1.164 to 1.316, 0.97: 1.230 to 1.298 | from 0.9 on 1.075 to 1.316
+  a4_code   0.80: 1.022 to 1.039, 0.85: 1.033 to 1.051, 0.90: 1.037 to 1.061, 0.95: 1.026 to 1.075, 0.97: 1.051 to 1.063 | from 0.9 on 1.026 to 1.075
+  a5_fp16   0.80: 1.065 to 1.090, 0.85: 1.093 to 1.116, 0.90: 1.125 to 1.169, 0.95: 1.166 to 1.192, 0.97: 1.157 to 1.199 | from 0.9 on 1.125 to 1.199
+  design    0.80: 1.041 to 1.130, 0.85: 1.071 to 1.199, 0.90: 1.191 to 1.352, 0.95: 1.286 to 1.368, 0.97: 1.331 to 1.373 | from 0.9 on 1.191 to 1.373
+  all       0.80: 1.115 to 1.218, 0.85: 1.171 to 1.333, 0.90: 1.345 to 1.580, 0.95: 1.513 to 1.600, 0.97: 1.556 to 1.646 | from 0.9 on 1.345 to 1.646
+  bytes per vector: the sketch adds 16 to 20, fp16 factors remove 18 to 30
+
+[Exp-8, Table 5] scan statistics on MSMARCO-10M, k = 10, nprobe 384: base variant / ERA
+  stage 0 reads 25.0 to 36.4 % of the D_C bits and skips 91.9 to 95.8 % of the blocks (base 16.8 to 49.1 %)
+  code bits read 1.42 to 2.06 times fewer, refined vectors 1.69 to 2.20, first-pass cycles 1.63 to 1.78
+  share of the first pass in all cycles: ERA 85.8 to 87.7 %, base 89.1 to 91.2 %
+
+[Exp-9, Figure 6, Table 7] MSMARCO-10M, TREC queries
+  one thread ERA / SAQ            1.30 to 1.63, geometric mean 1.396 over 33 cells
+  one thread ERA / CAQ            1.21 to 4.79, geometric mean 1.971 over 26 cells
+  one thread ERA / RaBitQ-Library 1.03 to 4.55, geometric mean 1.750 over 27 cells
+  16 threads ERA / SAQ            1.37 to 1.94, geometric mean 1.552 over 33 cells
+  16 threads ERA / CAQ            1.45 to 7.90, geometric mean 2.722 over 26 cells
+  16 threads ERA / RaBitQ-Library 1.11 to 8.38, geometric mean 2.432 over 27 cells
+  one thread, RaBitQ-Library with its fastest code within the budget: geometric mean 1.747 over 27 cells
+  highest recall, ERA minus SAQ: -0.0014 to +0.0021; at B2, k = 10: ERA 0.9223, SAQ 0.9220, Lib. 0.8727, CAQ 0.8743
+  below recall 0.8 (0.5, 0.6, 0.7), ERA / RaBitQ-Library: 0.92 to 1.13
+  a query scans  0.0% to   0.5% of the vectors: ERA / SAQ 1.35 in geometric mean over 3 cells
+  a query scans  0.5% to   1.0% of the vectors: ERA / SAQ 1.36 in geometric mean over 9 cells
+  a query scans  1.0% to   2.5% of the vectors: ERA / SAQ 1.39 in geometric mean over 9 cells
+  a query scans  2.5% to   5.0% of the vectors: ERA / SAQ 1.41 in geometric mean over 2 cells
+  a query scans  5.0% to 100.0% of the vectors: ERA / SAQ 1.46 in geometric mean over 10 cells
+  k = 10, nprobe 384 (Figure 1(a)): B2 to B5
+    ERA            bytes x2.37, recall +0.053, time at most x1.18 | 298 B 0.9082 7.59 ms  436 B 0.9427 8.79 ms  564 B 0.9510 8.96 ms  706 B 0.9609 8.75 ms
+    SAQ            bytes x2.36, recall +0.053, time at most x1.19 | 300 B 0.9088 11.17 ms  444 B 0.9400 12.85 ms  572 B 0.9528 13.35 ms  708 B 0.9619 13.18 ms
+    CAQ            bytes x2.39, recall +0.085, time at most x1.01 | 276 B 0.8630 16.55 ms  404 B 0.9044 16.69 ms  532 B 0.9342 16.50 ms  660 B 0.9479 16.49 ms
+    RaBitQ-Library bytes x2.37, recall +0.091, time at most x1.11 | 280 B 0.8615 15.36 ms  408 B 0.9093 15.60 ms  536 B 0.9361 17.10 ms  664 B 0.9521 17.11 ms
+    ERA at B4: 980594 vectors scanned, 378 refined per query
+    base variant / ERA in one process: time x1.60 to 1.65, recall differs by at most 0.0011
+  base variant / SAQ: from recall 0.9 on 0.88 to 1.06, at 0.8 and 0.85 1.00 to 1.23
+  B4, k = 10, recall 0.95: base / SAQ 0.876, ERA / base 1.589, ERA / SAQ 1.392; design steps 1.333, fp16 factors 1.192
+  B2 to B4, ERA / SAQ in the ablation runs: 1.391, without the 16-bit factors 1.235 (23 cells)
+  QPS with 16 threads over one thread at nprobe >= 128, ERA            5.6 to 7.4
+  QPS with 16 threads over one thread at nprobe >= 128, SAQ            5.0 to 6.9
+  QPS with 16 threads over one thread at nprobe >= 128, RaBitQ-Library 4.2 to 5.4
+  E8Q, one bit per dimension (144 B, ERA at B2 298 B, ratio 0.48); k = 10, nprobe 384: recall 0.771 against 0.908, time x2.16
+    highest recall of E8Q: 0.7806 for k = 10, 0.8194 for k = 100; code bits read per vector: E8Q 1024, ERA see Table 5
+  speed of E8Q's kernel: QPS of E8Q / RaBitQ-Library with equally long codes at equal nprobe 0.87 to 1.07 over 128 points
+
+[Exp-10, Table 6] the first n MSMARCO vectors, one thread
+  the three prefixes, recall 0.8 to 0.97: ERA / SAQ 1.23 to 2.47
+  RaBitQ-Library is faster in 11 of 81 cells (recall levels [0.8, 0.85]), by at most 7.3%
+  n = 1.25M recall 0.9: ERA / SAQ 1.63 (1.48 to 2.00), ERA / base variant 1.16 (1.06 to 1.22)
+  n = 2.5M  recall 0.9: ERA / SAQ 1.55 (1.41 to 1.77), ERA / base variant 1.23 (1.15 to 1.35)
+  n = 5M    recall 0.9: ERA / SAQ 1.44 (1.31 to 1.68), ERA / base variant 1.31 (1.22 to 1.46)
+  n = 10M   recall 0.9: ERA / SAQ 1.41 (1.36 to 1.48), ERA / base variant 1.43 (1.35 to 1.58)
+  ERA / E8Q at B2, k = 100, recall 0.8: 3.22 for n = 1.25M, 3.94 for n = 2.5M, 5.73 for n = 5M, 6.72 for n = 10M
+
+[Exp-11] MSMARCO-10M, held-out passages
+  one thread ERA / SAQ 1.19 to 2.05; ERA / RaBitQ-Library: recall 0.8 to 0.85 0.93 to 1.08, from 0.9 on 1.00 to 3.16
+  16 threads ERA / SAQ 1.36 to 2.52; ERA / RaBitQ-Library: recall 0.8 to 0.85 0.91 to 1.41, from 0.9 on 1.11 to 5.19
+  query transform not timed, one thread: ERA / SAQ 1.09 to 1.94
+  highest recall, ERA minus SAQ: -0.0016 to +0.0034
+  ERA / E8Q at B2: 1.08 to 1.93; highest recall of E8Q 0.8900 for k = 10, 0.8712 for k = 100
+  clusters probed for recall 0.85 by ERA: 4 to 8
+
+[Exp-12, Figure 8, Section 6.5] the other datasets, one thread, all budgets and recall levels
+  gist1m      ERA / SAQ 1.43 to 2.02 (SAQ faster in 0 of 27 cells); base variant / SAQ 1.27 to 1.57; ERA / base variant 1.09 to 1.45; highest recall, ERA minus SAQ -0.0026 to +0.0011
+  openai1536  ERA / SAQ 1.48 to 1.99 (SAQ faster in 0 of 34 cells); base variant / SAQ 1.38 to 1.79; ERA / base variant 0.99 to 1.29; highest recall, ERA minus SAQ -0.0068 to +0.0020
+  deep256     ERA / SAQ 1.16 to 1.75 (SAQ faster in 0 of 19 cells); base variant / SAQ 1.15 to 1.61; ERA / base variant 1.00 to 1.09; highest recall, ERA minus SAQ -0.0064 to +0.0010
+  msmarco1m   ERA / SAQ 0.93 to 1.58 (SAQ faster in 1 of 39 cells); base variant / SAQ 0.88 to 1.49; ERA / base variant 1.00 to 1.16; highest recall, ERA minus SAQ -0.0024 to +0.0044
+  deep10m     ERA / SAQ 0.89 to 1.99 (SAQ faster in 6 of 16 cells); highest recall, ERA minus SAQ -0.0066 to +0.0588
+  multi-segment datasets, ERA / RaBitQ-Library: slower in 58 of 102 cells, 53 of them at recall 0.8 to 0.9, by at most 8.9%
+  from recall 0.95 on, without MSMARCO-1M: 0.996 to 2.396; MSMARCO-1M: 0.928 to 3.029
+  gist1m      highest recall of E8Q: k = 10 0.6978, k = 100 0.7703
+  openai1536  highest recall of E8Q: k = 10 0.8628, k = 100 0.8620
+  deep256     highest recall of E8Q: k = 10 0.6342, k = 100 0.7152
+  msmarco1m   highest recall of E8Q: k = 10 0.9182, k = 100 0.8734
+  deep10m     highest recall of E8Q: k = 10 0.4924, k = 100 0.5859
+  ERA / E8Q from recall 0.8 on: 0.86 to 1.94 over 36 cells, below 1 in 17 of them, all at recall 0.8 to 0.9 and with at most 24 clusters probed by ERA
+
+[Exp-13, Table 8] SAQ with every multiplier (alpha in the paper, m in its code), recall 0.9 and 0.95
+  k = 10  gist      fastest multiplier at 0.9 / 0.95: 2 / 2; smallest that reaches 0.9 / 0.95: 2 / 2
+  k = 10  openai    fastest multiplier at 0.9 / 0.95: 4 / 6; smallest that reaches 0.9 / 0.95: 4 / 4
+  k = 10  deep256   fastest multiplier at 0.9 / 0.95: 2 / 3; smallest that reaches 0.9 / 0.95: 2 / 2
+  k = 10  msmarco1m fastest multiplier at 0.9 / 0.95: 12 / 12; smallest that reaches 0.9 / 0.95: 3 / 4
+  k = 10  1250k     fastest multiplier at 0.9 / 0.95: 8 / 6; smallest that reaches 0.9 / 0.95: 3 / 4
+  k = 10  2500k     fastest multiplier at 0.9 / 0.95: 8 / 8; smallest that reaches 0.9 / 0.95: 4 / 6
+  k = 10  5m        fastest multiplier at 0.9 / 0.95: 6 / 8; smallest that reaches 0.9 / 0.95: 4 / 6
+  k = 10  10m_rq    fastest multiplier at 0.9 / 0.95: 8 / 8; smallest that reaches 0.9 / 0.95: 6 / 6
+  k = 10  10m_ho    fastest multiplier at 0.9 / 0.95: 6 / 12; smallest that reaches 0.9 / 0.95: 6 / 6
+  k = 10  ERA / SAQ with its fastest multiplier 1.16 to 1.94; highest recall, ERA minus SAQ's best -0.0068 to +0.0034
+  k = 100 gist      fastest multiplier at 0.9 / 0.95: 2 / 2; smallest that reaches 0.9 / 0.95: 2 / 2
+  k = 100 openai    fastest multiplier at 0.9 / 0.95: 4 / 4; smallest that reaches 0.9 / 0.95: 2 / 3
+  k = 100 deep256   fastest multiplier at 0.9 / 0.95: 2 / 2; smallest that reaches 0.9 / 0.95: 2 / 2
+  k = 100 msmarco1m fastest multiplier at 0.9 / 0.95: 8 / 3; smallest that reaches 0.9 / 0.95: 2 / 2
+  k = 100 1250k     fastest multiplier at 0.9 / 0.95: 3 / 4; smallest that reaches 0.9 / 0.95: 2 / 3
+  k = 100 2500k     fastest multiplier at 0.9 / 0.95: 4 / 4; smallest that reaches 0.9 / 0.95: 3 / 3
+  k = 100 5m        fastest multiplier at 0.9 / 0.95: 4 / 4; smallest that reaches 0.9 / 0.95: 3 / 4
+  k = 100 10m_rq    fastest multiplier at 0.9 / 0.95: 4 / 4; smallest that reaches 0.9 / 0.95: 3 / 4
+  k = 100 10m_ho    fastest multiplier at 0.9 / 0.95: 6 / 6; smallest that reaches 0.9 / 0.95: 3 / 4
+  k = 100 ERA / SAQ with its fastest multiplier 1.22 to 1.87; highest recall, ERA minus SAQ's best -0.0015 to +0.0011
+  the same configurations in the runs of Table 6: QPS differ by at most 3.7%
+  MSMARCO-10M, TREC queries, B4: highest recall of SAQ with its default multiplier 4 at k = 10: 0.8993
+
+[Exp-14, Figure 9] QPS with the tail sketch over the same configuration without it, at equal nprobe
+  k = 10  1M datasets: at nprobe 128 1.05 to 1.16, at 512 1.22 to 1.50; MSMARCO-10M: at 16 1.05 to 1.12, from 256 on 1.34 to 1.39, smallest at any nprobe 0.973
+  k = 100 1M datasets: at nprobe 128 0.99 to 1.10, at 512 1.11 to 1.36; MSMARCO-10M: at 16 0.99 to 1.03, from 256 on 1.21 to 1.40, smallest at any nprobe 0.963
+
+[Exp-15] build time given the clusters and, for ERA, the PCA matrix and the segment plan, 20 threads
+  MSMARCO-10M  ERA 123.6 to 168.4 s, RaBitQ-Library 27.4 to 41.0 s, ratio 3.71 to 4.74
+    held-out   ERA 132.2 to 171.6 s, RaBitQ-Library 27.6 to 41.4 s, ratio 3.69 to 5.42
+  gist1m       ERA 9.4 to 12.2 s, RaBitQ-Library 2.3 to 3.6 s, ratio 3.42 to 4.01
+  openai1536   ERA 16.9 to 22.5 s, RaBitQ-Library 3.7 to 5.9 s, ratio 3.59 to 4.58
+  deep256      ERA 2.5 to 2.5 s, RaBitQ-Library 0.8 to 1.0 s, ratio 2.51 to 3.17
+  msmarco1m    ERA 8.5 to 12.6 s, RaBitQ-Library 2.5 to 3.9 s, ratio 2.67 to 3.47
+  deep10m      ERA 8.2 to 10.1 s, RaBitQ-Library 3.3 to 4.3 s, ratio 1.89 to 2.81
+  first 1250k  ERA 10.8 to 16.2 s, RaBitQ-Library 3.5 to 5.1 s, ratio 2.56 to 3.24
+  first 2500k  ERA 28.4 to 38.7 s, RaBitQ-Library 6.9 to 10.2 s, ratio 3.17 to 4.25
+  first 5m     ERA 59.5 to 78.4 s, RaBitQ-Library 13.7 to 20.5 s, ratio 3.41 to 4.33
+  all: ratio 1.89 to 5.42
+
+[Protocol] slowest over fastest copy of an index at nprobe = 1, one query thread (the runs use the fastest copy)
+  691 indexes: more than 10% in 15% of them, more than 15% in 6%

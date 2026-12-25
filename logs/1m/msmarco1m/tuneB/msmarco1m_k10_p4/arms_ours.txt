@@ -1,0 +1,1 @@
+arms: ours_b4_l1=seg2x:gcsrq8h:192x8-384x5-256x2-192x0:pool1,ours_b4_l1s64z2.5=seg2x:gcsrq8h:192x8-384x5-256x2-192x0:pool1:ts64z2.5,ours_b4_l1s128z2.5=seg2x:gcsrq8h:192x8-384x5-256x2-192x0:pool1:ts128z2.5

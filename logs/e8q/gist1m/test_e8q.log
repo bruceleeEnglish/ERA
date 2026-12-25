@@ -1,0 +1,5 @@
+gist1m: n=1000000 d=960 nlist=4096
+  [ ok ] T1 gist1m: the arm's index file equals that of E8Q's own index without its raw vectors (151745620 bytes compared, 0 differ)
+  [ ok ] T1 gist1m: 136 bytes per vector, as in the file
+  [ ok ] T2 gist1m: ids and distances of E8Q's own index in 450 of 450 searches
+ALL TESTS PASSED (0 failures)

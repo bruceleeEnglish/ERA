@@ -1,0 +1,1 @@
+arms: lad_b5_a0_saq=seg2x:gcsrq8:128x9-256x7-320x5-192x2-128x0:saq,lad_b5_a5_fp16=seg2x:gcsrq8h:128x9-256x7-320x5-192x2-128x0:pool1:ts96z2.5,saq_b5=saq:5:m8

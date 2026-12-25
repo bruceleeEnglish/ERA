@@ -1,0 +1,128 @@
+[interleaved] openai1536: n=999000 d=1536 nlist=4096 nq=500 (queries 500..999) repeats=3 search cpu=2
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.50 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 1: 1.0478 ms/query at nprobe=1
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 2: 1.1528 ms/query at nprobe=1
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 3: 1.2834 ms/query at nprobe=1
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 4: 1.3213 ms/query at nprobe=1
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 1.49 s (20 threads), 192 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 5: 1.1670 ms/query at nprobe=1
+  [e8q_b1] kept the instance at 1.0478 ms/query
+  [e8q_b1] memory of this arm: 251 MB resident, 97% in huge pages
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.76e-03
+  [ours_b2] segmented quantizer v2, plan 128:6 256:4 576:2 576:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 832 dims; z 2.50} [stage-major blocks 5376 B/32 vectors (stage 0: 1536 B), record 272 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 14.44 s (20 threads), 444.0 bytes/vector, memory options 0x4bb
+  [ours_b2] placement trial 1: 1.1795 ms/query at nprobe=1
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.76e-03
+  [ours_b2] segmented quantizer v2, plan 128:6 256:4 576:2 576:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 832 dims; z 2.50} [stage-major blocks 5376 B/32 vectors (stage 0: 1536 B), record 272 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 14.47 s (20 threads), 444.0 bytes/vector, memory options 0x4bb
+  [ours_b2] placement trial 2: 1.1033 ms/query at nprobe=1
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.76e-03
+  [ours_b2] segmented quantizer v2, plan 128:6 256:4 576:2 576:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 832 dims; z 2.50} [stage-major blocks 5376 B/32 vectors (stage 0: 1536 B), record 272 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 14.51 s (20 threads), 444.0 bytes/vector, memory options 0x4bb
+  [ours_b2] placement trial 3: 1.1294 ms/query at nprobe=1
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.76e-03
+  [ours_b2] segmented quantizer v2, plan 128:6 256:4 576:2 576:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 832 dims; z 2.50} [stage-major blocks 5376 B/32 vectors (stage 0: 1536 B), record 272 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 14.46 s (20 threads), 444.0 bytes/vector, memory options 0x4bb
+  [ours_b2] placement trial 4: 1.1301 ms/query at nprobe=1
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.76e-03
+  [ours_b2] segmented quantizer v2, plan 128:6 256:4 576:2 576:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 832 dims; z 2.50} [stage-major blocks 5376 B/32 vectors (stage 0: 1536 B), record 272 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 14.54 s (20 threads), 444.0 bytes/vector, memory options 0x4bb
+  [ours_b2] placement trial 5: 1.0975 ms/query at nprobe=1
+  [ours_b2] kept the instance at 1.0975 ms/query
+  [ours_b2] memory of this arm: 552 MB resident, 91% in huge pages
+  [ours_b3] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b3] segmented quantizer v2, plan 128:7 256:5 448:3 448:2 256:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 1152 dims; z 2.50} [stage-major blocks 6848 B/32 vectors (stage 0: 1408 B), record 424 B; query PCA rows 0..384 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 16.30 s (20 threads), 642.0 bytes/vector, memory options 0x4bb
+  [ours_b3] placement trial 1: 1.1605 ms/query at nprobe=1
+  [ours_b3] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b3] segmented quantizer v2, plan 128:7 256:5 448:3 448:2 256:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 1152 dims; z 2.50} [stage-major blocks 6848 B/32 vectors (stage 0: 1408 B), record 424 B; query PCA rows 0..384 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 16.25 s (20 threads), 642.0 bytes/vector, memory options 0x4bb
+  [ours_b3] placement trial 2: 1.2607 ms/query at nprobe=1
+  [ours_b3] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b3] segmented quantizer v2, plan 128:7 256:5 448:3 448:2 256:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 1152 dims; z 2.50} [stage-major blocks 6848 B/32 vectors (stage 0: 1408 B), record 424 B; query PCA rows 0..384 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 16.26 s (20 threads), 642.0 bytes/vector, memory options 0x4bb
+  [ours_b3] placement trial 3: 1.2171 ms/query at nprobe=1
+  [ours_b3] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b3] segmented quantizer v2, plan 128:7 256:5 448:3 448:2 256:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 1152 dims; z 2.50} [stage-major blocks 6848 B/32 vectors (stage 0: 1408 B), record 424 B; query PCA rows 0..384 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 16.25 s (20 threads), 642.0 bytes/vector, memory options 0x4bb
+  [ours_b3] placement trial 4: 1.1878 ms/query at nprobe=1
+  [ours_b3] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b3] segmented quantizer v2, plan 128:7 256:5 448:3 448:2 256:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} {tail sketch simplex 96 bits over 384 of 1152 dims; z 2.50} [stage-major blocks 6848 B/32 vectors (stage 0: 1408 B), record 424 B; query PCA rows 0..384 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 16.24 s (20 threads), 642.0 bytes/vector, memory options 0x4bb
+  [ours_b3] placement trial 5: 1.2026 ms/query at nprobe=1
+  [ours_b3] kept the instance at 1.1605 ms/query
+  [ours_b3] memory of this arm: 794 MB resident, 87% in huge pages
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b4] segmented quantizer v2, plan 192:8 448:5 384:3 512:2 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 584 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 18.55 s (20 threads), 816.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 1: 1.2957 ms/query at nprobe=1
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b4] segmented quantizer v2, plan 192:8 448:5 384:3 512:2 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 584 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 18.54 s (20 threads), 816.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 2: 1.2392 ms/query at nprobe=1
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b4] segmented quantizer v2, plan 192:8 448:5 384:3 512:2 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 584 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 18.57 s (20 threads), 816.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 3: 1.3105 ms/query at nprobe=1
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b4] segmented quantizer v2, plan 192:8 448:5 384:3 512:2 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 584 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 18.55 s (20 threads), 816.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 4: 1.2356 ms/query at nprobe=1
+  [ours_b4] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b4] segmented quantizer v2, plan 192:8 448:5 384:3 512:2 {filter lead 1-bit, pooled slack} {tables u16 u16 u8 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 584 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 18.56 s (20 threads), 816.0 bytes/vector, memory options 0x4bb
+  [ours_b4] placement trial 5: 1.3729 ms/query at nprobe=1
+  [ours_b4] kept the instance at 1.2356 ms/query
+  [ours_b4] memory of this arm: 975 MB resident, 89% in huge pages
+  [ours_b5] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b5] segmented quantizer v2, plan 192:9 448:6 384:4 512:3 {filter lead 1-bit, pooled slack} {tables u16 u16 u16 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 776 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 20.12 s (20 threads), 1008.0 bytes/vector, memory options 0x4bb
+  [ours_b5] placement trial 1: 1.2744 ms/query at nprobe=1
+  [ours_b5] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b5] segmented quantizer v2, plan 192:9 448:6 384:4 512:3 {filter lead 1-bit, pooled slack} {tables u16 u16 u16 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 776 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 20.10 s (20 threads), 1008.0 bytes/vector, memory options 0x4bb
+  [ours_b5] placement trial 2: 1.3494 ms/query at nprobe=1
+  [ours_b5] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b5] segmented quantizer v2, plan 192:9 448:6 384:4 512:3 {filter lead 1-bit, pooled slack} {tables u16 u16 u16 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 776 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 20.12 s (20 threads), 1008.0 bytes/vector, memory options 0x4bb
+  [ours_b5] placement trial 3: 1.2312 ms/query at nprobe=1
+  [ours_b5] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b5] segmented quantizer v2, plan 192:9 448:6 384:4 512:3 {filter lead 1-bit, pooled slack} {tables u16 u16 u16 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 776 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 20.13 s (20 threads), 1008.0 bytes/vector, memory options 0x4bb
+  [ours_b5] placement trial 4: 1.3053 ms/query at nprobe=1
+  [ours_b5] int8 query PCA: relative error |y8 - y16| / |y16| = 1.06e-02
+  [ours_b5] segmented quantizer v2, plan 192:9 448:6 384:4 512:3 {filter lead 1-bit, pooled slack} {tables u16 u16 u16 u8} {fp16 first-pass factors} [stage-major blocks 7296 B/32 vectors (stage 0: 1344 B), record 776 B; query PCA rows 0..640 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 20.11 s (20 threads), 1008.0 bytes/vector, memory options 0x4bb
+  [ours_b5] placement trial 5: 1.3192 ms/query at nprobe=1
+  [ours_b5] kept the instance at 1.2312 ms/query
+  [ours_b5] memory of this arm: 1254 MB resident, 85% in huge pages
+  [lib_1bit] RaBitQ-Library bits=1 built in 0.97 s (20 threads)
+  [lib_1bit] placement trial 1: 1.1034 ms/query at nprobe=1
+  [lib_1bit] RaBitQ-Library bits=1 built in 0.97 s (20 threads)
+  [lib_1bit] placement trial 2: 1.0489 ms/query at nprobe=1
+  [lib_1bit] RaBitQ-Library bits=1 built in 0.98 s (20 threads)
+  [lib_1bit] placement trial 3: 0.9910 ms/query at nprobe=1
+  [lib_1bit] RaBitQ-Library bits=1 built in 0.98 s (20 threads)
+  [lib_1bit] placement trial 4: 1.0185 ms/query at nprobe=1
+  [lib_1bit] RaBitQ-Library bits=1 built in 0.97 s (20 threads)
+  [lib_1bit] placement trial 5: 0.9979 ms/query at nprobe=1
+  [lib_1bit] kept the instance at 0.9910 ms/query
+  [lib_1bit] memory of this arm: 235 MB resident, 42% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=9.7254143GB N1=0.0019035339GB
+[interleaved] k = 10 -> results_e8q/openai1536/final/openai1536_k10
+  nprobe     1 | e8q_b1 0.4782 934 | ours_b2 0.4914 906 | ours_b3 0.4948 852 | ours_b4 0.4958 803 | ours_b5 0.4970 803 | lib_1bit 0.4744 1001
+  nprobe     2 | e8q_b1 0.5792 922 | ours_b2 0.6012 899 | ours_b3 0.6062 845 | ours_b4 0.6078 795 | ours_b5 0.6094 795 | lib_1bit 0.5730 992
+  nprobe     4 | e8q_b1 0.6594 908 | ours_b2 0.6908 888 | ours_b3 0.6972 833 | ours_b4 0.7004 783 | ours_b5 0.7026 783 | lib_1bit 0.6510 979
+  nprobe     8 | e8q_b1 0.7224 882 | ours_b2 0.7624 873 | ours_b3 0.7714 814 | ours_b4 0.7752 763 | ours_b5 0.7778 762 | lib_1bit 0.7106 954
+  nprobe    12 | e8q_b1 0.7482 857 | ours_b2 0.7934 858 | ours_b3 0.8032 800 | ours_b4 0.8080 745 | ours_b5 0.8108 746 | lib_1bit 0.7350 928
+  nprobe    16 | e8q_b1 0.7670 836 | ours_b2 0.8160 847 | ours_b3 0.8268 788 | ours_b4 0.8322 730 | ours_b5 0.8350 730 | lib_1bit 0.7542 907
+  nprobe    24 | e8q_b1 0.7876 795 | ours_b2 0.8410 827 | ours_b3 0.8524 765 | ours_b4 0.8590 703 | ours_b5 0.8622 703 | lib_1bit 0.7738 865
+  nprobe    32 | e8q_b1 0.8004 760 | ours_b2 0.8574 808 | ours_b3 0.8694 746 | ours_b4 0.8772 678 | ours_b5 0.8806 678 | lib_1bit 0.7856 826
+  nprobe    48 | e8q_b1 0.8170 697 | ours_b2 0.8792 775 | ours_b3 0.8922 714 | ours_b4 0.9016 637 | ours_b5 0.9050 635 | lib_1bit 0.8028 759
+  nprobe    64 | e8q_b1 0.8268 645 | ours_b2 0.8918 748 | ours_b3 0.9056 687 | ours_b4 0.9154 602 | ours_b5 0.9194 599 | lib_1bit 0.8122 704
+  nprobe    96 | e8q_b1 0.8390 562 | ours_b2 0.9080 701 | ours_b3 0.9234 642 | ours_b4 0.9344 544 | ours_b5 0.9384 541 | lib_1bit 0.8262 613
+  nprobe   128 | e8q_b1 0.8450 497 | ours_b2 0.9176 661 | ours_b3 0.9352 605 | ours_b4 0.9470 496 | ours_b5 0.9512 494 | lib_1bit 0.8338 545
+  nprobe   192 | e8q_b1 0.8540 405 | ours_b2 0.9286 596 | ours_b3 0.9484 546 | ours_b4 0.9606 422 | ours_b5 0.9658 422 | lib_1bit 0.8410 444
+  nprobe   256 | e8q_b1 0.8574 340 | ours_b2 0.9340 544 | ours_b3 0.9554 501 | ours_b4 0.9684 366 | ours_b5 0.9734 366 | lib_1bit 0.8446 376
+  nprobe   384 | e8q_b1 0.8612 250 | ours_b2 0.9394 464 | ours_b3 0.9624 430 | ours_b4 0.9764 286 | ours_b5 0.9818 279 | lib_1bit 0.8498 283
+  nprobe   512 | e8q_b1 0.8628 195 | ours_b2 0.9424 406 | ours_b3 0.9660 378 | ours_b4 0.9802 236 | ours_b5 0.9860 227 | lib_1bit 0.8518 220
+[interleaved] k = 100 -> results_e8q/openai1536/final/openai1536_k100
+  nprobe     1 | e8q_b1 0.3988 927 | ours_b2 0.4021 884 | ours_b3 0.4024 828 | ours_b4 0.4026 778 | ours_b5 0.4026 774 | lib_1bit 0.3984 992
+  nprobe     2 | e8q_b1 0.5145 913 | ours_b2 0.5222 866 | ours_b3 0.5231 809 | ours_b4 0.5235 759 | ours_b5 0.5235 754 | lib_1bit 0.5135 982
+  nprobe     4 | e8q_b1 0.6133 899 | ours_b2 0.6286 845 | ours_b3 0.6302 786 | ours_b4 0.6307 736 | ours_b5 0.6308 732 | lib_1bit 0.6107 968
+  nprobe     8 | e8q_b1 0.6862 873 | ours_b2 0.7116 817 | ours_b3 0.7142 757 | ours_b4 0.7150 707 | ours_b5 0.7152 702 | lib_1bit 0.6815 943
+  nprobe    12 | e8q_b1 0.7193 849 | ours_b2 0.7515 796 | ours_b3 0.7549 735 | ours_b4 0.7560 687 | ours_b5 0.7565 681 | lib_1bit 0.7136 917
+  nprobe    16 | e8q_b1 0.7405 827 | ours_b2 0.7773 778 | ours_b3 0.7813 717 | ours_b4 0.7826 668 | ours_b5 0.7832 662 | lib_1bit 0.7330 896
+  nprobe    24 | e8q_b1 0.7654 787 | ours_b2 0.8103 747 | ours_b3 0.8152 684 | ours_b4 0.8169 638 | ours_b5 0.8175 631 | lib_1bit 0.7573 854
+  nprobe    32 | e8q_b1 0.7794 751 | ours_b2 0.8292 722 | ours_b3 0.8352 659 | ours_b4 0.8371 611 | ours_b5 0.8379 604 | lib_1bit 0.7714 815
+  nprobe    48 | e8q_b1 0.7985 691 | ours_b2 0.8554 680 | ours_b3 0.8628 615 | ours_b4 0.8651 568 | ours_b5 0.8661 560 | lib_1bit 0.7900 751
+  nprobe    64 | e8q_b1 0.8112 639 | ours_b2 0.8727 646 | ours_b3 0.8814 581 | ours_b4 0.8842 533 | ours_b5 0.8852 525 | lib_1bit 0.8024 696
+  nprobe    96 | e8q_b1 0.8253 558 | ours_b2 0.8931 594 | ours_b3 0.9037 527 | ours_b4 0.9070 475 | ours_b5 0.9083 468 | lib_1bit 0.8161 608
+  nprobe   128 | e8q_b1 0.8346 494 | ours_b2 0.9064 553 | ours_b3 0.9182 485 | ours_b4 0.9220 430 | ours_b5 0.9233 423 | lib_1bit 0.8243 538
+  nprobe   192 | e8q_b1 0.8453 402 | ours_b2 0.9223 490 | ours_b3 0.9358 423 | ours_b4 0.9405 362 | ours_b5 0.9423 357 | lib_1bit 0.8353 440
+  nprobe   256 | e8q_b1 0.8517 339 | ours_b2 0.9319 444 | ours_b3 0.9466 379 | ours_b4 0.9519 311 | ours_b5 0.9541 305 | lib_1bit 0.8409 373
+  nprobe   384 | e8q_b1 0.8580 248 | ours_b2 0.9417 376 | ours_b3 0.9578 317 | ours_b4 0.9639 242 | ours_b5 0.9666 230 | lib_1bit 0.8471 280
+  nprobe   512 | e8q_b1 0.8620 195 | ours_b2 0.9475 330 | ours_b3 0.9645 275 | ours_b4 0.9712 203 | ours_b5 0.9742 195 | lib_1bit 0.8510 219

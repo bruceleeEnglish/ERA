@@ -1,0 +1,319 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261208 05:09:26.831784 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:26.831880 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:27.112043 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:29.047430 443291 ivf.hpp:263] Index loaded
+[interleaved] openai1536: n=999000 d=1536 nlist=4096 nq=500 (queries 0..499) repeats=3 search cpu=2
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:09:31.491420 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:31.491621 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:31.747759 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:32.994210 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m2] placement trial 1: 1.9700 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:09:35.367637 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:35.367776 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:35.642844 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:36.903475 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m2] placement trial 2: 1.9296 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:09:39.264304 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:39.264384 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:39.521929 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:40.722373 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m2] placement trial 3: 1.9122 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:09:43.205801 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:43.205885 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:43.463356 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:44.662847 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m2] placement trial 4: 1.9779 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m2] SAQ B=4 m=2 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+  [saq_b4_m2] placement trial 5: 1.9210 ms/query at nprobe=1
+  [saq_b4_m2] kept the instance at 1.9122 ms/query
+  [saq_b4_m2] memory of this arm: 862 MB resident, 83% in huge pages
+I20261208 05:09:47.029258 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:47.029299 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:47.285701 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:48.484323 443291 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:09:50.881984 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:50.882052 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:51.137257 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:52.335376 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m3] placement trial 1: 1.9290 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:09:54.764880 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:54.764968 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:55.020471 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:09:56.219843 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m3] placement trial 2: 1.9464 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:09:58.621251 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:09:58.621326 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:09:58.876250 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:00.077310 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m3] placement trial 3: 1.9305 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:02.451363 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:02.451438 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:02.705384 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:03.905134 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m3] placement trial 4: 1.9331 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m3] SAQ B=4 m=3 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+  [saq_b4_m3] placement trial 5: 1.9502 ms/query at nprobe=1
+  [saq_b4_m3] kept the instance at 1.9290 ms/query
+  [saq_b4_m3] memory of this arm: 861 MB resident, 98% in huge pages
+I20261208 05:10:06.294546 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:06.294600 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:06.549093 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:07.748958 443291 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:10.135107 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:10.135179 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:10.390542 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:11.589461 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m4] placement trial 1: 1.9464 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:14.181622 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:14.181694 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:14.436757 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:15.637148 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m4] placement trial 2: 2.1018 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:18.000375 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:18.000456 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:18.258198 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:19.457237 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m4] placement trial 3: 1.9188 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:21.796018 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:21.796095 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:22.054143 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:23.253139 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m4] placement trial 4: 1.9071 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m4] SAQ B=4 m=4 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+  [saq_b4_m4] placement trial 5: 1.9265 ms/query at nprobe=1
+  [saq_b4_m4] kept the instance at 1.9071 ms/query
+  [saq_b4_m4] memory of this arm: 861 MB resident, 98% in huge pages
+I20261208 05:10:25.610980 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:25.611030 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:25.867242 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:27.068849 443291 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:29.400071 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:29.400137 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:29.656229 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:30.855899 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m6] placement trial 1: 1.9150 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:33.184655 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:33.184736 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:33.443612 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:34.643769 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m6] placement trial 2: 1.9048 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:37.025686 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:37.025761 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:37.282612 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:38.483152 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m6] placement trial 3: 1.9375 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:40.849308 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:40.849385 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:41.106259 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:42.307775 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m6] placement trial 4: 1.9140 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m6] SAQ B=4 m=6 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+  [saq_b4_m6] placement trial 5: 1.9224 ms/query at nprobe=1
+  [saq_b4_m6] kept the instance at 1.9048 ms/query
+  [saq_b4_m6] memory of this arm: 861 MB resident, 100% in huge pages
+I20261208 05:10:44.669106 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:44.669150 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:44.927250 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:46.127624 443291 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:48.453213 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:48.453281 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:48.709014 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:49.907753 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m8] placement trial 1: 1.9047 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:52.325826 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:52.325906 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:52.582814 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:53.783380 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m8] placement trial 2: 1.9539 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:56.143368 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:56.143445 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:10:56.398922 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:10:57.597366 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m8] placement trial 3: 1.9214 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:10:59.934396 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:10:59.934465 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:11:00.190558 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:11:01.397248 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m8] placement trial 4: 1.9065 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m8] SAQ B=4 m=8 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+  [saq_b4_m8] placement trial 5: 2.0216 ms/query at nprobe=1
+  [saq_b4_m8] kept the instance at 1.9047 ms/query
+  [saq_b4_m8] memory of this arm: 862 MB resident, 97% in huge pages
+I20261208 05:11:03.875695 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:11:03.875749 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:11:04.130661 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:11:05.330333 443291 ivf.hpp:263] Index loaded
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:11:07.757879 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:11:07.757949 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:11:08.013502 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:11:09.214293 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m12] placement trial 1: 1.9739 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:11:11.583096 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:11:11.583168 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:11:11.840706 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:11:13.039535 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m12] placement trial 2: 1.9207 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:11:15.407951 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:11:15.408034 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:11:15.665316 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:11:16.868088 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m12] placement trial 3: 1.9271 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+I20261208 05:11:19.287704 443291 ivf.hpp:233] Loading IVF...
+I20261208 05:11:19.287786 443291 ivf.hpp:238] 	Loading meta data...
+I20261208 05:11:19.544309 443291 ivf.hpp:194] Initializing done... num_points: 999000
+I20261208 05:11:20.743862 443291 ivf.hpp:263] Index loaded
+  [saq_b4_m12] placement trial 4: 1.9523 ms/query at nprobe=1
+File third_party/SAQ/data/openai1536/openai1536_pca_matrix.fvecs loaded (Rows 1536 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_pca_mean.fvecs loaded (Rows 1 Cols 1536)
+File third_party/SAQ/data/openai1536/openai1536_query_pca.fvecs loaded (Rows 1000 Cols 1536)
+  [saq_b4_m12] SAQ B=4 m=12 loaded from third_party/SAQ/data/openai1536/ivf4096_b4_caq_adj_seg_pca.index (887.4 bytes/vector incl. its layout); PCA check max|diff|=8.94e-08; query PCA timed
+  [saq_b4_m12] placement trial 5: 1.9531 ms/query at nprobe=1
+  [saq_b4_m12] kept the instance at 1.9207 ms/query
+  [saq_b4_m12] memory of this arm: 862 MB resident, 100% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=10.803509GB N1=0.0012664795GB
+[interleaved] k = 10 -> results_1m/openai1536/tuneA/openai1536_k10_p4
+  nprobe     1 | saq_b4_m2 0.4858 468 | saq_b4_m3 0.4934 462 | saq_b4_m4 0.4944 496 | saq_b4_m6 0.4946 485 | saq_b4_m8 0.4946 503 | saq_b4_m12 0.4946 492
+  nprobe     2 | saq_b4_m2 0.5802 466 | saq_b4_m3 0.5986 457 | saq_b4_m4 0.6012 494 | saq_b4_m6 0.6022 480 | saq_b4_m8 0.6024 498 | saq_b4_m12 0.6024 490
+  nprobe     4 | saq_b4_m2 0.6464 465 | saq_b4_m3 0.6818 458 | saq_b4_m4 0.6876 489 | saq_b4_m6 0.6900 477 | saq_b4_m8 0.6902 494 | saq_b4_m12 0.6902 485
+  nprobe     8 | saq_b4_m2 0.6906 461 | saq_b4_m3 0.7500 452 | saq_b4_m4 0.7614 482 | saq_b4_m6 0.7650 470 | saq_b4_m8 0.7656 484 | saq_b4_m12 0.7656 471
+  nprobe    12 | saq_b4_m2 0.7060 457 | saq_b4_m3 0.7838 447 | saq_b4_m4 0.8010 476 | saq_b4_m6 0.8050 463 | saq_b4_m8 0.8058 475 | saq_b4_m12 0.8058 462
+  nprobe    16 | saq_b4_m2 0.7140 454 | saq_b4_m3 0.8030 438 | saq_b4_m4 0.8248 468 | saq_b4_m6 0.8296 454 | saq_b4_m8 0.8304 465 | saq_b4_m12 0.8306 454
+  nprobe    24 | saq_b4_m2 0.7164 445 | saq_b4_m3 0.8170 428 | saq_b4_m4 0.8460 454 | saq_b4_m6 0.8518 440 | saq_b4_m8 0.8526 448 | saq_b4_m12 0.8528 437
+  nprobe    32 | saq_b4_m2 0.7208 435 | saq_b4_m3 0.8290 426 | saq_b4_m4 0.8642 439 | saq_b4_m6 0.8710 428 | saq_b4_m8 0.8722 433 | saq_b4_m12 0.8724 422
+  nprobe    48 | saq_b4_m2 0.7240 417 | saq_b4_m3 0.8430 403 | saq_b4_m4 0.8846 417 | saq_b4_m6 0.8950 403 | saq_b4_m8 0.8960 408 | saq_b4_m12 0.8964 396
+  nprobe    64 | saq_b4_m2 0.7258 398 | saq_b4_m3 0.8504 387 | saq_b4_m4 0.8972 397 | saq_b4_m6 0.9096 382 | saq_b4_m8 0.9110 387 | saq_b4_m12 0.9114 378
+  nprobe    96 | saq_b4_m2 0.7282 369 | saq_b4_m3 0.8616 359 | saq_b4_m4 0.9160 362 | saq_b4_m6 0.9318 346 | saq_b4_m8 0.9334 348 | saq_b4_m12 0.9340 340
+  nprobe   128 | saq_b4_m2 0.7292 346 | saq_b4_m3 0.8652 335 | saq_b4_m4 0.9252 336 | saq_b4_m6 0.9430 316 | saq_b4_m8 0.9448 319 | saq_b4_m12 0.9456 309
+  nprobe   192 | saq_b4_m2 0.7312 303 | saq_b4_m3 0.8692 294 | saq_b4_m4 0.9348 292 | saq_b4_m6 0.9556 272 | saq_b4_m8 0.9574 269 | saq_b4_m12 0.9582 261
+  nprobe   256 | saq_b4_m2 0.7318 270 | saq_b4_m3 0.8718 263 | saq_b4_m4 0.9396 258 | saq_b4_m6 0.9640 238 | saq_b4_m8 0.9658 232 | saq_b4_m12 0.9666 225
+  nprobe   384 | saq_b4_m2 0.7322 221 | saq_b4_m3 0.8734 214 | saq_b4_m4 0.9446 211 | saq_b4_m6 0.9716 190 | saq_b4_m8 0.9742 180 | saq_b4_m12 0.9750 175
+  nprobe   512 | saq_b4_m2 0.7326 189 | saq_b4_m3 0.8744 183 | saq_b4_m4 0.9470 180 | saq_b4_m6 0.9756 160 | saq_b4_m8 0.9782 150 | saq_b4_m12 0.9790 146
+[interleaved] k = 100 -> results_1m/openai1536/tuneA/openai1536_k100_p4
+  nprobe     1 | saq_b4_m2 0.4104 463 | saq_b4_m3 0.4104 453 | saq_b4_m4 0.4104 489 | saq_b4_m6 0.4104 476 | saq_b4_m8 0.4104 496 | saq_b4_m12 0.4104 479
+  nprobe     2 | saq_b4_m2 0.5259 459 | saq_b4_m3 0.5260 450 | saq_b4_m4 0.5260 483 | saq_b4_m6 0.5260 469 | saq_b4_m8 0.5260 487 | saq_b4_m12 0.5260 474
+  nprobe     4 | saq_b4_m2 0.6276 453 | saq_b4_m3 0.6281 444 | saq_b4_m4 0.6281 474 | saq_b4_m6 0.6281 463 | saq_b4_m8 0.6281 476 | saq_b4_m12 0.6281 465
+  nprobe     8 | saq_b4_m2 0.7123 440 | saq_b4_m3 0.7144 433 | saq_b4_m4 0.7145 457 | saq_b4_m6 0.7145 449 | saq_b4_m8 0.7145 460 | saq_b4_m12 0.7145 450
+  nprobe    12 | saq_b4_m2 0.7551 430 | saq_b4_m3 0.7589 425 | saq_b4_m4 0.7591 446 | saq_b4_m6 0.7591 436 | saq_b4_m8 0.7592 446 | saq_b4_m12 0.7592 437
+  nprobe    16 | saq_b4_m2 0.7796 423 | saq_b4_m3 0.7855 414 | saq_b4_m4 0.7858 436 | saq_b4_m6 0.7858 427 | saq_b4_m8 0.7858 435 | saq_b4_m12 0.7858 426
+  nprobe    24 | saq_b4_m2 0.8108 408 | saq_b4_m3 0.8205 397 | saq_b4_m4 0.8210 417 | saq_b4_m6 0.8210 407 | saq_b4_m8 0.8211 416 | saq_b4_m12 0.8211 408
+  nprobe    32 | saq_b4_m2 0.8266 395 | saq_b4_m3 0.8403 383 | saq_b4_m4 0.8411 402 | saq_b4_m6 0.8412 392 | saq_b4_m8 0.8412 401 | saq_b4_m12 0.8412 393
+  nprobe    48 | saq_b4_m2 0.8475 375 | saq_b4_m3 0.8689 363 | saq_b4_m4 0.8703 376 | saq_b4_m6 0.8704 366 | saq_b4_m8 0.8705 373 | saq_b4_m12 0.8705 367
+  nprobe    64 | saq_b4_m2 0.8589 357 | saq_b4_m3 0.8864 344 | saq_b4_m4 0.8884 355 | saq_b4_m6 0.8886 344 | saq_b4_m8 0.8886 350 | saq_b4_m12 0.8886 344
+  nprobe    96 | saq_b4_m2 0.8705 329 | saq_b4_m3 0.9075 313 | saq_b4_m4 0.9106 319 | saq_b4_m6 0.9109 308 | saq_b4_m8 0.9110 311 | saq_b4_m12 0.9110 307
+  nprobe   128 | saq_b4_m2 0.8764 305 | saq_b4_m3 0.9198 286 | saq_b4_m4 0.9238 291 | saq_b4_m6 0.9242 280 | saq_b4_m8 0.9242 281 | saq_b4_m12 0.9242 276
+  nprobe   192 | saq_b4_m2 0.8820 267 | saq_b4_m3 0.9347 247 | saq_b4_m4 0.9405 249 | saq_b4_m6 0.9411 238 | saq_b4_m8 0.9412 232 | saq_b4_m12 0.9412 229
+  nprobe   256 | saq_b4_m2 0.8852 239 | saq_b4_m3 0.9446 217 | saq_b4_m4 0.9519 218 | saq_b4_m6 0.9526 208 | saq_b4_m8 0.9527 199 | saq_b4_m12 0.9527 196
+  nprobe   384 | saq_b4_m2 0.8881 196 | saq_b4_m3 0.9542 176 | saq_b4_m4 0.9637 175 | saq_b4_m6 0.9647 165 | saq_b4_m8 0.9649 155 | saq_b4_m12 0.9649 154
+  nprobe   512 | saq_b4_m2 0.8896 168 | saq_b4_m3 0.9597 151 | saq_b4_m4 0.9712 147 | saq_b4_m6 0.9724 138 | saq_b4_m8 0.9725 131 | saq_b4_m12 0.9725 128

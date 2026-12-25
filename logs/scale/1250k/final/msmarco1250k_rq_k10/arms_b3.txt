@@ -1,0 +1,1 @@
+arms: ours_b3=seg2x:gcsrq8h:192x6-384x4-128x2-320x0:pool1:ts64z2.5,base_b3=seg2x:gcsrq8:192x6-384x4-128x2-320x0:saq,saq_b3=saq:3:m6,caq_b3=saq:3:caq,lib_3bit=lib:3

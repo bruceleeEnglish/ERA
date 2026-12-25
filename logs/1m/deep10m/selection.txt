@@ -1,0 +1,12 @@
+saq B2: choose m2   no setting reaches a target recall (highest recall m12 0.7036/0.7753, m2 0.7036/0.7753, m3 0.7036/0.7753, m4 0.7036/0.7753, m6 0.7036/0.7753, m8 0.7036/0.7753); taken by the highest recall, then by the QPS there
+ours B2: p2 is the only configuration within SAQ's memory
+ours B3: recall ceiling more than 0.005 below the best (0.9006, 0.9239), dropped: p3 (0.8314/0.8773)
+ours B3: choose i4   i4=2356
+saq B3: choose m24   m12=2826  m16=2833  m2=2817  m24=2834  m3=2821  m4=2815  m6=2824  m8=2819
+ours B4: recall ceiling more than 0.005 below the best (0.9472, 0.9616), dropped: p4 (0.9024/0.9314)
+ours B4: choose i5   i5=2842
+saq B4: choose m4   m12=2773  m2=2770  m3=2771  m4=2777  m6=2771  m8=2773
+ours B5: recall ceiling more than 0.005 below the best (0.9678, 0.9791), dropped: p5 (0.9506/0.9652)
+ours B5: choose i6   i6=3042
+saq B5: choose m6   m12=2601  m2=2593  m3=2605  m4=2601  m6=2607  m8=2603
+SAQM="2:2 3:24 4:4 5:6" OURSC="2:p2 3:i4 4:i5 5:i6" BUDGET="2:52 3:68 4:84 5:100"

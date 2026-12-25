@@ -1,0 +1,50 @@
+[interleaved] base vectors on node 1, everything else on node 0
+[interleaved] msmarco10m_rq: n=10000000 d=1024 nlist=4096 nq=500 (queries 0..499) repeats=3 search cpu=2
+  [ours_b4_l1] int8 query PCA: relative error |y8 - y16| / |y16| = 7.11e-03
+  [ours_b4_l1] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} [stage-major blocks 4288 B/32 vectors (stage 0: 1344 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 147.91 s (20 threads), 554.0 bytes/vector, memory options 0x4bb
+  [ours_b4_l1] memory of this arm: 6394 MB resident, 83% in huge pages
+  [ours_b4_l1s64z2.5] int8 query PCA: relative error |y8 - y16| / |y16| = 7.11e-03
+  [ours_b4_l1s64z2.5] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 64 bits over 256 of 640 dims; z 2.50} [stage-major blocks 4608 B/32 vectors (stage 0: 1536 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 152.21 s (20 threads), 564.0 bytes/vector, memory options 0x4bb
+  [ours_b4_l1s64z2.5] memory of this arm: 5461 MB resident, 99% in huge pages
+  [ours_b4_l1s128z2.5] int8 query PCA: relative error |y8 - y16| / |y16| = 7.11e-03
+  [ours_b4_l1s128z2.5] segmented quantizer v2, plan 192:8 384:5 256:2 192:0 {filter lead 1-bit, pooled slack} {tables u16 u16 u8} {fp16 first-pass factors} {tail sketch simplex 128 bits over 512 of 640 dims; z 2.50} [stage-major blocks 4864 B/32 vectors (stage 0: 1792 B), record 416 B; query PCA rows 0..576 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 167.09 s (20 threads), 572.0 bytes/vector, memory options 0x4bb
+  [ours_b4_l1s128z2.5] memory of this arm: 4137 MB resident, 98% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=15.271935GB N1=37.596928GB
+[interleaved] k = 10 -> results_10m/rq/tuneB/msmarco10m_rq_k10_p4
+  nprobe     1 | ours_b4_l1 0.4508 1200 | ours_b4_l1s64z2.5 0.4508 1103 | ours_b4_l1s128z2.5 0.4504 1222
+  nprobe     2 | ours_b4_l1 0.5760 1137 | ours_b4_l1s64z2.5 0.5758 1055 | ours_b4_l1s128z2.5 0.5756 1161
+  nprobe     4 | ours_b4_l1 0.6718 1040 | ours_b4_l1s64z2.5 0.6716 987 | ours_b4_l1s128z2.5 0.6714 1076
+  nprobe     8 | ours_b4_l1 0.7532 903 | ours_b4_l1s64z2.5 0.7530 890 | ours_b4_l1s128z2.5 0.7526 952
+  nprobe    12 | ours_b4_l1 0.7810 799 | ours_b4_l1s64z2.5 0.7806 817 | ours_b4_l1s128z2.5 0.7804 858
+  nprobe    16 | ours_b4_l1 0.7990 720 | ours_b4_l1s64z2.5 0.7986 757 | ours_b4_l1s128z2.5 0.7984 784
+  nprobe    24 | ours_b4_l1 0.8242 602 | ours_b4_l1s64z2.5 0.8238 664 | ours_b4_l1s128z2.5 0.8236 672
+  nprobe    32 | ours_b4_l1 0.8426 519 | ours_b4_l1s64z2.5 0.8422 593 | ours_b4_l1s128z2.5 0.8420 590
+  nprobe    48 | ours_b4_l1 0.8634 408 | ours_b4_l1s64z2.5 0.8630 490 | ours_b4_l1s128z2.5 0.8628 473
+  nprobe    64 | ours_b4_l1 0.8788 337 | ours_b4_l1s64z2.5 0.8784 419 | ours_b4_l1s128z2.5 0.8782 397
+  nprobe    96 | ours_b4_l1 0.9016 248 | ours_b4_l1s64z2.5 0.9012 326 | ours_b4_l1s128z2.5 0.9010 301
+  nprobe   128 | ours_b4_l1 0.9182 196 | ours_b4_l1s64z2.5 0.9176 268 | ours_b4_l1s128z2.5 0.9176 241
+  nprobe   192 | ours_b4_l1 0.9320 138 | ours_b4_l1s64z2.5 0.9314 198 | ours_b4_l1s128z2.5 0.9314 173
+  nprobe   256 | ours_b4_l1 0.9400 110 | ours_b4_l1s64z2.5 0.9394 157 | ours_b4_l1s128z2.5 0.9394 135
+  nprobe   384 | ours_b4_l1 0.9478 79 | ours_b4_l1s64z2.5 0.9472 112 | ours_b4_l1s128z2.5 0.9472 94
+  nprobe   512 | ours_b4_l1 0.9560 61 | ours_b4_l1s64z2.5 0.9554 87 | ours_b4_l1s128z2.5 0.9554 73
+  nprobe   768 | ours_b4_l1 0.9620 43 | ours_b4_l1s64z2.5 0.9614 61 | ours_b4_l1s128z2.5 0.9614 50
+  nprobe  1024 | ours_b4_l1 0.9692 33 | ours_b4_l1s64z2.5 0.9686 47 | ours_b4_l1s128z2.5 0.9686 38
+[interleaved] k = 100 -> results_10m/rq/tuneB/msmarco10m_rq_k100_p4
+  nprobe     1 | ours_b4_l1 0.4073 1057 | ours_b4_l1s64z2.5 0.4073 979 | ours_b4_l1s128z2.5 0.4073 1072
+  nprobe     2 | ours_b4_l1 0.5286 980 | ours_b4_l1s64z2.5 0.5284 910 | ours_b4_l1s128z2.5 0.5286 987
+  nprobe     4 | ours_b4_l1 0.6339 889 | ours_b4_l1s64z2.5 0.6337 831 | ours_b4_l1s128z2.5 0.6338 891
+  nprobe     8 | ours_b4_l1 0.7165 770 | ours_b4_l1s64z2.5 0.7162 731 | ours_b4_l1s128z2.5 0.7164 775
+  nprobe    12 | ours_b4_l1 0.7568 686 | ours_b4_l1s64z2.5 0.7564 662 | ours_b4_l1s128z2.5 0.7567 695
+  nprobe    16 | ours_b4_l1 0.7803 621 | ours_b4_l1s64z2.5 0.7799 610 | ours_b4_l1s128z2.5 0.7801 636
+  nprobe    24 | ours_b4_l1 0.8117 525 | ours_b4_l1s64z2.5 0.8112 532 | ours_b4_l1s128z2.5 0.8115 548
+  nprobe    32 | ours_b4_l1 0.8336 456 | ours_b4_l1s64z2.5 0.8331 475 | ours_b4_l1s128z2.5 0.8334 484
+  nprobe    48 | ours_b4_l1 0.8581 361 | ours_b4_l1s64z2.5 0.8576 394 | ours_b4_l1s128z2.5 0.8579 396
+  nprobe    64 | ours_b4_l1 0.8749 299 | ours_b4_l1s64z2.5 0.8744 340 | ours_b4_l1s128z2.5 0.8746 336
+  nprobe    96 | ours_b4_l1 0.8974 221 | ours_b4_l1s64z2.5 0.8969 269 | ours_b4_l1s128z2.5 0.8972 260
+  nprobe   128 | ours_b4_l1 0.9110 174 | ours_b4_l1s64z2.5 0.9105 224 | ours_b4_l1s128z2.5 0.9107 213
+  nprobe   192 | ours_b4_l1 0.9266 125 | ours_b4_l1s64z2.5 0.9261 168 | ours_b4_l1s128z2.5 0.9263 156
+  nprobe   256 | ours_b4_l1 0.9379 100 | ours_b4_l1s64z2.5 0.9375 135 | ours_b4_l1s128z2.5 0.9376 123
+  nprobe   384 | ours_b4_l1 0.9498 71 | ours_b4_l1s64z2.5 0.9493 99 | ours_b4_l1s128z2.5 0.9495 88
+  nprobe   512 | ours_b4_l1 0.9585 55 | ours_b4_l1s64z2.5 0.9580 78 | ours_b4_l1s128z2.5 0.9583 69
+  nprobe   768 | ours_b4_l1 0.9670 39 | ours_b4_l1s64z2.5 0.9665 56 | ours_b4_l1s128z2.5 0.9667 48
+  nprobe  1024 | ours_b4_l1 0.9731 30 | ours_b4_l1s64z2.5 0.9726 43 | ours_b4_l1s128z2.5 0.9728 37

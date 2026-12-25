@@ -1,0 +1,58 @@
+== msmarco1250k_rq dataset 13:54:25
+[data/msmarco1250k_rq] base: the first 1250000 of 10000000 rows (8 s)
+  k-means + assignment 245 s; cluster sizes min 10 median 289 max 1246 empty 0
+  1677 real queries, exact ground truth 10 s
+MSMARCO_SCALE_DATA_READY
+== msmarco1250k_rq SAQ PCA and SAQ indexes 13:58:48
+Performing PCA on msmarco1250k_rq: base (1250000, 1024), query (1677, 1024), centroid (4096, 1024) (read 2 s)
+Training time: 28.797 seconds
+Transformation time: 15.867 seconds
+2bits: | 0 -> 128 (128d 5b) | 128 -> 576 (448d 3b) | 576 -> 1024 (448d 0b) 
+index saved at: ./data/msmarco1250k_rq/ivf4096_b2_caq_adj_seg_pca.index
+Indexing time: 69.6661seconds
+3bits: | 0 -> 192 (192d 6b) | 192 -> 576 (384d 4b) | 576 -> 704 (128d 2b) | 704 -> 1024 (320d 0b) 
+index saved at: ./data/msmarco1250k_rq/ivf4096_b3_caq_adj_seg_pca.index
+Indexing time: 69.5675seconds
+4bits: | 0 -> 192 (192d 8b) | 192 -> 576 (384d 5b) | 576 -> 832 (256d 2b) | 832 -> 1024 (192d 0b) 
+index saved at: ./data/msmarco1250k_rq/ivf4096_b4_caq_adj_seg_pca.index
+Indexing time: 69.7738seconds
+5bits: | 0 -> 128 (128d 9b) | 128 -> 384 (256d 7b) | 384 -> 704 (320d 5b) | 704 -> 896 (192d 2b) | 896 -> 1024 (128d 0b) 
+index saved at: ./data/msmarco1250k_rq/ivf4096_b5_caq_adj_seg_pca.index
+Indexing time: 69.7562seconds
+total 7670476
+drwxrwxr-x  2 user user       4096 Dec  8 14:04 .
+drwxrwxr-x 10 user user        167 Dec  8 13:58 ..
+-rw-rw-r--  1 user user       1168 Dec  8 14:00 create_index_b2.log
+-rw-rw-r--  1 user user       1192 Dec  8 14:02 create_index_b3.log
+-rw-rw-r--  1 user user       1192 Dec  8 14:03 create_index_b4.log
+-rw-rw-r--  1 user user       1215 Dec  8 14:04 create_index_b5.log
+-rw-rw-r--  1 user user  416417407 Dec  8 14:00 ivf4096_b2_caq_adj_seg_pca.index
+-rw-rw-r--  1 user user  597497380 Dec  8 14:02 ivf4096_b3_caq_adj_seg_pca.index
+-rw-rw-r--  1 user user  758457636 Dec  8 14:03 ivf4096_b4_caq_adj_seg_pca.index
+-rw-rw-r--  1 user user  929286857 Dec  8 14:04 ivf4096_b5_caq_adj_seg_pca.index
+lrwxrwxrwx  1 user user         99 Dec  8 13:58 msmarco1250k_rq_base.fvecs -> data/msmarco1250k_rq/base.fvecs
+-rw-rw-r--  1 user user 5125000000 Dec  8 13:59 msmarco1250k_rq_base_pca.fvecs
+lrwxrwxrwx  1 user user        104 Dec  8 13:58 msmarco1250k_rq_centroid_4096.fvecs -> data/msmarco1250k_rq/centroids.fvecs
+-rw-rw-r--  1 user user   16793600 Dec  8 13:59 msmarco1250k_rq_centroid_4096_pca.fvecs
+lrwxrwxrwx  1 user user        101 Dec  8 13:58 msmarco1250k_rq_cluster_id_4096.ivecs -> data/msmarco1250k_rq/labels.ivecs
+lrwxrwxrwx  1 user user         97 Dec  8 13:58 msmarco1250k_rq_groundtruth.ivecs -> data/msmarco1250k_rq/gt.ivecs
+-rw-rw-r--  1 user user    4198400 Dec  8 13:59 msmarco1250k_rq_pca_matrix.fvecs
+-rw-rw-r--  1 user user       4100 Dec  8 13:59 msmarco1250k_rq_pca_mean.fvecs
+lrwxrwxrwx  1 user user        100 Dec  8 13:58 msmarco1250k_rq_query.fvecs -> data/msmarco1250k_rq/query.fvecs
+-rw-rw-r--  1 user user    6875700 Dec  8 13:59 msmarco1250k_rq_query_pca.fvecs
+== msmarco1250k_rq CAQ indexes 14:04:28
+index saved at: ./data/msmarco1250k_rq/ivf4096_b2_caq_adj_pca.index
+Indexing time: 71.6974seconds
+index saved at: ./data/msmarco1250k_rq/ivf4096_b3_caq_adj_pca.index
+Indexing time: 71.9007seconds
+index saved at: ./data/msmarco1250k_rq/ivf4096_b4_caq_adj_pca.index
+Indexing time: 71.6965seconds
+index saved at: ./data/msmarco1250k_rq/ivf4096_b5_caq_adj_pca.index
+Indexing time: 71.7597seconds
+== msmarco1250k_rq plans 14:09:29
+B2: 128x5-448x3-448x0  layout 300 B  = MSMARCO-10M
+B3: 192x6-384x4-128x2-320x0  layout 444 B  = MSMARCO-10M
+B4: 192x8-384x5-256x2-192x0  layout 572 B  = MSMARCO-10M
+B5: 128x9-256x7-320x5-192x2-128x0  layout 708 B  = MSMARCO-10M
+PLANS_OK
+== msmarco1250k_rq done 14:09:29

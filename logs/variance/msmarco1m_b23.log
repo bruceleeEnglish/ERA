@@ -1,0 +1,6 @@
+[var] data/msmarco1m: 102400 pairs of queries 500..699 (10 s)
+[var] 128x5-448x3-448x0 seed 11: uniform/global at one bit measured 1.491, predicted 1.504; measured/lemma uniform 1.003 global 1.001; first optimal point at or below the uniform variance: measured 484 bits [grid:2/128 sign:228/448], model 484, of 576 bits (58 s)
+[var] 128x5-448x3-448x0 seed 12: uniform/global at one bit measured 1.497, predicted 1.504; measured/lemma uniform 1.008 global 1.002; first optimal point at or below the uniform variance: measured 484 bits [grid:2/128 sign:228/448], model 484, of 576 bits (106 s)
+[var] 192x6-384x4-128x2-320x0 seed 11: uniform/global at one bit measured 1.682, predicted 1.679; measured/lemma uniform 1.005 global 0.995; first optimal point at or below the uniform variance: measured 600 bits [grid:2/192 sign:202/384 sign:14/128], model 600, of 704 bits (174 s)
+[var] 192x6-384x4-128x2-320x0 seed 12: uniform/global at one bit measured 1.668, predicted 1.679; measured/lemma uniform 1.002 global 1.001; first optimal point at or below the uniform variance: measured 600 bits [grid:2/192 sign:202/384 sign:14/128], model 600, of 704 bits (237 s)
+[var] written results_variance/msmarco1m_b23.json

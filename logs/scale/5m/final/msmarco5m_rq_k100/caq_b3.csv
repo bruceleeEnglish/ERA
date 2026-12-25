@@ -1,0 +1,19 @@
+dataset,method,code,mode,bits_per_dim,bytes_per_vector,build_s,build_threads,kappa,lut,nprobe,k,recall,qps,latency_ms,time_min_s,time_max_s,scanned_per_query,exact_per_query,repeats,protocol,memory_numa
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,1,100,0.37898046,902.35136,1.1082158,1.3037054,1.3059696,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,2,100,0.49692438,863.50819,1.1580666,1.3620624,1.3644252,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,4,100,0.59742566,819.59694,1.2201119,1.4358401,1.4362543,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,8,100,0.67550552,755.27652,1.3240184,1.5577201,1.5585447,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,12,100,0.71886151,702.44901,1.4235909,1.6725631,1.6806372,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,16,100,0.74765506,659.25536,1.5168629,1.7837801,1.7929954,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,24,100,0.78324554,588.18652,1.700141,1.9909018,2.0056698,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,32,100,0.8080034,529.57422,1.8883094,2.209129,2.2259446,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,48,100,0.83630416,447.29688,2.2356516,2.6167193,2.7274844,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,64,100,0.85296517,389.02469,2.570531,3.0195313,3.0855102,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,96,100,0.87403568,305.53918,3.2729027,3.8348579,3.8862,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,128,100,0.88615973,250.1121,3.9982072,4.6954139,4.7343936,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,192,100,0.90191164,178.81682,5.5923152,6.5740367,6.6039093,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,256,100,0.91076466,142.61266,7.012,8.2060117,8.2691833,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,384,100,0.92160578,103.10279,9.6990582,11.404462,11.443059,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,512,100,0.92767205,80.939856,12.354853,14.515243,14.565072,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,768,100,0.93514868,56.641891,17.654778,20.779364,20.94033,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB
+msmarco5m_rq,CAQ (SAQ official code 2163ebc; no segmentation),caq,3bit-m4,3,413.3023,NA,NA,NA,uint16,1024,100,0.93860663,43.647888,22.910616,26.945776,26.971214,NA,NA,3,interleaved,N0=10.30579GB N1=19.075302GB

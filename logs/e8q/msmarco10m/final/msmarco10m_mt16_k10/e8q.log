@@ -1,0 +1,53 @@
+[interleaved] base vectors on node 1, everything else on node 0
+[interleaved] msmarco10m: n=10000000 d=1024 nlist=4096 nq=500 (queries 500..999) repeats=3 search cpu=2
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 12.73 s (20 threads), 128 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 1: 0.0533 ms/query at nprobe=1
+  [e8q_b1] E8Q 8 bits per 8 dims, kernel "AVX2", tables e16, built in 10.33 s (20 threads), 128 + 12 + 4 bytes/vector
+  [e8q_b1] placement trial 2: 0.0526 ms/query at nprobe=1
+  [e8q_b1] kept the instance at 0.0526 ms/query
+  [e8q_b1] memory of this arm: 7038 MB resident, 20% in huge pages
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b2] segmented quantizer v2, plan 128:5 448:3 448:0 {filter lead 1-bit, pooled slack} {tables u16 u8} {fp16 first-pass factors} {tail sketch simplex 64 bits over 256 of 448 dims; z 2.50} [stage-major blocks 3264 B/32 vectors (stage 0: 1280 B), record 192 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 127.11 s (20 threads), 298.0 bytes/vector, memory options 0x4a1
+  [ours_b2] placement trial 1: 0.0509 ms/query at nprobe=1
+  [ours_b2] int8 query PCA: relative error |y8 - y16| / |y16| = 8.97e-03
+  [ours_b2] segmented quantizer v2, plan 128:5 448:3 448:0 {filter lead 1-bit, pooled slack} {tables u16 u8} {fp16 first-pass factors} {tail sketch simplex 64 bits over 256 of 448 dims; z 2.50} [stage-major blocks 3264 B/32 vectors (stage 0: 1280 B), record 192 B; query PCA rows 0..128 fp16, rest int8; routing table at offset 0 mod 64, PCA rows at 0 mod 64; lead E[tan^2]=0.000000], built in 128.32 s (20 threads), 298.0 bytes/vector, memory options 0x4a1
+  [ours_b2] placement trial 2: 0.0519 ms/query at nprobe=1
+  [ours_b2] kept the instance at 0.0509 ms/query
+  [ours_b2] memory of this arm: 2969 MB resident, 97% in huge pages
+  memory binding: node 0; resident memory per NUMA node after building: N0=8.7974129GB N1=33.695648GB
+[interleaved] k = 10 -> results_e8q/msmarco10m/final/msmarco10m_mt16_k10
+  throughput mode: 16 query threads, batch 32
+  nprobe     1 | e8q_b1 0.6214 18423 | ours_b2 0.6512 19145
+  nprobe     2 | e8q_b1 0.7432 17223 | ours_b2 0.7818 18420
+  nprobe     4 | e8q_b1 0.8162 14966 | ours_b2 0.8664 17084
+  nprobe     8 | e8q_b1 0.8598 10416 | ours_b2 0.9166 15119
+  nprobe    12 | e8q_b1 0.8670 6874 | ours_b2 0.9274 13393
+  nprobe    16 | e8q_b1 0.8722 5276 | ours_b2 0.9346 11716
+  nprobe    24 | e8q_b1 0.8784 3793 | ours_b2 0.9418 9517
+  nprobe    32 | e8q_b1 0.8810 2943 | ours_b2 0.9454 7949
+  nprobe    48 | e8q_b1 0.8846 2010 | ours_b2 0.9498 5892
+  nprobe    64 | e8q_b1 0.8860 1539 | ours_b2 0.9524 4664
+  nprobe    96 | e8q_b1 0.8870 1051 | ours_b2 0.9544 3353
+  nprobe   128 | e8q_b1 0.8876 800 | ours_b2 0.9558 2551
+  nprobe   192 | e8q_b1 0.8894 543 | ours_b2 0.9572 1771
+  nprobe   256 | e8q_b1 0.8894 413 | ours_b2 0.9570 1352
+  nprobe   384 | e8q_b1 0.8896 280 | ours_b2 0.9578 938
+  nprobe   512 | e8q_b1 0.8900 212 | ours_b2 0.9582 723
+[interleaved] k = 100 -> results_e8q/msmarco10m/final/msmarco10m_mt16_k100
+  throughput mode: 16 query threads, batch 32
+  nprobe     1 | e8q_b1 0.5643 17988 | ours_b2 0.5841 16925
+  nprobe     2 | e8q_b1 0.6791 16861 | ours_b2 0.7116 15835
+  nprobe     4 | e8q_b1 0.7523 13895 | ours_b2 0.7989 14295
+  nprobe     8 | e8q_b1 0.8055 10294 | ours_b2 0.8663 11685
+  nprobe    12 | e8q_b1 0.8252 6780 | ours_b2 0.8921 9859
+  nprobe    16 | e8q_b1 0.8349 5160 | ours_b2 0.9061 8587
+  nprobe    24 | e8q_b1 0.8451 3693 | ours_b2 0.9211 6743
+  nprobe    32 | e8q_b1 0.8518 2878 | ours_b2 0.9299 5567
+  nprobe    48 | e8q_b1 0.8582 2001 | ours_b2 0.9397 4158
+  nprobe    64 | e8q_b1 0.8617 1532 | ours_b2 0.9448 3378
+  nprobe    96 | e8q_b1 0.8644 1048 | ours_b2 0.9492 2479
+  nprobe   128 | e8q_b1 0.8663 799 | ours_b2 0.9518 1972
+  nprobe   192 | e8q_b1 0.8686 543 | ours_b2 0.9550 1419
+  nprobe   256 | e8q_b1 0.8700 413 | ours_b2 0.9566 1114
+  nprobe   384 | e8q_b1 0.8706 280 | ours_b2 0.9581 786
+  nprobe   512 | e8q_b1 0.8712 212 | ours_b2 0.9592 608
